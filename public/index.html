@@ -313,6 +313,19 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .lb button:hover{background:rgba(255,255,255,.16)}
 .lb-x{top:16px;right:16px}.lb-prev{left:16px;top:50%;transform:translateY(-50%)}.lb-next{right:16px;top:50%;transform:translateY(-50%)}
 @media(max-width:600px){.lb{padding:72px 12px 88px}.lb-prev,.lb-next{top:auto;bottom:20px;transform:none}.lb-prev{left:calc(50% - 60px)}.lb-next{right:calc(50% - 60px)}}
+
+/* video reels + video in style rows */
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.reel{position:relative;margin:0;aspect-ratio:9/16;max-height:640px;border-radius:4px;overflow:hidden;background:var(--deep);isolation:isolate}
+.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.reel:hover video{transform:scale(1.03)}
+.reel-open{position:absolute;inset:0;z-index:1;border:0;padding:0;background:transparent;cursor:zoom-in}
+.reel-open:focus-visible{outline:2px solid var(--yellow);outline-offset:-4px}
+.reel figcaption{position:absolute;left:0;right:0;bottom:0;padding:64px 20px 18px;background:linear-gradient(transparent,rgba(5,13,31,.78));color:#fff;font:600 12px/1.4 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;pointer-events:none}
+@media(max-width:860px){.reels{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(5vw,20px);margin:0 calc(-1*max(5vw,20px));padding:0 max(5vw,20px) 6px;scrollbar-width:none}.reels::-webkit-scrollbar{display:none}.reel{scroll-snap-align:start}}
+.srow .pic:has(video){padding:0!important;position:relative}
+.srow .pic video{width:100%;height:100%;object-fit:cover;display:block}
+.lb video{max-width:100%;max-height:calc(100vh - 170px);border-radius:2px;background:#000}
 </style>
 </head>
 <body>
@@ -360,11 +373,11 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
   <div class="head"><div><span class="eyebrow">Showroom</span><h2>Cars worth bringing home</h2></div><a class="more" href="#inspiration">Find your style</a></div>
   <div class="showroom">
    <figure class="sh sh-a">
-    <video id="walk" src="media/range-rover-walkaround.mp4" poster="media/range-rover-poster.jpg" muted loop playsinline preload="metadata" aria-label="Walkaround video of a black Range Rover Sport with a tan leather interior"></video>
-    <button class="vbtn" type="button" id="walkBtn" aria-label="Pause video"><span aria-hidden="true">❚❚</span></button>
+    <video class="lv" data-hd="media/video/rrs-1080.mp4" data-sd="media/video/rrs-720.mp4" poster="media/video/rrs-poster.jpg" muted loop playsinline preload="none" aria-label="Walkaround video of a black Range Rover Sport with a tan leather interior"></video>
+    <button class="vbtn" type="button" aria-label="Pause video"><span aria-hidden="true">❚❚</span></button>
     <figcaption>Range Rover Sport · walkaround</figcaption>
    </figure>
-   <figure class="sh sh-b"><img src="media/g63.jpg" alt="Grey Mercedes-AMG G 63 parked outside a modern building" loading="lazy"><figcaption>Mercedes-AMG G 63</figcaption></figure>
+   <figure class="sh sh-b"><video class="lv" data-hd="media/video/rolls.mp4" poster="media/video/rolls-poster.jpg" muted loop playsinline preload="none" aria-label="Video of a white Rolls-Royce Spectre"></video><button class="vbtn" type="button" aria-label="Pause video"><span aria-hidden="true">❚❚</span></button><figcaption>Rolls-Royce Spectre</figcaption></figure>
    <figure class="sh sh-c"><img src="media/gallery/amg-e-side.jpg" alt="Grey Mercedes-AMG E-Class sedan in a parking lot" loading="lazy"><figcaption>Mercedes-AMG E-Class</figcaption></figure>
    <div class="sh sh-d">
     <span class="eyebrow">Seen one you like?</span>
@@ -435,9 +448,11 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
   <p class="lede">Real cars to inspire your next purchase, and the most popular models in every style. Pick one to start a request, or ask us about any other car.</p>
  </div></div>
  <div class="band"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">Gallery</span><h2>See them up close</h2></div></div>
+  <div class="head"><div><span class="eyebrow">On video</span><h2>Walk around them</h2></div></div>
+  <div class="reels" id="reels"></div>
+  <div class="head" style="margin-top:clamp(64px,8vw,112px)"><div><span class="eyebrow">Gallery</span><h2>See them up close</h2></div></div>
   <div class="gtabs" id="gtabs" role="group" aria-label="Filter photos">
-   <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="suv" aria-pressed="false">SUVs</button><button type="button" data-f="sedan" aria-pressed="false">Sedans</button><button type="button" data-f="interior" aria-pressed="false">Interiors</button>
+   <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="suv" aria-pressed="false">SUVs</button><button type="button" data-f="sedan" aria-pressed="false">Sedans</button><button type="button" data-f="pickup" aria-pressed="false">Pickups</button><button type="button" data-f="interior" aria-pressed="false">Interiors</button>
   </div>
   <div class="gal" id="gal"></div>
  </div></div>
@@ -592,9 +607,9 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
  </div></div>
 </section>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
- <button type="button" class="lb-x" id="lbX" aria-label="Close photo viewer">✕</button>
+ <button type="button" class="lb-x" id="lbX" aria-label="Close viewer">✕</button>
  <button type="button" class="lb-prev" id="lbPrev" aria-label="Previous photo">←</button>
- <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+ <figure><img id="lbImg" alt=""><video id="lbVid" controls loop playsinline muted hidden></video><figcaption id="lbCap"></figcaption></figure>
  <button type="button" class="lb-next" id="lbNext" aria-label="Next photo">→</button>
 </div>
 </main>
@@ -635,18 +650,18 @@ const STEPS = [
 ];
 /* Styles for the Inspiration page. Once you have your own photos, set photo to the image path, e.g. "images/luxury-suv.jpg". */
 const STYLES = [
-  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'media/gallery/rrs-black.jpg', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
+  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'media/gallery/rrs-2022.jpg', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
    models:[{make:'Land Rover', model:'Range Rover Sport'}, {make:'Mercedes-Benz', model:'GLE'}, {make:'Lexus', model:'GX'}]},
-  {id:'family', name:'Family SUVs', shape:'family', tag:'Space', home:1, photo:'media/gallery/highlander-grey.jpg', blurb:'Three rows of seats and room for everyone.',
+  {id:'family', name:'Family SUVs', shape:'family', tag:'Space', home:1, photo:'media/gallery/highlander.jpg', video:{hd:'media/video/highlander-1080.mp4', sd:'media/video/highlander-720.mp4', poster:'media/video/highlander-poster.jpg', label:'Walkaround video of a grey Toyota Highlander Limited'}, blurb:'Three rows of seats and room for everyone.',
    models:[{make:'Toyota', model:'Highlander'}, {make:'Honda', model:'Pilot'}, {make:'Kia', model:'Telluride'}]},
-  {id:'sedan', name:'Sedans', shape:'sedan', tag:'Comfort', photo:'media/mercedes-sedan.jpg', blurb:'Quiet, smooth and sharp, for everyday driving and long trips.',
+  {id:'sedan', name:'Sedans', shape:'sedan', tag:'Comfort', photo:'media/gallery/amg-e-front.jpg', blurb:'Quiet, smooth and sharp, for everyday driving and long trips.',
    models:[{make:'Lexus', model:'ES'}, {make:'Mercedes-Benz', model:'E-Class'}, {make:'Toyota', model:'Camry'}]},
   {id:'sports', name:'Sports cars', shape:'coupe', tag:'Thrill', photo:'', blurb:'For weekends, open roads and turning heads.',
    models:[{make:'Porsche', model:'911'}, {make:'Ford', model:'Mustang'}, {make:'Chevrolet', model:'Corvette'}]},
   {id:'pickup', name:'Pickups', shape:'pickup', tag:'Capability', photo:'', blurb:'Built for work, family and rough roads.',
    models:[{make:'Toyota', model:'Tacoma'}, {make:'Ford', model:'F-150'}, {make:'Toyota', model:'Tundra'}]},
-  {id:'electric', name:'Electric and hybrid', shape:'ev', tag:'Efficiency', home:1, photo:'', blurb:'Lower running costs, and pure EVs are currently free of Nigerian import duty and VAT.',
-   models:[{make:'Tesla', model:'Model Y', fuel:'Electric'}, {make:'Toyota', model:'RAV4 Hybrid', fuel:'Hybrid'}, {make:'Lexus', model:'RX Hybrid', fuel:'Hybrid'}]}
+  {id:'electric', name:'Electric and hybrid', shape:'ev', tag:'Efficiency', home:1, photo:'media/gallery/cybertruck.jpg', blurb:'Lower running costs, and pure EVs are currently free of Nigerian import duty and VAT.',
+   models:[{make:'Tesla', model:'Cybertruck', fuel:'Electric'}, {make:'Tesla', model:'Model Y', fuel:'Electric'}, {make:'Lexus', model:'RX Hybrid', fuel:'Hybrid'}]}
 ];
 /* Line drawings: b = body, g = glass and mirror, d = door and character lines, h = headlight, w = wheel centres */
 const SHAPES = {
@@ -721,29 +736,41 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 /* Gallery photos live in media/gallery: name-sm.jpg for the grid, name.jpg for the full-screen view */
+/* Short silent videos in media/video, each with a poster image */
+const REELS = [
+  {f:'rolls', cap:'Rolls-Royce Spectre'},
+  {f:'glc', cap:'Mercedes-Benz GLC 300 Coupé'},
+  {f:'rrs-reel', cap:'Range Rover Sport'}
+];
 const GALLERY = [
+  {f:'urus', cap:'Lamborghini Urus', cat:'suv', w:1200, h:2133},
   {f:'range-rover-blue', cap:'Range Rover', cat:'suv', w:640, h:480},
-  {f:'g63-green', cap:'Mercedes-AMG G 63', cat:'suv', w:760, h:570},
-  {f:'gle-coupe', cap:'Mercedes-AMG GLE Coupé', cat:'suv', w:760, h:1013},
-  {f:'rrs-cockpit', cap:'Range Rover Sport · cockpit', cat:'interior', w:760, h:570},
-  {f:'gls-silver', cap:'Mercedes-Benz GLS', cat:'suv', w:760, h:570},
-  {f:'bmw-7', cap:'BMW 7 Series', cat:'sedan', w:760, h:570},
-  {f:'g63-interior', cap:'Mercedes-AMG G 63 · interior', cat:'interior', w:760, h:570},
-  {f:'rrs-blue', cap:'Range Rover Sport', cat:'suv', w:760, h:570},
-  {f:'accord-black', cap:'Honda Accord', cat:'sedan', w:760, h:570},
-  {f:'lexus-rx', cap:'Lexus RX 350', cat:'suv', w:760, h:570},
-  {f:'gle-350', cap:'Mercedes-Benz GLE 350', cat:'suv', w:760, h:1013},
-  {f:'amg-e-front', cap:'Mercedes-AMG E-Class', cat:'sedan', w:760, h:570},
-  {f:'rrs-interior', cap:'Range Rover Sport · interior', cat:'interior', w:760, h:570},
-  {f:'g63-blue', cap:'Mercedes-AMG G 63', cat:'suv', w:760, h:497},
-  {f:'gle-green', cap:'Mercedes-Benz GLE', cat:'suv', w:760, h:558},
-  {f:'gle-silver', cap:'Mercedes-Benz GLE', cat:'suv', w:760, h:368},
-  {f:'rrs-2022', cap:'Range Rover Sport', cat:'suv', w:760, h:570}
+  {f:'g63-green', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:900},
+  {f:'cybertruck', cap:'Tesla Cybertruck', cat:'pickup', w:1200, h:900},
+  {f:'gle-coupe', cap:'Mercedes-AMG GLE Coupé', cat:'suv', w:1200, h:1600},
+  {f:'rrs-cockpit', cap:'Range Rover Sport · cockpit', cat:'interior', w:800, h:600},
+  {f:'g63-grey', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:1575},
+  {f:'gls-silver', cap:'Mercedes-Benz GLS', cat:'suv', w:800, h:600},
+  {f:'bmw-7', cap:'BMW 7 Series', cat:'sedan', w:1200, h:900},
+  {f:'g63-interior', cap:'Mercedes-AMG G 63 · interior', cat:'interior', w:1200, h:900},
+  {f:'cybertruck-front', cap:'Tesla Cybertruck', cat:'pickup', w:1200, h:900},
+  {f:'rrs-blue', cap:'Range Rover Sport', cat:'suv', w:800, h:600},
+  {f:'accord-black', cap:'Honda Accord', cat:'sedan', w:1200, h:900},
+  {f:'lexus-rx', cap:'Lexus RX 350', cat:'suv', w:1200, h:900},
+  {f:'gle-350', cap:'Mercedes-Benz GLE 350', cat:'suv', w:1200, h:1600},
+  {f:'amg-e-front', cap:'Mercedes-AMG E-Class', cat:'sedan', w:1200, h:900},
+  {f:'rrs-interior', cap:'Range Rover Sport · interior', cat:'interior', w:800, h:600},
+  {f:'g63-blue', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:785},
+  {f:'highlander', cap:'Toyota Highlander Limited', cat:'suv', w:1200, h:675},
+  {f:'gle-green', cap:'Mercedes-Benz GLE', cat:'suv', w:1200, h:881},
+  {f:'gle-silver', cap:'Mercedes-Benz GLE', cat:'suv', w:1200, h:581},
+  {f:'rrs-2022', cap:'Range Rover Sport', cat:'suv', w:1200, h:900}
 ];
 
 /* render */
 const styleOf = id => STYLES.find(x => x.id === id);
-const picOf = (s, usePhoto = true) => usePhoto && s.photo ? `<img src="${esc(s.photo)}" alt="${esc(s.name)}" loading="lazy">`
+const picOf = (s, usePhoto = true) => usePhoto && s.video ? `<video class="lv" data-hd="${s.video.hd}" data-sd="${s.video.sd || ''}" poster="${s.video.poster}" muted loop playsinline preload="none" aria-label="${esc(s.video.label)}"></video><button class="vbtn" type="button" aria-label="Pause video"><span aria-hidden="true">❚❚</span></button>`
+  : usePhoto && s.photo ? `<img src="${esc(s.photo)}" alt="${esc(s.name)}" loading="lazy" decoding="async">`
   : `<svg class="cd" viewBox="32 22 336 116" role="img" aria-label="Line drawing of ${esc(s.name.toLowerCase())}">${drawCar(s.shape)}</svg>`;
 $('#gauge').innerHTML = drawGauge();
 $('#stepsHome').innerHTML = STEPS.map(x => `<li><span class="ln"></span><h3>${x.t}</h3><p>${x.s}</p></li>`).join('');
@@ -797,7 +824,7 @@ addEventListener('scroll', tone, {passive: true});
 addEventListener('resize', tone);
 
 /* gentle reveal on scroll */
-const RV = '.head, .pagehead .eyebrow, .pagehead h1, .pagehead .lede, .pagehead .meta, .pagehead .draft, .hero > div, .card, .steps li, .cta > *, details, .tile, .srow, .tl li, .side, .cols > div, .fuel > div, .hrow, .nrow, .sh, .gitem, .band .wrap > h2, .band .wrap > .eyebrow';
+const RV = '.head, .pagehead .eyebrow, .pagehead h1, .pagehead .lede, .pagehead .meta, .pagehead .draft, .hero > div, .card, .steps li, .cta > *, details, .tile, .srow, .tl li, .side, .cols > div, .fuel > div, .hrow, .nrow, .sh, .gitem, .reel, .band .wrap > h2, .band .wrap > .eyebrow';
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.classList.add('js');
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .05, rootMargin: '0px 0px -4% 0px'});
@@ -811,19 +838,34 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 
 /* gallery */
 $('#gal').innerHTML = GALLERY.map((g, i) => `<figure class="gitem" data-cat="${g.cat}"><button type="button" data-i="${i}" aria-label="View larger photo: ${esc(g.cap)}"><img src="media/gallery/${g.f}-sm.jpg" width="${g.w}" height="${g.h}" alt="${esc(g.cap)}" loading="lazy" decoding="async"></button><figcaption>${esc(g.cap)}</figcaption></figure>`).join('');
+$('#reels').innerHTML = REELS.map((r, i) => `<figure class="reel"><video class="lv" data-hd="media/video/${r.f}.mp4" poster="media/video/${r.f}-poster.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><button type="button" class="reel-open" data-r="${i}" aria-label="Play video full screen: ${esc(r.cap)}"></button><figcaption>${esc(r.cap)}</figcaption></figure>`).join('');
 $('#gtabs').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   document.querySelectorAll('#gtabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
   document.querySelectorAll('#gal .gitem').forEach(f => f.hidden = !(b.dataset.f === 'all' || f.dataset.cat === b.dataset.f));
 });
-const lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap');
-let lbAt = 0, lbFrom = null;
-const visibleIdx = () => [...document.querySelectorAll('#gal .gitem:not([hidden]) button')].map(b => +b.dataset.i);
-function lbShow(i) { lbAt = i; const g = GALLERY[i]; lbImg.src = `media/gallery/${g.f}.jpg`; lbImg.alt = g.cap; lbCap.textContent = g.cap; }
-function lbOpen(i) { lbFrom = document.activeElement; lbShow(i); lb.hidden = false; document.body.style.overflow = 'hidden'; $('#lbX').focus(); }
-function lbClose() { lb.hidden = true; document.body.style.overflow = ''; lbImg.removeAttribute('src'); if (lbFrom) lbFrom.focus(); }
-function lbStep(d) { const v = visibleIdx(); const k = v.indexOf(lbAt); lbShow(v[(k + d + v.length) % v.length]); }
-$('#gal').addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (b) lbOpen(+b.dataset.i); });
+
+/* full-screen viewer for photos and videos */
+const lb = $('#lb'), lbImg = $('#lbImg'), lbVid = $('#lbVid'), lbCap = $('#lbCap');
+let lbList = [], lbAt = 0, lbFrom = null;
+function lbShow(i) {
+  lbAt = i; const g = lbList[i];
+  if (g.v) { lbImg.hidden = true; lbImg.removeAttribute('src'); lbVid.hidden = false; lbVid.poster = g.poster; lbVid.src = g.v; lbVid.play().catch(() => {}); }
+  else { lbVid.pause(); lbVid.removeAttribute('src'); lbVid.load(); lbVid.hidden = true; lbImg.hidden = false; lbImg.src = g.src; lbImg.alt = g.cap; }
+  lbCap.textContent = g.cap;
+}
+function lbOpen(list, i) { lbList = list; lbFrom = document.activeElement; lbShow(i); lb.hidden = false; document.body.style.overflow = 'hidden'; $('#lbX').focus(); }
+function lbClose() { lb.hidden = true; document.body.style.overflow = ''; lbImg.removeAttribute('src'); lbVid.pause(); lbVid.removeAttribute('src'); lbVid.load(); if (lbFrom) lbFrom.focus(); }
+function lbStep(d) { lbShow((lbAt + d + lbList.length) % lbList.length); }
+$('#gal').addEventListener('click', e => {
+  const b = e.target.closest('button[data-i]'); if (!b) return;
+  const vis = [...document.querySelectorAll('#gal .gitem:not([hidden]) button')].map(x => +x.dataset.i);
+  lbOpen(vis.map(i => ({src: `media/gallery/${GALLERY[i].f}.jpg`, cap: GALLERY[i].cap})), vis.indexOf(+b.dataset.i));
+});
+$('#reels').addEventListener('click', e => {
+  const b = e.target.closest('button[data-r]'); if (!b) return;
+  lbOpen(REELS.map(r => ({v: `media/video/${r.f}.mp4`, poster: `media/video/${r.f}-poster.jpg`, cap: r.cap})), +b.dataset.r);
+});
 $('#lbX').addEventListener('click', lbClose);
 $('#lbPrev').addEventListener('click', () => lbStep(-1));
 $('#lbNext').addEventListener('click', () => lbStep(1));
@@ -831,18 +873,25 @@ lb.addEventListener('click', e => { if (e.target === lb) lbClose(); });
 document.addEventListener('keydown', e => {
   if (lb.hidden) return;
   if (e.key === 'Escape') lbClose(); else if (e.key === 'ArrowLeft') lbStep(-1); else if (e.key === 'ArrowRight') lbStep(1);
-  else if (e.key === 'Tab') { const f = [$('#lbX'), $('#lbPrev'), $('#lbNext')]; const k = f.indexOf(document.activeElement); e.preventDefault(); f[(k + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); }
+  else if (e.key === 'Tab') { const f = [$('#lbX'), $('#lbPrev'), $('#lbNext')].concat(lbVid.hidden ? [] : [lbVid]); const k = f.indexOf(document.activeElement); e.preventDefault(); f[(k + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); }
 });
 
-/* showroom video */
-const walk = $('#walk'), walkBtn = $('#walkBtn');
-let walkPaused = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const setWalkBtn = () => { walkBtn.setAttribute('aria-label', walkPaused ? 'Play video' : 'Pause video'); walkBtn.firstElementChild.textContent = walkPaused ? '▶' : '❚❚'; };
-setWalkBtn();
-walkBtn.addEventListener('click', () => { walkPaused = !walkPaused; setWalkBtn(); walkPaused ? walk.pause() : walk.play().catch(() => {}); });
+/* looping videos: load only when seen, sharper file on large screens, play while in view, each with its own pause button */
+const bigScreen = matchMedia('(min-width: 900px)').matches;
+const stillMode = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const vsrc = v => { if (!v.getAttribute('src')) v.src = (bigScreen || !v.dataset.sd) ? v.dataset.hd : v.dataset.sd; };
+const setVb = (b, paused) => { b.setAttribute('aria-label', paused ? 'Play video' : 'Pause video'); b.firstElementChild.textContent = paused ? '▶' : '❚❚'; };
+document.querySelectorAll('video.lv').forEach(v => { if (stillMode) { v.dataset.paused = '1'; const b = v.parentElement.querySelector('.vbtn'); if (b) setVb(b, true); } });
 if ('IntersectionObserver' in window) {
-  new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !walkPaused) walk.play().catch(() => {}); else walk.pause(); }), {threshold: .25}).observe(walk);
+  const vio = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting && !v.dataset.paused) { vsrc(v); v.play().catch(() => {}); } else v.pause(); }), {threshold: .25});
+  document.querySelectorAll('video.lv').forEach(v => vio.observe(v));
 }
+document.addEventListener('click', e => {
+  const b = e.target.closest('.vbtn'); if (!b) return;
+  const v = b.parentElement.querySelector('video.lv'); const pause = !v.dataset.paused;
+  v.dataset.paused = pause ? '1' : ''; setVb(b, pause);
+  if (pause) v.pause(); else { vsrc(v); v.play().catch(() => {}); }
+});
 
 /* routing */
 const views = [...document.querySelectorAll('[data-view]')].map(v => v.dataset.view);

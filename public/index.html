@@ -275,6 +275,23 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .nrow p{color:var(--mute);margin-top:12px;max-width:68ch}
 .nrow .src{border:0;padding:0;margin-top:16px;font-size:14px}
 @media(max-width:760px){.nrow{grid-template-columns:minmax(0,1fr)}.nmeta{flex-direction:row;gap:14px;align-items:baseline}}
+
+/* showroom */
+.showroom{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.sh{position:relative;overflow:hidden;border-radius:4px;background:var(--soft);margin:0;isolation:isolate}
+.sh img,.sh video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.sh:hover img,.sh:hover video{transform:scale(1.03)}
+.sh figcaption{position:absolute;left:0;right:0;bottom:0;padding:56px 22px 18px;background:linear-gradient(transparent,rgba(5,13,31,.75));color:#fff;font:600 12px/1.4 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;pointer-events:none}
+.sh-a{grid-column:span 4;aspect-ratio:16/10}
+.sh-b{grid-column:span 2}
+.sh-c{grid-column:span 3;aspect-ratio:16/10}
+.sh-d{grid-column:span 3;background:var(--deep);color:#fff;padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
+.sh-d .eyebrow{color:var(--yellow);margin:0}
+.sh-d h3{font:300 clamp(24px,2.6vw,34px)/1.2 Outfit,system-ui,sans-serif;color:#fff;max-width:20ch}
+.sh-d .btn{align-self:flex-start}
+.vbtn{position:absolute;top:14px;right:14px;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(5,13,31,.45);color:#fff;font-size:12px;letter-spacing:-1px;cursor:pointer;backdrop-filter:blur(6px)}
+.vbtn:hover{background:rgba(5,13,31,.7)}
+@media(max-width:860px){.showroom{grid-template-columns:minmax(0,1fr)}.sh-a,.sh-b,.sh-c,.sh-d{grid-column:auto}.sh-b{aspect-ratio:4/5}.sh-c{aspect-ratio:4/3}}
 </style>
 </head>
 <body>
@@ -317,6 +334,24 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
  </div></div>
 
  <div class="ticker"><span class="eyebrow">Brands we source</span><div class="tmask"><div class="track" id="ticker"></div></div></div>
+
+ <div class="band"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Showroom</span><h2>Cars worth bringing home</h2></div><a class="more" href="#inspiration">Find your style</a></div>
+  <div class="showroom">
+   <figure class="sh sh-a">
+    <video id="walk" src="media/range-rover-walkaround.mp4" poster="media/range-rover-poster.jpg" muted loop playsinline preload="metadata" aria-label="Walkaround video of a black Range Rover Sport with a tan leather interior"></video>
+    <button class="vbtn" type="button" id="walkBtn" aria-label="Pause video"><span aria-hidden="true">❚❚</span></button>
+    <figcaption>Range Rover Sport · walkaround</figcaption>
+   </figure>
+   <figure class="sh sh-b"><img src="media/g63.jpg" alt="Grey Mercedes-AMG G 63 parked outside a modern building" loading="lazy"><figcaption>Mercedes-AMG G 63</figcaption></figure>
+   <figure class="sh sh-c"><img src="media/mercedes-sedan.jpg" alt="Silver Mercedes-Benz sedan outside a dealership" loading="lazy"><figcaption>Mercedes-Benz sedan</figcaption></figure>
+   <div class="sh sh-d">
+    <span class="eyebrow">Seen one you like?</span>
+    <h3>Any make, any model. We'll find it in the US and bring it home to you.</h3>
+    <a class="btn y arrow" href="#get-started">Start your request</a>
+   </div>
+  </div>
+ </div></div>
 
  <div class="band dark"><div class="wrap">
   <div class="head"><div><span class="eyebrow">The process</span><h2>Purchase to door, in five steps</h2></div><a class="more" href="#how-it-works">The full process</a></div>
@@ -380,7 +415,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
  </div></div>
  <div class="band"><div class="wrap">
   <div class="rows" id="rows"></div>
-  <p class="note" style="margin-top:clamp(56px,7vw,96px)">Drawings show the body style. Ask us for photos and current US listings of any model; availability changes daily.</p>
+  <p class="note" style="margin-top:clamp(56px,7vw,96px)">Photos and drawings show each style. Ask us for photos and current US listings of any model; availability changes daily.</p>
  </div></div>
 </section>
 
@@ -565,11 +600,11 @@ const STEPS = [
 ];
 /* Styles for the Inspiration page. Once you have your own photos, set photo to the image path, e.g. "images/luxury-suv.jpg". */
 const STYLES = [
-  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
+  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'media/range-rover-sport.jpg', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
    models:[{make:'Land Rover', model:'Range Rover Sport'}, {make:'Mercedes-Benz', model:'GLE'}, {make:'Lexus', model:'GX'}]},
   {id:'family', name:'Family SUVs', shape:'family', tag:'Space', home:1, photo:'', blurb:'Three rows of seats and room for everyone.',
    models:[{make:'Toyota', model:'Highlander'}, {make:'Honda', model:'Pilot'}, {make:'Kia', model:'Telluride'}]},
-  {id:'sedan', name:'Sedans', shape:'sedan', tag:'Comfort', photo:'', blurb:'Quiet, smooth and sharp, for everyday driving and long trips.',
+  {id:'sedan', name:'Sedans', shape:'sedan', tag:'Comfort', photo:'media/mercedes-sedan.jpg', blurb:'Quiet, smooth and sharp, for everyday driving and long trips.',
    models:[{make:'Lexus', model:'ES'}, {make:'Mercedes-Benz', model:'E-Class'}, {make:'Toyota', model:'Camry'}]},
   {id:'sports', name:'Sports cars', shape:'coupe', tag:'Thrill', photo:'', blurb:'For weekends, open roads and turning heads.',
    models:[{make:'Porsche', model:'911'}, {make:'Ford', model:'Mustang'}, {make:'Chevrolet', model:'Corvette'}]},
@@ -652,12 +687,12 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 
 /* render */
 const styleOf = id => STYLES.find(x => x.id === id);
-const picOf = s => s.photo ? `<img src="${esc(s.photo)}" alt="${esc(s.name)}" loading="lazy">`
+const picOf = (s, usePhoto = true) => usePhoto && s.photo ? `<img src="${esc(s.photo)}" alt="${esc(s.name)}" loading="lazy">`
   : `<svg class="cd" viewBox="32 22 336 116" role="img" aria-label="Line drawing of ${esc(s.name.toLowerCase())}">${drawCar(s.shape)}</svg>`;
 $('#gauge').innerHTML = drawGauge();
 $('#stepsHome').innerHTML = STEPS.map(x => `<li><span class="ln"></span><h3>${x.t}</h3><p>${x.s}</p></li>`).join('');
 $('#timeline').innerHTML = STEPS.map(x => `<li><div><h3>${x.t}</h3><p>${x.l}</p></div></li>`).join('');
-$('#tilesHome').innerHTML = STYLES.filter(x => x.home).map(x => `<a class="tile drw" href="#inspiration"><div class="pic">${picOf(x)}</div><div class="ttxt"><span class="eyebrow">${x.tag}</span><h3>${x.name}</h3><p>${x.models.map(m => esc(m.model)).join(' · ')}</p></div></a>`).join('');
+$('#tilesHome').innerHTML = STYLES.filter(x => x.home).map(x => `<a class="tile drw" href="#inspiration"><div class="pic">${picOf(x, false)}</div><div class="ttxt"><span class="eyebrow">${x.tag}</span><h3>${x.name}</h3><p>${x.models.map(m => esc(m.model)).join(' · ')}</p></div></a>`).join('');
 $('#rows').innerHTML = STYLES.map(x => `<article class="srow drw"><div class="pic">${picOf(x)}</div><div><span class="eyebrow">${x.tag}</span><h2>${x.name}</h2><p class="lede">${x.blurb}</p>
   <ul class="mlist">${x.models.map((m, j) => `<li><a href="#get-started" data-pick="${x.id}:${j}" aria-label="Ask about the ${esc(m.make)} ${esc(m.model)}"><span class="mn"><small>${esc(m.make)}</small>${esc(m.model)}</span><span class="go"><span class="gt">Ask about it</span></span></a></li>`).join('')}</ul></div></article>`).join('');
 const srcOf = n => `Source: ${n.src.map(([t, u]) => `<a href="${u}" rel="noopener">${t}</a>`).join(', ')}`;
@@ -706,7 +741,7 @@ addEventListener('scroll', tone, {passive: true});
 addEventListener('resize', tone);
 
 /* gentle reveal on scroll */
-const RV = '.head, .pagehead .eyebrow, .pagehead h1, .pagehead .lede, .pagehead .meta, .pagehead .draft, .hero > div, .card, .steps li, .cta > *, details, .tile, .srow, .tl li, .side, .cols > div, .fuel > div, .hrow, .nrow, .band .wrap > h2, .band .wrap > .eyebrow';
+const RV = '.head, .pagehead .eyebrow, .pagehead h1, .pagehead .lede, .pagehead .meta, .pagehead .draft, .hero > div, .card, .steps li, .cta > *, details, .tile, .srow, .tl li, .side, .cols > div, .fuel > div, .hrow, .nrow, .sh, .band .wrap > h2, .band .wrap > .eyebrow';
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.classList.add('js');
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .05, rootMargin: '0px 0px -4% 0px'});
@@ -716,6 +751,16 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
     el.style.setProperty('--d', ((el.closest('.pagehead') ? idx : idx % 4) * .09).toFixed(2) + 's');
     io.observe(el);
   });
+}
+
+/* showroom video */
+const walk = $('#walk'), walkBtn = $('#walkBtn');
+let walkPaused = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const setWalkBtn = () => { walkBtn.setAttribute('aria-label', walkPaused ? 'Play video' : 'Pause video'); walkBtn.firstElementChild.textContent = walkPaused ? '▶' : '❚❚'; };
+setWalkBtn();
+walkBtn.addEventListener('click', () => { walkPaused = !walkPaused; setWalkBtn(); walkPaused ? walk.pause() : walk.play().catch(() => {}); });
+if ('IntersectionObserver' in window) {
+  new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !walkPaused) walk.play().catch(() => {}); else walk.pause(); }), {threshold: .25}).observe(walk);
 }
 
 /* routing */

@@ -49,7 +49,7 @@ async function handleRequest(request, env) {
     "",
     "----",
     `Sent from the form on metermotors.com, ${when} (US Eastern).`,
-    replyTo ? "Reply to this email to answer the customer directly." : "No email given: reply by phone or WhatsApp.",
+    replyTo ? "Reply to this email to respond to the customer directly." : "No email address provided: please reply by phone or WhatsApp.",
   ].join("\n");
 
   const headers = [

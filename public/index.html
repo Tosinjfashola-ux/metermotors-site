@@ -326,6 +326,40 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .srow .pic:has(video){padding:0!important;position:relative}
 .srow .pic video{width:100%;height:100%;object-fit:cover;display:block}
 .lb video{max-width:100%;max-height:calc(100vh - 170px);border-radius:2px;background:#000}
+
+/* gauge: slow, step-by-step sweep that pauses on each stage */
+@media(prefers-reduced-motion:no-preference){
+.needle{animation:stepsweep 9.5s linear .6s both,idle 2.8s ease-in-out 10.4s infinite alternate}
+.prog{animation:stepfill 9.5s linear .6s both}
+.glab{fill:rgba(255,255,255,.35);animation:glow .6s ease calc(var(--d) + .6s) both}
+@keyframes glow{to{fill:#ffc72c}}
+@keyframes stepsweep{
+ 0%{transform:rotate(150deg);animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 8%{transform:rotate(150deg);animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 20%{transform:rotate(210deg);animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 28%{transform:rotate(210deg);animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 40%{transform:rotate(270deg);animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 48%{transform:rotate(270deg);animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 60%{transform:rotate(330deg);animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 68%{transform:rotate(330deg);animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 82%{transform:rotate(390deg)}100%{transform:rotate(390deg)}}
+@keyframes stepfill{
+ 0%{stroke-dashoffset:1;animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 8%{stroke-dashoffset:1;animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 20%{stroke-dashoffset:.75;animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 28%{stroke-dashoffset:.75;animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 40%{stroke-dashoffset:.5;animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 48%{stroke-dashoffset:.5;animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 60%{stroke-dashoffset:.25;animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 68%{stroke-dashoffset:.25;animation-timing-function:cubic-bezier(.45,0,.25,1)}
+ 82%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+}
+@media(prefers-reduced-motion:reduce){.glab{fill:#ffc72c}}
+/* brand strip: full-colour logos on white in every theme */
+.ticker{background:#fff;border-bottom-color:#e3e6ec}
+.ticker .eyebrow{color:#5a6478}
+.track .logo:hover img,.track img{filter:none!important;opacity:1!important}
+.track img{width:auto;max-width:none}
 </style>
 </head>
 <body>
@@ -342,10 +376,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
   <nav id="nav" aria-label="Main">
    <a href="#home">Home</a>
    <a href="#how-it-works">How it works</a>
-   <a href="#inspiration">Inspiration</a>
-   <a href="#news">Car news</a>
-   <a href="#faq">FAQ</a>
-   <a href="#about">About</a>
+   <a href="#showroom">Showroom</a>
    <a href="#contact">Contact</a>
    <a class="btn n" href="#get-started">Get started</a>
   </nav>
@@ -370,7 +401,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
  <div class="ticker"><span class="eyebrow">Brands we source</span><div class="tmask"><div class="track" id="ticker"></div></div></div>
 
  <div class="band"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">Showroom</span><h2>Cars worth bringing home</h2></div><a class="more" href="#inspiration">Find your style</a></div>
+  <div class="head"><div><span class="eyebrow">Featured</span><h2>Cars worth bringing home</h2></div><a class="more" href="#showroom">Visit the showroom</a></div>
   <div class="showroom">
    <figure class="sh sh-a">
     <video class="lv" data-hd="media/video/rrs-1080.mp4" data-sd="media/video/rrs-720.mp4" poster="media/video/rrs-poster.jpg" muted loop playsinline preload="none" aria-label="Walkaround video of a black Range Rover Sport with a tan leather interior"></video>
@@ -393,13 +424,8 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
  </div></div>
 
  <div class="band"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">Inspiration</span><h2>Start with a style</h2></div><a class="more" href="#inspiration">See all styles</a></div>
+  <div class="head"><div><span class="eyebrow">Styles</span><h2>Start with a style</h2></div><a class="more" href="#showroom">See all styles</a></div>
   <div class="grid three" id="tilesHome"></div>
- </div></div>
-
- <div class="band soft"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">Car news</span><h2>What’s changing for buyers</h2></div><a class="more" href="#news">All news</a></div>
-  <div class="hlist" id="newsHome"></div>
  </div></div>
 
  <div class="band dark"><div class="wrap cta">
@@ -436,15 +462,20 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
   <div class="fuel">
    <div><b>Petrol</b><p>The widest choice of models and years, across every brand.</p></div>
    <div><b>Hybrid</b><p>Lower running costs, with the reach of a petrol engine.</p></div>
-   <div><b>Electric</b><p>Pure EVs are currently free of Nigerian import duty and VAT. <a href="#news">Read the news</a>.</p></div>
+   <div><b>Electric</b><p>Pure EVs are currently free of Nigerian import duty and VAT.</p></div>
   </div>
+ </div></div>
+ <div class="band soft" id="questions"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">FAQ</span><h2>Questions, answered</h2></div></div>
+  <div class="narrow"><div id="faqList"></div></div>
+  <div class="actions"><a class="btn n arrow" href="#get-started">Start your request</a><a class="btn o" href="#contact">Contact us</a></div>
  </div></div>
 </section>
 
-<!-- INSPIRATION -->
-<section data-view="inspiration">
+<!-- SHOWROOM -->
+<section data-view="showroom">
  <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
-  <span class="eyebrow">Inspiration</span><h1>Find the car that fits your life</h1>
+  <span class="eyebrow">Showroom</span><h1>Find the car that fits your life</h1>
   <p class="lede">Real cars to inspire your next purchase, and the most popular models in every style. Pick one to start a request, or ask us about any other car.</p>
  </div></div>
  <div class="band"><div class="wrap">
@@ -460,49 +491,6 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
   <div class="head"><div><span class="eyebrow">Browse by style</span><h2>Six styles, and the models that define them</h2></div></div>
   <div class="rows" id="rows"></div>
   <p class="note" style="margin-top:clamp(56px,7vw,96px)">Photos and drawings show each style. Ask us for photos and current US listings of any model; availability changes daily.</p>
- </div></div>
-</section>
-
-<!-- NEWS -->
-<section data-view="news">
- <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
-  <span class="eyebrow">Car news</span><h1>The market, in brief</h1>
-  <p class="lede">Nigerian import rules and the US car market, summarised and linked to the original reports.</p>
-  <p class="meta" style="margin-top:14px">Updated 30 November 2026. Rules and charges change, so confirm with us before you buy.</p>
- </div></div>
- <div class="band"><div class="wrap">
-  <div class="nlist" id="newsFull"></div>
- </div></div>
-</section>
-
-<!-- FAQ -->
-<section data-view="faq">
- <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
-  <span class="eyebrow">FAQ</span><h1>Questions, answered</h1>
-  <p class="lede">What buyers usually ask before they start.</p>
- </div></div>
- <div class="band"><div class="wrap narrow">
-  <div id="faqList"></div>
-  <div class="actions"><a class="btn n arrow" href="#get-started">Start your request</a><a class="btn o" href="#contact">Contact us</a></div>
- </div></div>
-</section>
-
-<!-- ABOUT -->
-<section data-view="about">
- <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
-  <span class="eyebrow">About</span><h1>A simpler way to buy from the US</h1>
-  <p class="lede">Meter Motors is a car export business that brings vehicles from the United States to Nigeria. We think buying a car abroad should feel as easy as buying one down the road.</p>
- </div></div>
- <div class="band soft"><div class="wrap">
-  <div class="cols">
-   <div><h3>One point of contact</h3><p>Sourcing, buying, shipping, customs clearing and home delivery, handled by the same team throughout.</p></div>
-   <div><h3>Every brand</h3><p>From family SUVs to luxury cars, petrol to fully electric, at auction or from dealers and private sellers.</p></div>
-   <div><h3>Straight answers</h3><p>Clear costs, clear terms and honest advice, even if you're only exploring.</p></div>
-  </div>
- </div></div>
- <div class="band"><div class="wrap narrow">
-  <span class="eyebrow">Our name</span><h2>Why “Meter”?</h2>
-  <p class="lede">Our logo is a gauge: three dial marks and a needle. It stands for measuring every step carefully, from the first search to the day your car arrives.</p>
  </div></div>
 </section>
 
@@ -602,7 +590,6 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
  <div class="band"><div class="wrap narrow legal">
   <h3>Using this website</h3><p>This website gives general information about our services. Submitting the form is a request for us to contact you; it is not an order or a contract.</p>
   <h3>Prices, timings and rules</h3><p>Delivery times, costs, duties and import rules change and depend on each vehicle. Anything shown here is a guide. The terms for your purchase are agreed with you in writing before we buy.</p>
-  <h3>News and links</h3><p>Our news page summarises reports from other publishers and links to them. We are not responsible for content on other websites.</p>
   <h3>Brands and illustrations</h3><p>Vehicle makes and models are named only to describe what customers can ask us to source. Illustrations are generic and do not show any manufacturer's design.</p>
  </div></div>
 </section>
@@ -620,11 +607,10 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
    <a class="brand" href="#home"><svg fill="var(--yellow)" aria-hidden="true"><use href="#logo"/></svg>METER MOTORS</a>
    <p style="margin-top:12px;max-width:36ch">Purchase to door, from the USA to Nigeria.</p>
   </div>
-  <div><h4>Company</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#contact">Contact</a></li></ul></div>
-  <div><h4>Explore</h4><ul><li><a href="#inspiration">Inspiration</a></li><li><a href="#news">Car news</a></li><li><a href="#faq">FAQ</a></li><li><a href="#get-started">Get started</a></li></ul></div>
+  <div><h4>Company</h4><ul><li><a href="#home">Home</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div><h4>Explore</h4><ul><li><a href="#showroom">Showroom</a></li><li><a href="#faq">FAQ</a></li><li><a href="#get-started">Get started</a></li></ul></div>
   <div><h4>Reach us</h4><ul id="footContact"></ul></div>
  </div>
- <div class="footmark" aria-hidden="true">METER MOTORS</div>
  <div class="legalrow"><span>© <span id="yr">2026</span> Meter Motors. All rights reserved.</span><span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a></span></div>
 </footer>
 
@@ -701,7 +687,7 @@ function drawGauge() {
   }
   ['Source', 'Buy', 'Ship', 'Clear', 'Deliver'].forEach((t, i) => {
     const [x, y] = pt(150 + 60 * i, R + 26);
-    g += `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle" fill="rgba(255,255,255,.72)" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4">${t.toUpperCase()}</text>`;
+    g += `<text class="glab" style="--d:${[0, 1.9, 3.8, 5.7, 7.8][i]}s" x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle" fill="rgba(255,255,255,.72)" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4">${t.toUpperCase()}</text>`;
   });
   g += `<g class="needle"><polygon points="${cx},${cy - 2.6} ${cx + R - 38},${cy - .7} ${cx + R - 38},${cy + .7} ${cx},${cy + 2.6}" fill="#ffc72c"/><polygon points="${cx - 28},${cy - 1.6} ${cx},${cy - 2.6} ${cx},${cy + 2.6} ${cx - 28},${cy + 1.6}" fill="#ffc72c" opacity=".55"/></g>`
     + `<circle cx="${cx}" cy="${cy}" r="8" fill="#0b1e40" stroke="#ffc72c" stroke-width="2"/>`
@@ -709,15 +695,6 @@ function drawGauge() {
     + `<text x="${cx}" y="${cy + 122}" text-anchor="middle" fill="rgba(255,255,255,.6)" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3">WEEKS, START TO FINISH</text>`;
   return g;
 }
-const NEWS = [
-  {tag:'Luxury',date:'November 2026',title:'A Mercedes-Benz SL is coming back in 2027',body:'Mercedes-Benz chief executive Ola Källenius has confirmed a comfort-focused, Mercedes-Benz-badged SL roadster for 2027. It will sit alongside the current AMG and Maybach versions rather than replace them. Pricing and engines have not been announced.',src:[['Motor1','https://motor1.com/news/815205/2027-mercedes-benz-sl-variant/'],['Luxe Digital','https://luxe.digital/news/mercedes-benz-sl-roadster-return-2027/']]},
-  {tag:'US auctions',home:1,date:'November 2026',title:'US auction prices hold steady',body:'The Manheim index, which tracks prices at US wholesale car auctions, was unchanged at 206.8 in the first half of November and about 0.7% higher than a year earlier. Steady US prices make budgeting for an auction car easier.',src:[['Cox Automotive','https://www.coxautoinc.com/insights/manheim-used-vehicle-value-index-mid-november-2026-trends/']]},
-  {tag:'New models',date:'October–November 2026',title:'Fresh 2027 models are on the way',body:'A fully redesigned, roomier 2027 Hyundai Tucson goes on sale in the US in early 2027, and Kia has revealed the new 2027 Telluride three-row SUV. Once new models reach US dealers, we can source them like any other car.',src:[['Kelley Blue Book','https://www.kbb.com/car-news/2027-hyundai-tucson-brings-bold-look-new-tech-rugged-capability/'],['Automotive Fleet','https://www.automotive-fleet.com/news/kia-reveals-the-2027-telluride-suv']]},
-  {tag:'Electric',home:1,date:'August 2026',title:'Electric vehicles now free of import duty and VAT',body:'Pure electric vehicles, and extended-range EVs with at least 200 km of electric-only range, are exempt from import duty and VAT. Hybrids still pay both. Reuters reported that about 4,000 EVs received tax waivers in the first half of 2026.',src:[['electrive','https://electrive.com/2026/08/11/nigeria-exempts-electric-vehicles-from-import-duty-and-vat'],['Reuters via Africa.com','https://africa.com/top-10-news/nigerias-ev-push-hindered-by-power-challenges']]},
-  {tag:'Customs',home:1,date:'July 2026',title:'Import duty on vehicles cut, and a Green Tax begins',body:'Nigeria Customs has lowered import duty on used vehicles from 15% to 5%, and on brand-new vehicles from 20% to 10%, under the 2026 fiscal policy measures. A new Green Tax surcharge also began on 1 July 2026. Some reports say other levies have pushed up the cost of tokunbo cars, so the total landed cost is what to compare.',src:[['Premium Times','https://www.premiumtimesng.com/business/business-news/893489-customs-announces-lower-tariffs-on-imported-vehicles-sets-%e2%82%a611tn-revenue-goal.html'],['Channels TV','https://www.channelstv.com/2026/07/02/fg-reduces-import-levies-on-vehicles-customs-begins-green-tax-implementation/']]},
-  {tag:'Market',date:'2026',title:'Car imports more than double',body:'Passenger car imports into Nigeria rose about 146% year on year to ₦1.18 trillion in the first half of 2026, and dealers have been adjusting tokunbo prices as demand climbs.',src:[['Legit.ng','https://www.legit.ng/business-economy/industry/1730282-dealers-release-fresh-prices-tokunbo-cars-imports-surge-n118-trillion-2026/']]},
-  {tag:'Rules',date:'2026',title:'The rules that decide which cars can come in',body:'Customs bars used vehicles more than 12 years old from their year of manufacture, and imported vehicles must be left-hand drive. Checking both before a car is bought in the US avoids costly surprises at the port.',src:[['Legit.ng','https://www.legit.ng/business-economy/industry/1725778-nigeria-car-import-rules-2026-cars-import-age-limit-lhd-rule-levies/']]}
-];
 const FAQ = [
   ['How long does it take?','Usually 6 to 12 weeks from purchase to your door, depending on the vehicle, where it is in the US and shipping schedules.'],
   ['How do I get started?','Fill in the short form on our Get started page. We follow up to talk through options, costs and terms before anything is bought.'],
@@ -727,7 +704,7 @@ const FAQ = [
   ['Can you deliver to my home?','Yes. We deliver your car to your door in Nigeria.'],
   ['What will it cost?','It depends on the car, the auction or seller, shipping and Nigerian duties and levies. We talk you through the costs and terms before you commit.'],
   ['Are there cars that can’t be imported?','Yes. Used vehicles more than 12 years old from their year of manufacture can’t be imported, and imports must be left-hand drive. We keep your search within the rules.'],
-  ['Are electric cars cheaper to import?','Pure electric vehicles are currently exempt from import duty and VAT. Hybrids still pay both. See our car news page for details.'],
+  ['Are electric cars cheaper to import?','Pure electric vehicles are currently exempt from import duty and VAT. Hybrids still pay both.'],
   ['I’m not ready to buy yet. Can we still talk?','Yes. We are always happy to discuss options and terms, even if you are just exploring.']
 ];
 const STATES = ['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue','Borno','Cross River','Delta','Ebonyi','Edo','Ekiti','Enugu','FCT Abuja','Gombe','Imo','Jigawa','Kaduna','Kano','Katsina','Kebbi','Kogi','Kwara','Lagos','Nasarawa','Niger','Ogun','Ondo','Osun','Oyo','Plateau','Rivers','Sokoto','Taraba','Yobe','Zamfara'];
@@ -775,12 +752,10 @@ const picOf = (s, usePhoto = true) => usePhoto && s.video ? `<video class="lv" d
 $('#gauge').innerHTML = drawGauge();
 $('#stepsHome').innerHTML = STEPS.map(x => `<li><span class="ln"></span><h3>${x.t}</h3><p>${x.s}</p></li>`).join('');
 $('#timeline').innerHTML = STEPS.map(x => `<li><div><h3>${x.t}</h3><p>${x.l}</p></div></li>`).join('');
-$('#tilesHome').innerHTML = STYLES.filter(x => x.home).map(x => `<a class="tile drw" href="#inspiration"><div class="pic">${picOf(x, false)}</div><div class="ttxt"><span class="eyebrow">${x.tag}</span><h3>${x.name}</h3><p>${x.models.map(m => esc(m.model)).join(' · ')}</p></div></a>`).join('');
+$('#tilesHome').innerHTML = STYLES.filter(x => x.home).map(x => `<a class="tile drw" href="#showroom"><div class="pic">${picOf(x, false)}</div><div class="ttxt"><span class="eyebrow">${x.tag}</span><h3>${x.name}</h3><p>${x.models.map(m => esc(m.model)).join(' · ')}</p></div></a>`).join('');
 $('#rows').innerHTML = STYLES.map(x => `<article class="srow drw"><div class="pic">${picOf(x)}</div><div><span class="eyebrow">${x.tag}</span><h2>${x.name}</h2><p class="lede">${x.blurb}</p>
   <ul class="mlist">${x.models.map((m, j) => `<li><a href="#get-started" data-pick="${x.id}:${j}" aria-label="Ask about the ${esc(m.make)} ${esc(m.model)}"><span class="mn"><small>${esc(m.make)}</small>${esc(m.model)}</span><span class="go"><span class="gt">Ask about it</span></span></a></li>`).join('')}</ul></div></article>`).join('');
 const srcOf = n => `Source: ${n.src.map(([t, u]) => `<a href="${u}" rel="noopener">${t}</a>`).join(', ')}`;
-$('#newsFull').innerHTML = NEWS.map(n => `<article class="nrow"><div class="nmeta"><span class="eyebrow">${n.tag}</span><span class="meta">${n.date}</span></div><div><h3>${n.title}</h3><p>${n.body}</p><p class="src">${srcOf(n)}</p></div></article>`).join('');
-$('#newsHome').innerHTML = NEWS.filter(n => n.home).map(n => `<a class="hrow" href="#news"><span class="eyebrow">${n.tag} · ${n.date}</span><span class="ht">${n.title}</span><span class="go" aria-hidden="true">→</span></a>`).join('');
 $('#faqList').innerHTML = FAQ.map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
 /* contact details from CONFIG */
@@ -805,9 +780,23 @@ $('#yr').textContent = new Date().getFullYear();
 
 /* brand strip */
 /* Logo files live in the brands folder; h is the display height in pixels, tuned so each logo looks the same size */
-const BRANDS = [['Toyota','toyota',40], ['Lexus','lexus',38], ['Land Rover','landrover',36], ['Mercedes-Benz','mercedes',48], ['BMW','bmw',46], ['Porsche','porsche',54],
-  ['Audi','audi',42], ['Honda','honda',44], ['Tesla','tesla',50], ['Hyundai','hyundai',34], ['Kia','kia',22]];
-$('#ticker').innerHTML = [...BRANDS, ...BRANDS].map(([name, file, h], i) => `<span class="logo"${i >= BRANDS.length ? ' aria-hidden="true"' : ''}><img src="brands/${file}.png" alt="${i >= BRANDS.length ? '' : name}" style="height:${h}px" decoding="async"></span>`).join('');
+/* [name, file, display height, file width] (every logo file is 120px tall) */
+const BRANDS = [['Toyota','toyota',40,175], ['Lexus','lexus',38,283], ['Land Rover','landrover',36,229], ['Mercedes-Benz','mercedes',48,120], ['BMW','bmw',46,120], ['Porsche','porsche',54,92],
+  ['Audi','audi',42,194], ['Honda','honda',44,184], ['Tesla','tesla',50,98], ['Hyundai','hyundai',34,239], ['Kia','kia',22,507]];
+const logoSet = hide => BRANDS.map(([name, file, h, w]) => `<span class="logo"${hide ? ' aria-hidden="true"' : ''}><img src="brands/${file}.png" alt="${hide ? '' : name}" width="${Math.round(w * h / 120)}" height="${h}" decoding="async"></span>`).join('');
+/* Repeat the logos until one half of the strip is wider than the screen, so the loop never shows a gap on any screen size */
+function fillTicker() {
+  const track = $('#ticker'), box = track.parentElement;
+  if (!box.clientWidth) return;
+  track.innerHTML = logoSet(false);
+  const setW = track.scrollWidth; if (!setW) return;
+  const copies = Math.max(1, Math.ceil(box.clientWidth / setW));
+  let half = logoSet(false); for (let k = 1; k < copies; k++) half += logoSet(true);
+  track.innerHTML = half + half.replace(/<span class="logo">/g, '<span class="logo" aria-hidden="true">').replace(/alt="[^"]*"/g, 'alt=""');
+  track.style.animationDuration = (setW * copies / 45).toFixed(1) + 's';
+}
+fillTicker();
+let tickT; addEventListener('resize', () => { clearTimeout(tickT); tickT = setTimeout(fillTicker, 200); });
 
 /* header contrasts with the section beneath it: white over navy, navy over white */
 const hdr = document.querySelector('header');
@@ -896,12 +885,15 @@ document.addEventListener('click', e => {
 /* routing */
 const views = [...document.querySelectorAll('[data-view]')].map(v => v.dataset.view);
 function show() {
-  const id = location.hash.slice(1) === 'services' ? 'how-it-works' : location.hash.slice(1);
+  const raw = location.hash.slice(1);
+  const id = ({services: 'how-it-works', faq: 'how-it-works', inspiration: 'showroom'})[raw] || raw;
   const v = views.includes(id) ? id : 'home';
   document.querySelectorAll('[data-view]').forEach(s => s.classList.toggle('on', s.dataset.view === v));
   document.querySelectorAll('nav a').forEach(a => a.getAttribute('href') === '#' + v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
   $('#nav').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded','false');
   window.scrollTo(0, 0);
+  if (raw === 'faq') requestAnimationFrame(() => $('#questions').scrollIntoView());
+  if (v === 'home') requestAnimationFrame(fillTicker);
   requestAnimationFrame(tone);
   document.title = v === 'home' ? 'Meter Motors' : 'Meter Motors · ' + (document.querySelector(`[data-view="${v}"] h1`)?.textContent || '');
 }

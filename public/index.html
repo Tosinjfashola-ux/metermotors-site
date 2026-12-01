@@ -320,11 +320,14 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 @media(max-width:860px){.showroom{grid-template-columns:minmax(0,1fr)}.sh-a,.sh-b,.sh-c,.sh-d{grid-column:auto}.sh-b{aspect-ratio:4/5}.sh-c{aspect-ratio:4/3}}
 
 /* gallery + viewer */
-.gal{columns:3 300px;column-gap:16px}
-.gitem{break-inside:avoid;margin:0 0 20px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:28px 18px}
+.gitem{margin:0;min-width:0}
 .soft .srow .pic:not(:has(img)){background:var(--bg)}
-.gitem button{display:block;width:100%;padding:0;border:0;cursor:zoom-in;overflow:hidden;border-radius:4px;background:var(--soft)}
-.gitem img{display:block;width:100%;height:auto;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.gitem button{display:block;position:relative;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;border-radius:4px;background:var(--soft)}
+.gitem img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.gitem img.fit{object-fit:contain}
+.gitem img.bgb{object-fit:cover;filter:blur(18px) brightness(.82) saturate(1.1);transform:scale(1.2)}
+.gitem button:hover img.bgb{transform:scale(1.25)}
 .gitem button:hover img{transform:scale(1.04)}
 .gitem figcaption{margin-top:10px;font:600 11px/1.4 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 .lb{position:fixed;inset:0;z-index:60;background:rgba(5,13,31,.94);display:flex;align-items:center;justify-content:center;padding:64px 80px}
@@ -753,28 +756,28 @@ const REELS = [
   {f:'rrs-reel', cap:'Range Rover Sport'}
 ];
 const GALLERY = [
-  {f:'urus', cap:'Lamborghini Urus', cat:'suv', w:1200, h:2133},
-  {f:'porsche-911', cap:'Porsche 911', cat:'sports', w:939, h:1200},
+  {f:'urus', pos:'50% 47%', cap:'Lamborghini Urus', cat:'suv', w:1200, h:2133},
+  {f:'porsche-911', pos:'50% 59%', cap:'Porsche 911', cat:'sports', w:939, h:1200},
   {f:'range-rover-blue', cap:'Range Rover', cat:'suv', w:640, h:480},
   {f:'g63-green', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:900},
-  {f:'gle-coupe', cap:'Mercedes-AMG GLE Coupé', cat:'suv', w:1200, h:1600},
+  {f:'gle-coupe', pos:'50% 52%', cap:'Mercedes-AMG GLE Coupé', cat:'suv', w:1200, h:1600},
   {f:'rrs-cockpit', cap:'Range Rover Sport · cockpit', cat:'interior', w:800, h:600},
-  {f:'g63-grey', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:1575},
+  {f:'g63-grey', pos:'50% 64%', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:1575},
   {f:'gls-silver', cap:'Mercedes-Benz GLS', cat:'suv', w:800, h:600},
   {f:'bmw-7', cap:'BMW 7 Series', cat:'sedan', w:1200, h:900},
   {f:'g63-interior', cap:'Mercedes-AMG G 63 · interior', cat:'interior', w:1200, h:900},
   {f:'cybertruck-front', cap:'Tesla Cybertruck', cat:'pickup', w:1200, h:900},
-  {f:'ram-1500', cap:'Ram 1500', cat:'pickup', w:928, h:1200},
+  {f:'ram-1500', pos:'50% 65%', cap:'Ram 1500', cat:'pickup', w:928, h:1200},
   {f:'rrs-blue', cap:'Range Rover Sport', cat:'suv', w:800, h:600},
   {f:'accord-black', cap:'Honda Accord', cat:'sedan', w:1200, h:900},
   {f:'lexus-rx', cap:'Lexus RX 350', cat:'suv', w:1200, h:900},
-  {f:'gle-350', cap:'Mercedes-Benz GLE 350', cat:'suv', w:1200, h:1600},
+  {f:'gle-350', pos:'50% 84%', cap:'Mercedes-Benz GLE 350', cat:'suv', w:1200, h:1600},
   {f:'amg-e-front', cap:'Mercedes-AMG E-Class', cat:'sedan', w:1200, h:900},
   {f:'rrs-interior', cap:'Range Rover Sport · interior', cat:'interior', w:800, h:600},
-  {f:'g63-blue', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:785},
-  {f:'highlander', cap:'Toyota Highlander Limited', cat:'suv', w:1200, h:675},
-  {f:'gle-green', cap:'Mercedes-Benz GLE', cat:'suv', w:1200, h:881},
-  {f:'gle-silver', cap:'Mercedes-Benz GLE', cat:'suv', w:1200, h:581},
+  {f:'g63-blue', pos:'58% 50%', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:785},
+  {f:'highlander', pos:'100% 50%', cap:'Toyota Highlander Limited', cat:'suv', w:1200, h:675},
+  {f:'gle-green', pos:'100% 50%', cap:'Mercedes-Benz GLE', cat:'suv', w:1200, h:881},
+  {f:'gle-silver', fit:'contain', cap:'Mercedes-Benz GLE', cat:'suv', w:1200, h:581},
   {f:'rrs-grey', cap:'Range Rover Sport', cat:'suv', w:800, h:600}
 ];
 
@@ -868,7 +871,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 }
 
 /* gallery */
-$('#gal').innerHTML = GALLERY.map((g, i) => `<figure class="gitem" data-cat="${g.cat}"><button type="button" data-i="${i}" aria-label="View larger photo: ${esc(g.cap)}"><img src="media/gallery/${g.f}-sm.jpg" width="${g.w}" height="${g.h}" alt="${esc(g.cap)}" loading="lazy" decoding="async"></button><figcaption>${esc(g.cap)}</figcaption></figure>`).join('');
+$('#gal').innerHTML = GALLERY.map((g, i) => `<figure class="gitem" data-cat="${g.cat}"><button type="button" data-i="${i}" aria-label="View larger photo: ${esc(g.cap)}">${g.fit ? `<img class="bgb" src="media/gallery/${g.f}-sm.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">` : ''}<img${g.fit ? ' class="fit"' : ''} src="media/gallery/${g.f}-sm.jpg" width="${g.w}" height="${g.h}" alt="${esc(g.cap)}"${g.pos ? ` style="object-position:${g.pos}"` : ''} loading="lazy" decoding="async"></button><figcaption>${esc(g.cap)}</figcaption></figure>`).join('');
 $('#reels').innerHTML = REELS.map((r, i) => `<figure class="reel"><video class="lv" data-hd="media/video/${r.f}.mp4" poster="media/video/${r.f}-poster.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><button type="button" class="reel-open" data-r="${i}" aria-label="Play video full screen: ${esc(r.cap)}"></button><figcaption>${esc(r.cap)}</figcaption></figure>`).join('');
 
 /* full-screen viewer for photos and videos */

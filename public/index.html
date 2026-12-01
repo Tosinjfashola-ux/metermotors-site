@@ -29,7 +29,7 @@
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:Outfit,system-ui,sans-serif;text-wrap:balance;margin:0;font-weight:300}
 h1{font-size:clamp(40px,5.8vw,72px);line-height:1.03;letter-spacing:-.025em}
 h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.02em}
@@ -140,11 +140,32 @@ textarea{min-height:120px;resize:vertical}
 /* legal, contact, footer */
 .legal h3{margin:36px 0 10px}.legal p,.legal li{color:var(--mute);max-width:75ch}.legal ul{padding-left:20px}
 .draft{display:inline-block;margin-top:20px;font:600 11px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);color:var(--mute)}
-.contact{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
-.contact .card .meta{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-.contact .card b{display:block;font:300 24px/1.25 Outfit,system-ui,sans-serif;margin-top:10px;overflow-wrap:anywhere}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.contact{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ccard{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:30px 30px 26px;color:inherit;text-decoration:none;transition:border-color .25s,transform .25s,box-shadow .25s}
+a.ccard:hover{border-color:var(--blue-ink);transform:translateY(-2px);box-shadow:0 14px 34px -22px rgba(20,32,54,.45)}
+.ccard .ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:light-dark(#eaf0fa,#22304a);color:var(--blue-ink);margin-bottom:14px}
+.ccard .ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ccard .k{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.ccard .v{font:400 clamp(20px,1.7vw,25px)/1.25 Outfit,system-ui,sans-serif;color:var(--ink);overflow-wrap:anywhere}
+.ccard .d{font-size:14.5px;color:var(--mute);margin:4px 0 0}
+.ccard .go{margin-top:auto;padding-top:18px;font:600 12px Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--blue-ink)}
+.ccard .go::after{content:" \2192";display:inline-block;transition:transform .25s}
+a.ccard:hover .go::after{transform:translateX(4px)}
+.cfeature{background:var(--deep);color:#dfe6f2;border-radius:6px;padding:40px 36px;display:flex;flex-direction:column;align-items:flex-start;position:relative;overflow:hidden}
+.cfeature::before{content:"";position:absolute;right:-90px;top:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,199,44,.16),transparent);pointer-events:none}
+.cfeature .eyebrow{color:var(--yellow)}
+.cfeature h2{color:#fff;font:300 clamp(26px,2.3vw,34px)/1.15 Outfit,system-ui,sans-serif;margin:12px 0 12px}
+.cfeature p{margin:0 0 26px;color:#c3cde0}
+.cnext{list-style:none;margin:auto 0 0;padding:28px 0 0;border-top:1px solid rgba(255,255,255,.12);display:grid;gap:14px;width:100%}
+.cnext li{display:flex;gap:16px;align-items:baseline;color:#dfe6f2;font-size:15px}
+.cnext b{font:600 12px Inter,system-ui,sans-serif;letter-spacing:.12em;color:var(--yellow)}
+.cfeature .btn{margin-bottom:6px}
+@media(max-width:980px){.contact-grid{grid-template-columns:1fr}.cnext{margin-top:28px}}
+@media(max-width:620px){.contact{grid-template-columns:1fr}.ccard{padding:24px}}
 .cta{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
-footer{background:#101b31;color:#aab6cc;padding:64px max(5vw,20px) 32px}
+main{flex:1 0 auto}
+footer{flex-shrink:0;background:#101b31;color:#aab6cc;padding:64px max(5vw,20px) 32px}
 footer .wrap{display:grid;gap:32px;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr))}
 footer a{color:#e9edf5;text-decoration:none}footer a:hover{color:var(--yellow)}
 footer h4{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#7f8ca6;margin:0 0 16px}
@@ -239,7 +260,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .fuel p{color:var(--mute);margin-top:16px;max-width:34ch}
 .pic{display:grid;place-items:center;background:var(--soft);aspect-ratio:16/10;overflow:hidden}
 .pic svg{width:100%;height:auto}
-.pic:has(img){padding:0!important}.pic img{width:100%;height:100%;object-fit:cover}
+.pic:has(img){padding:0!important;position:relative}.pic > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .rows{display:grid;gap:clamp(72px,10vw,136px)}
 .srow{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
 .srow:nth-child(even) .pic{order:2}
@@ -259,7 +280,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .tile{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:border-color .3s,box-shadow .4s}
 .tile .pic{padding:8%;border-bottom:1px solid var(--line)}
 .tile.ph .pic{aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
-.tile.ph .pic img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.tile.ph .pic img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .tile.ph:hover .pic img{transform:scale(1.045)}
 .ttxt{padding:22px 24px 26px}
 .ttxt .eyebrow{margin-bottom:8px}
@@ -503,11 +524,24 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 <!-- CONTACT -->
 <section data-view="contact">
  <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
-  <span class="eyebrow">Contact</span><h1>Let’s talk</h1>
-  <p class="lede">The quickest way to start is the <a href="#get-started">online form</a>. You can also reach us on any of our numbers.</p>
+  <span class="eyebrow">Contact</span><h1>Speak with our team</h1>
+  <p class="lede">Whether you have a specific car in mind or would like guidance on what to import, we're here to help. Reach us directly, or start with a short request online.</p>
  </div></div>
- <div class="band"><div class="wrap">
-  <div class="contact" id="contactCards"></div>
+ <div class="band contact-band"><div class="wrap">
+  <div class="contact-grid">
+   <div class="contact" id="contactCards"></div>
+   <aside class="cfeature">
+    <span class="eyebrow">Online request</span>
+    <h2>Prefer to start online?</h2>
+    <p>Tell us the car, your budget and your timeline. It takes about two minutes, and we follow up to discuss options and terms.</p>
+    <a class="btn y" href="#get-started">Start your request</a>
+    <ul class="cnext">
+     <li><b>01</b><span>We review your request</span></li>
+     <li><b>02</b><span>We share options and terms</span></li>
+     <li><b>03</b><span>We source, ship and deliver</span></li>
+    </ul>
+   </aside>
+  </div>
  </div></div>
 </section>
 
@@ -644,7 +678,7 @@ const STEPS = [
 ];
 /* Styles for the Inspiration page. Once you have your own photos, set photo to the image path, e.g. "images/luxury-suv.jpg". */
 const STYLES = [
-  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'media/gallery/rrs-2022.jpg', tile:'media/gallery/gle-coupe-sm.jpg', tilePos:'50% 63%', tileAlt:'Mercedes-AMG GLE Coupé', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
+  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'media/gallery/rrs-2022.jpg', tile:'media/gallery/gle-coupe-sm.jpg', tilePos:'50% 52%', tileAlt:'Mercedes-AMG GLE Coupé', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
    models:[{make:'Land Rover', model:'Range Rover Sport'}, {make:'Mercedes-Benz', model:'GLE'}, {make:'Lexus', model:'GX'}]},
   {id:'family', name:'Family SUVs', shape:'family', tag:'Space', home:1, photo:'media/gallery/highlander.jpg', tile:'media/gallery/highlander-sm.jpg', tilePos:'55% 60%', tileAlt:'Toyota Highlander', video:{hd:'media/video/highlander-1080.mp4', sd:'media/video/highlander-720.mp4', poster:'media/video/highlander-poster.jpg', label:'Walkaround video of a grey Toyota Highlander Limited'}, blurb:'Three rows of seats and room for everyone.',
    models:[{make:'Toyota', model:'Highlander'}, {make:'Honda', model:'Pilot'}, {make:'Kia', model:'Telluride'}]},
@@ -654,7 +688,7 @@ const STYLES = [
    models:[{make:'Porsche', model:'911'}, {make:'Ford', model:'Mustang'}, {make:'Chevrolet', model:'Corvette'}]},
   {id:'pickup', name:'Pickups', shape:'pickup', tag:'Capability', photo:'', blurb:'Built for work, family and rough roads.',
    models:[{make:'Toyota', model:'Tacoma'}, {make:'Ford', model:'F-150'}, {make:'Toyota', model:'Tundra'}]},
-  {id:'electric', name:'Electric and hybrid', shape:'ev', tag:'Efficiency', home:1, photo:'media/gallery/cybertruck.jpg', tile:'media/gallery/cybertruck-sm.jpg', tilePos:'50% 55%', tileAlt:'Tesla Cybertruck', blurb:'Lower running costs, and pure EVs are currently free of Nigerian import duty and VAT.',
+  {id:'electric', name:'Electric and hybrid', shape:'ev', tag:'Efficiency', home:1, photo:'media/gallery/cybertruck-front.jpg', tile:'media/gallery/cybertruck-front-tile.jpg', tilePos:'50% 50%', tileAlt:'Tesla Cybertruck', blurb:'Lower running costs, and pure EVs are currently free of Nigerian import duty and VAT.',
    models:[{make:'Tesla', model:'Cybertruck', fuel:'Electric'}, {make:'Tesla', model:'Model Y', fuel:'Electric'}, {make:'Lexus', model:'RX Hybrid', fuel:'Hybrid'}]}
 ];
 /* Line drawings: b = body, g = glass and mirror, d = door and character lines, h = headlight, w = wheel centres */
@@ -731,7 +765,6 @@ const GALLERY = [
   {f:'urus', cap:'Lamborghini Urus', cat:'suv', w:1200, h:2133},
   {f:'range-rover-blue', cap:'Range Rover', cat:'suv', w:640, h:480},
   {f:'g63-green', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:900},
-  {f:'cybertruck', cap:'Tesla Cybertruck', cat:'pickup', w:1200, h:900},
   {f:'gle-coupe', cap:'Mercedes-AMG GLE Coupé', cat:'suv', w:1200, h:1600},
   {f:'rrs-cockpit', cap:'Range Rover Sport · cockpit', cat:'interior', w:800, h:600},
   {f:'g63-grey', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:1575},
@@ -767,17 +800,25 @@ const srcOf = n => `Source: ${n.src.map(([t, u]) => `<a href="${u}" rel="noopene
 $('#faqList').innerHTML = FAQ.map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
 
 /* contact details from CONFIG */
-const contactItems = [];
-CONFIG.phones.forEach(p => contactItems.push(['Phone', p, 'tel:' + p.replace(/[^+\d]/g,'')]));
-if (CONFIG.whatsapp) contactItems.push(['WhatsApp', CONFIG.whatsappLabel || '+' + CONFIG.whatsapp, 'https://wa.me/' + CONFIG.whatsapp]);
-if (CONFIG.email) contactItems.push(['Email', CONFIG.email, 'mailto:' + CONFIG.email]);
-if (CONFIG.instagram) contactItems.push(['Instagram', '@' + CONFIG.instagram, 'https://instagram.com/' + CONFIG.instagram]);
-if (CONFIG.address) contactItems.push(['US office', CONFIG.address, '']);
+const IC = {
+  phone: '<svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>',
+  chat: '<svg viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01" stroke-width="2.4"/></svg>',
+  mail: '<svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>',
+  pin: '<svg viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>',
+  ig: '<svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-width="2.4"/></svg>'
+};
+const contactItems = [];   // [icon, label, value, link, description, action]  (also used by the footer)
+CONFIG.phones.forEach(p => contactItems.push(['phone', 'Call our team', p, 'tel:' + p.replace(/[^+\d]/g,''), 'Speak directly with us about sourcing, pricing and timelines.', 'Call now']));
+if (CONFIG.whatsapp) contactItems.push(['chat', 'Message us on WhatsApp', CONFIG.whatsappLabel || '+' + CONFIG.whatsapp, 'https://wa.me/' + CONFIG.whatsapp, 'Send a message, or share photos and links of cars you like.', 'Start a chat']);
+if (CONFIG.email) contactItems.push(['mail', 'Email enquiries', CONFIG.email, 'mailto:' + CONFIG.email, 'For detailed requests, documents and quotations.', 'Send an email']);
+if (CONFIG.instagram) contactItems.push(['ig', 'Follow us', '@' + CONFIG.instagram, 'https://instagram.com/' + CONFIG.instagram, 'See the latest cars we have sourced.', 'View profile']);
+if (CONFIG.address) contactItems.push(['pin', 'Our US base', CONFIG.address, '', 'Where our team sources and purchases vehicles for clients.', '']);
 const direct = CONFIG.phones.length || CONFIG.whatsapp || CONFIG.email;
-$('#contactCards').innerHTML = contactItems.map(([k,v,h]) => `<div class="card"><span class="meta">${esc(k)}</span><b>${h ? `<a href="${esc(h)}">${esc(v)}</a>` : esc(v)}</b></div>`).join('')
-  + (direct ? '' : '<div class="card"><span class="meta">Phone, WhatsApp and email</span><b>Coming soon</b><p>In the meantime, send us your request through the online form.</p></div>')
-  + '<div class="card"><span class="meta">Online</span><b><a href="#get-started">Start your request</a></b><p>Takes about two minutes.</p></div>';
-$('#footContact').innerHTML = contactItems.map(([k,v,h]) => `<li>${h ? `<a href="${esc(h)}">${esc(v)}</a>` : esc(v)}</li>`).join('') + (direct ? '' : '<li><a href="#get-started">Online form</a></li>');
+$('#contactCards').innerHTML = contactItems.map(([ic, k, v, h, d, go]) => {
+  const inner = `<span class="ic">${IC[ic]}</span><span class="k">${esc(k)}</span><span class="v">${esc(v)}</span><p class="d">${esc(d)}</p>${go ? `<span class="go">${esc(go)}</span>` : ''}`;
+  return h ? `<a class="ccard" href="${esc(h)}"${h.startsWith('http') ? ' rel="noopener"' : ''}>${inner}</a>` : `<div class="ccard">${inner}</div>`;
+}).join('') + (direct ? '' : '<div class="ccard"><span class="k">Phone, WhatsApp and email</span><span class="v">Coming soon</span><p class="d">In the meantime, send us your request through the online form.</p></div>');
+$('#footContact').innerHTML = contactItems.map(([, , v, h]) => `<li>${h ? `<a href="${esc(h)}">${esc(v)}</a>` : esc(v)}</li>`).join('') + (direct ? '' : '<li><a href="#get-started">Online form</a></li>');
 
 /* form options */
 $('#f-state').innerHTML = '<option value="">Choose a state</option>' + STATES.map(s => `<option>${s}</option>`).join('');

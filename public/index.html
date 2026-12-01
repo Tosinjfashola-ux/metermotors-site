@@ -628,6 +628,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 const CONFIG = {
   phones: ["+1 434 310 4039"],
   whatsapp: "2348085283193",  // digits only, with country code
+  whatsappLabel: "+234 808 528 3193",
   email: "hello@metermotors.com",
   address: "Maryland, USA", // office address
   instagram: "",       // handle without @
@@ -768,7 +769,7 @@ $('#faqList').innerHTML = FAQ.map(([q,a]) => `<details><summary>${q}</summary><p
 /* contact details from CONFIG */
 const contactItems = [];
 CONFIG.phones.forEach(p => contactItems.push(['Phone', p, 'tel:' + p.replace(/[^+\d]/g,'')]));
-if (CONFIG.whatsapp) contactItems.push(['WhatsApp', '+' + CONFIG.whatsapp, 'https://wa.me/' + CONFIG.whatsapp]);
+if (CONFIG.whatsapp) contactItems.push(['WhatsApp', CONFIG.whatsappLabel || '+' + CONFIG.whatsapp, 'https://wa.me/' + CONFIG.whatsapp]);
 if (CONFIG.email) contactItems.push(['Email', CONFIG.email, 'mailto:' + CONFIG.email]);
 if (CONFIG.instagram) contactItems.push(['Instagram', '@' + CONFIG.instagram, 'https://instagram.com/' + CONFIG.instagram]);
 if (CONFIG.address) contactItems.push(['US office', CONFIG.address, '']);
@@ -951,7 +952,7 @@ form.addEventListener('submit', async e => {
   $('#doneTitle').textContent = sent ? 'Thank you, we have your request' : 'Your request is ready';
   $('#doneText').textContent = sent
     ? `Your reference is ${ref}. We'll follow up to discuss options and terms.`
-    : (btns.length ? `Your reference is ${ref}. Send it to us with one of the buttons below and we'll follow up from there.${CONFIG.whatsapp ? ' WhatsApp number: +' + CONFIG.whatsapp + '.' : ''}${CONFIG.email ? ' Email: ' + CONFIG.email + '.' : ''}`
+    : (btns.length ? `Your reference is ${ref}. Send it to us with one of the buttons below and we'll follow up from there.${CONFIG.whatsapp ? ' WhatsApp number: ' + (CONFIG.whatsappLabel || '+' + CONFIG.whatsapp) + '.' : ''}${CONFIG.email ? ' Email: ' + CONFIG.email + '.' : ''}`
       : `Your reference is ${ref}. Copy your details below and keep them handy; our contact numbers will be listed on the Contact page.`);
   form.hidden = true; $('#formIntro').hidden = true; $('#done').hidden = false; window.scrollTo(0, 0); tone();
   if (sent) { try { localStorage.removeItem('mm-draft'); } catch (x) {} }

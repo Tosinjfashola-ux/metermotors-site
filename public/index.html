@@ -893,7 +893,7 @@ function show() {
   $('#nav').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded','false');
   window.scrollTo(0, 0);
   if (raw === 'faq') requestAnimationFrame(() => $('#questions').scrollIntoView());
-  if (v === 'home') requestAnimationFrame(fillTicker);
+  if (v === 'home') fillTicker();
   requestAnimationFrame(tone);
   document.title = v === 'home' ? 'Meter Motors' : 'Meter Motors · ' + (document.querySelector(`[data-view="${v}"] h1`)?.textContent || '');
 }

@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meter Motors</title>
+<meta name="description" content="Meter Motors sources, buys, ships, clears and delivers cars from the USA to your door in Nigeria. Purchase to door.">
+<meta property="og:title" content="Meter Motors · Cars from the USA to your door in Nigeria">
+<meta property="og:description" content="Sourcing, auction buying, shipping, customs clearing and home delivery. Purchase to door, in 6 to 12 weeks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://metermotors.com">
+<meta name="theme-color" content="#0b1e40">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -10 117 121'%3E%3Crect x='-12' y='-10' width='117' height='121' rx='22' fill='%230b1e40'/%3E%3Cg fill='%23ffc72c'%3E%3Crect x='0' y='0' width='10' height='34.4'/%3E%3Crect x='41.67' y='0' width='10' height='34.4'/%3E%3Crect x='83.33' y='0' width='10' height='34.4'/%3E%3Cpolygon points='59,45.6 69.2,45.6 43.2,100.9 33,100.9'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: assured, quiet luxury; a car importer you trust with a big purchase.
+   IDEA: the Meter gauge reading "purchase to door": five steps on a fine-line dial.
+   PICTURE: line drawings of each car on soft grey, like a coachbuilder's catalogue.
+   COLOUR and TYPE: deep navy, white, royal-blue accents, yellow only as a fine highlight; light Outfit headlines, Inter text.
+   LAYOUT: navy hero, generous white space, hairline dividers, square corners. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#060f22);--soft:light-dark(#f4f5f8,#0a1730);--card:light-dark(#ffffff,#0c1a35);
+ --ink:light-dark(#0b1e40,#e9edf5);--mute:light-dark(#5a6478,#9aa6bd);--line:light-dark(#e3e6ec,#1c2a48);
+ --blue:#0a3a8c;--blue-ink:light-dark(#0a3a8c,#9dbbff);--navy:#0b1e40;--deep:light-dark(#0b1e40,#081631);--yellow:#ffc72c;
+ --draw:light-dark(#0b1e40,#d9e2f2);--paper:light-dark(#ffffff,#0f1f3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;text-wrap:balance;margin:0;font-weight:300}
+h1{font-size:clamp(40px,5.8vw,72px);line-height:1.03;letter-spacing:-.025em}
+h2{font-size:clamp(30px,3.6vw,44px);line-height:1.1;letter-spacing:-.02em}
+h3{font-size:20px;font-weight:500;line-height:1.25}
+p{margin:0}
+a{color:var(--blue-ink)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px)}
+.soft{background:var(--soft)}
+.dark{background:var(--deep);color:#fff}
+.dark h2,.dark h3{color:#fff}
+.eyebrow{display:block;font:600 12px/1.4 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-ink);margin-bottom:18px}
+.dark .eyebrow,.hero-band .eyebrow{color:var(--yellow)}
+.lede{font-size:18px;color:var(--mute);max-width:60ch;margin-top:20px}
+.dark .lede,.hero-band .lede{color:#b9c4d9}
+.y{color:var(--yellow)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;padding:14px max(5vw,20px);max-width:1240px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font:400 17px Outfit,system-ui,sans-serif;letter-spacing:.16em;white-space:nowrap}
+.brand svg{width:22px;height:24px;flex:none}
+nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+nav a{color:var(--ink);text-decoration:none;padding:10px 12px;font-size:14px;font-weight:500;position:relative}
+nav a:not(.btn)::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:1px;background:currentColor;transform:scaleX(0);transition:transform .2s}
+nav a:not(.btn):hover::after,nav a[aria-current=page]::after{transform:scaleX(1)}
+nav a[aria-current=page]{color:var(--blue-ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:2px;border:1px solid transparent;font:600 13px/1 Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn.y{background:var(--yellow);color:#0b1e40}.btn.y:hover{background:#ffd457}
+.btn.n{background:light-dark(#0b1e40,#ffc72c);color:light-dark(#ffffff,#0b1e40)}.btn.n:hover{background:light-dark(#0a3a8c,#ffd457)}
+.btn.o{background:transparent;color:inherit;border-color:currentColor}
+.dark .btn.o{color:#fff;border-color:rgba(255,255,255,.45)}.dark .btn.o:hover{border-color:#fff}
+nav .btn{min-height:42px;padding:0 18px;margin-left:12px}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+.menu{display:none;margin-left:auto;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:2px;background:transparent;color:var(--ink);font:600 12px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+@media(max-width:1020px){.menu{display:inline-flex;align-items:center}nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:4px max(5vw,20px) 20px;flex-direction:column;align-items:stretch}nav.open{display:flex}nav a{padding:14px 0;font-size:16px;border-bottom:1px solid var(--line)}nav a:not(.btn)::after{display:none}nav .btn{margin:18px 0 0;border-bottom:0}}
+[data-view]{display:none}[data-view].on{display:block}
+/* hero */
+.hero-band{background:var(--deep);color:#fff;padding:clamp(48px,7vw,100px) max(5vw,20px) clamp(40px,5vw,64px);position:relative;overflow:hidden}
+.hero-band::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 75% at 80% 38%,rgba(28,85,184,.45),transparent 70%);pointer-events:none}
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.gauge{width:100%;height:auto;display:block;max-width:560px;justify-self:end}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.gauge{max-width:440px;justify-self:center}}
+.needle{transform-box:view-box;transform-origin:260px 270px;transform:rotate(30deg)}
+@media(prefers-reduced-motion:no-preference){.needle{animation:sweep 2.4s cubic-bezier(.22,.8,.2,1) .3s both}.prog{animation:fill 2.4s cubic-bezier(.22,.8,.2,1) .3s both}
+@keyframes sweep{from{transform:rotate(150deg)}to{transform:rotate(390deg)}}@keyframes fill{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}}
+/* sections */
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.more{font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--blue-ink);display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.more::after{content:"→";font-size:16px;letter-spacing:0;transition:transform .2s}
+.more:hover::after{transform:translateX(4px)}
+.dark .more{color:var(--yellow)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:28px}
+.card p{color:var(--mute);margin-top:10px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px;counter-reset:s}
+.steps li{position:relative;padding-top:26px;border-top:1px solid rgba(255,255,255,.22)}
+.steps li::before{counter-increment:s;content:counter(s,decimal-leading-zero);display:block;font:300 40px/1 Outfit,system-ui,sans-serif;color:var(--yellow);margin-bottom:20px}
+.steps li::after{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--yellow)}
+.steps p{color:#b9c4d9;margin-top:8px;font-size:15px}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
+/* gallery */
+.cd .gr{stroke:var(--draw);stroke-opacity:.18;stroke-width:1.2}
+.cd .bd{fill:var(--paper);stroke:var(--draw);stroke-width:2;stroke-linejoin:round}
+.cd .gl{fill:var(--draw);fill-opacity:.09;stroke:var(--draw);stroke-width:1.4;stroke-linejoin:round}
+.cd .dl{fill:none;stroke:var(--draw);stroke-opacity:.38;stroke-width:1.2;stroke-linecap:round}
+.cd .wh{fill:var(--paper);stroke:var(--draw);stroke-width:2}
+.cd .rm{fill:none;stroke:var(--draw);stroke-width:1.2}
+.cd .hb{fill:var(--draw)}
+.cd .hl{fill:none;stroke:var(--yellow);stroke-width:3;stroke-linecap:round}
+.note{font-size:13px;color:var(--mute);margin-top:28px}
+/* news */
+.meta{font-size:13px;color:var(--mute)}
+.src{font-size:14px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line);color:var(--mute)}
+/* faq */
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:72px;font:400 20px/1.3 Outfit,system-ui,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:300 30px/1 Outfit,system-ui,sans-serif;color:var(--blue-ink);flex:none;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);padding:0 0 26px;max-width:70ch}
+.wrap.narrow>*{max-width:840px}
+/* form */
+form{display:grid;gap:28px;max-width:760px}
+fieldset{border:1px solid var(--line);border-radius:4px;padding:28px;margin:0;display:grid;gap:20px;background:var(--card)}
+legend{font:600 12px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-ink);padding:0 10px;margin-left:-10px}
+.row{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}fieldset{padding:20px}}
+label{display:grid;gap:8px;font-weight:500;font-size:14px}
+label small{font-weight:400;color:var(--mute)}
+input,select,textarea{font:16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:2px;min-height:50px;padding:12px 14px;width:100%}
+input:hover,select:hover,textarea:hover{border-color:var(--mute)}
+textarea{min-height:120px;resize:vertical}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{display:flex;align-items:center;gap:10px;min-height:46px;padding:0 16px;border:1px solid var(--line);border-radius:2px;background:var(--bg);font-weight:500;cursor:pointer}
+.opts label:has(input:checked){border-color:var(--blue-ink);box-shadow:inset 0 0 0 1px var(--blue-ink)}
+.opts input{width:16px;height:16px;min-height:0;margin:0;accent-color:var(--blue)}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:15px}
+.check input{width:20px;height:20px;min-height:0;margin-top:3px;accent-color:var(--blue);flex:none}
+.err{color:light-dark(#b3261e,#ff8a7a);font-size:14px;font-weight:500}
+.done{max-width:760px;display:grid;gap:22px}
+.sum{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:24px;white-space:pre-wrap;font-size:15px;overflow-wrap:anywhere}
+/* legal, contact, footer */
+.legal h3{margin:36px 0 10px}.legal p,.legal li{color:var(--mute);max-width:75ch}.legal ul{padding-left:20px}
+.draft{display:inline-block;margin-top:20px;font:600 11px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border:1px solid var(--line);color:var(--mute)}
+.contact{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.contact .card .meta{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.contact .card b{display:block;font:300 24px/1.25 Outfit,system-ui,sans-serif;margin-top:10px;overflow-wrap:anywhere}
+.cta{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+footer{background:#050d1f;color:#aab6cc;padding:64px max(5vw,20px) 32px}
+footer .wrap{display:grid;gap:32px;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr))}
+footer a{color:#e9edf5;text-decoration:none}footer a:hover{color:var(--yellow)}
+footer h4{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#7f8ca6;margin:0 0 16px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}
+footer .brand{color:#fff}
+.legalrow{max-width:1240px;margin:48px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
+@media(max-width:760px){footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap>div:first-child{grid-column:1/-1}}
+
+/* feel: motion, depth, texture */
+body{text-rendering:optimizeLegibility}
+.brand svg{fill:var(--blue-ink);transition:fill .35s}
+footer .brand svg{fill:var(--yellow)}
+header{transition:background-color .35s,border-color .35s}
+.brand,nav a,.menu{transition:color .35s,border-color .35s}
+header.ondark{background:var(--deep);border-bottom-color:rgba(255,255,255,.08);backdrop-filter:none}
+header.ondark .brand,header.ondark nav a:not(.btn),header.ondark .menu{color:#fff}
+header.ondark nav a[aria-current=page]{color:var(--yellow)}
+header.ondark .brand svg{fill:var(--yellow)}
+header.ondark .btn.n{background:var(--yellow);color:#0b1e40}
+header.ondark .menu{border-color:rgba(255,255,255,.3)}
+@media(max-width:1020px){header.ondark nav{background:var(--deep);border-bottom-color:rgba(255,255,255,.08)}header.ondark nav a{border-bottom-color:rgba(255,255,255,.1)}}
+.hero-band,.pagehead{isolation:isolate}
+.hero-band::before{z-index:-1}
+.pagehead{position:relative;overflow:hidden;padding-top:clamp(64px,9vw,128px);padding-bottom:clamp(56px,7vw,96px)}
+.pagehead::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 90% at 85% 25%,rgba(28,85,184,.42),transparent 70%);pointer-events:none}
+.hero-band::after,.pagehead::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.06;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .7 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.pagehead .mark{position:absolute;right:max(5vw,20px);top:50%;height:155%;width:auto;transform:translateY(-50%) skewX(-4deg);fill:#fff;opacity:.045;z-index:-1;pointer-events:none}
+.pagehead h1{color:#fff;max-width:18ch}
+.dark .meta{color:#9fb0cc}
+.dark .lede a{color:#fff}
+.dark .draft{border-color:rgba(255,255,255,.25);color:#b9c4d9}
+.legal h3:first-child{margin-top:0}
+.pagehead + .band{padding-top:clamp(48px,6vw,80px)}
+.ticker{display:flex;align-items:center;gap:40px;padding:22px max(5vw,20px);border-bottom:1px solid var(--line)}
+.ticker .eyebrow{margin:0;flex:none;color:var(--mute)}
+.tmask{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.track{display:flex;width:max-content;animation:tick 70s linear infinite}
+.track span{font:300 19px/1.4 Outfit,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);opacity:.5;padding-right:56px;white-space:nowrap}
+.ticker:hover .track{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(max-width:700px){.ticker{flex-direction:column;align-items:flex-start;gap:12px}.tmask{width:100%}}
+.btn.arrow::after{content:"→";font-size:16px;letter-spacing:0;transition:transform .25s}
+.btn.arrow:hover::after{transform:translateX(4px)}
+.drw .cd{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.drw:hover .cd{transform:translateX(12px)}
+.drw:hover .cd .hl{filter:drop-shadow(0 0 3px #ffc72c)}
+.steps .ln{position:absolute;top:-1px;left:0;width:100%;height:1px;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform 1.3s cubic-bezier(.5,0,.2,1) calc(var(--d,0s) + .35s)}
+.steps li.in .ln,html:not(.js) .steps .ln{transform:none}
+.footmark{max-width:1240px;margin:64px auto 0;font:300 clamp(30px,9.4vw,148px)/.9 Outfit,system-ui,sans-serif;letter-spacing:.08em;color:rgba(255,255,255,.06);white-space:nowrap;overflow:hidden;text-align:center;user-select:none}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity 1s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform 1s cubic-bezier(.2,.7,.2,1) var(--d,0s),border-color .3s,box-shadow .4s}
+.js .rv.in{opacity:1;transform:none}
+.js .drw .cd :is(.bd,.gl,.dl){stroke-dasharray:1 2;stroke-dashoffset:1.02;transition:stroke-dashoffset 1.9s cubic-bezier(.55,0,.25,1) calc(var(--d,0s) + .25s),fill-opacity .9s ease calc(var(--d,0s) + 1.4s)}
+.js .drw .cd .bd,.js .drw .cd .gl{fill-opacity:0}
+.js .drw .cd :is(.wh,.rm,.hb,.hl,.gr){opacity:0;transition:opacity .9s ease calc(var(--d,0s) + 1.1s)}
+.js .drw.in .cd :is(.bd,.gl,.dl){stroke-dashoffset:0}
+.js .drw.in .cd .bd{fill-opacity:1}
+.js .drw.in .cd .gl{fill-opacity:.09}
+.js .drw.in .cd :is(.wh,.rm,.hb,.hl,.gr){opacity:1}
+@media(prefers-reduced-motion:no-preference){[data-view].on{animation:viewIn .6s ease both}@keyframes viewIn{from{opacity:0}to{opacity:1}}
+.needle{animation:sweep 2.4s cubic-bezier(.22,.8,.2,1) .3s both,idle 2.8s ease-in-out 2.8s infinite alternate}@keyframes idle{from{transform:rotate(390deg)}to{transform:rotate(388.4deg)}}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}}
+
+/* layouts that vary the rhythm */
+.cols{display:grid;gap:40px 32px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.cols>div{border-top:1px solid var(--line);padding-top:24px}
+.cols p{color:var(--mute);margin-top:10px}
+.split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:clamp(40px,7vw,112px);align-items:start}
+.side{position:sticky;top:112px}
+.stat{font:300 clamp(72px,9vw,120px)/.9 Outfit,system-ui,sans-serif;letter-spacing:-.035em;margin:4px 0 20px}
+.stat small{display:block;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:16px}
+.muted{color:var(--mute);max-width:40ch}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}.side{position:static}}
+.tl{list-style:none;margin:0;padding:0;counter-reset:t}
+.tl li{position:relative;display:grid;grid-template-columns:84px minmax(0,1fr);gap:20px;padding:38px 0;border-top:1px solid var(--line)}
+.tl li:last-child{border-bottom:1px solid var(--line)}
+.tl li::before{counter-increment:t;content:counter(t,decimal-leading-zero);font:300 40px/1 Outfit,system-ui,sans-serif;color:var(--blue-ink)}
+.tl li::after{content:"";position:absolute;top:-1px;left:0;width:84px;height:2px;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.5,0,.2,1) .35s}
+.tl li.in::after,html:not(.js) .tl li::after{transform:none}
+.tl h3{font-size:24px;font-weight:400}
+.tl p{color:var(--mute);margin-top:10px;max-width:56ch}
+@media(max-width:560px){.tl li{grid-template-columns:56px minmax(0,1fr)}.tl li::before{font-size:30px}.tl li::after{width:56px}}
+.fuel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:40px 32px}
+.fuel b{display:block;font:300 clamp(44px,5.4vw,68px)/1 Outfit,system-ui,sans-serif;letter-spacing:-.025em}
+.fuel p{color:var(--mute);margin-top:16px;max-width:34ch}
+.pic{display:grid;place-items:center;background:var(--soft);aspect-ratio:16/10;overflow:hidden}
+.pic svg{width:100%;height:auto}
+.pic:has(img){padding:0!important}.pic img{width:100%;height:100%;object-fit:cover}
+.rows{display:grid;gap:clamp(72px,10vw,136px)}
+.srow{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.srow:nth-child(even) .pic{order:2}
+.srow .pic{padding:7%;border:1px solid var(--line);border-radius:4px}
+.mlist{list-style:none;margin:32px 0 0;padding:0;border-top:1px solid var(--line)}
+.mlist a{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:68px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.mlist .mn{display:flex;flex-direction:column;font:400 21px/1.2 Outfit,system-ui,sans-serif;transition:color .25s}
+.mlist small{font:600 11px/1.4 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:4px}
+.mlist .go{font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue-ink);display:inline-flex;gap:10px;align-items:center;white-space:nowrap}
+.mlist .go::after{content:"→";font-size:16px;letter-spacing:0;transition:transform .25s}
+.mlist a:hover .mn{color:var(--blue-ink)}.mlist a:hover .go::after{transform:translateX(4px)}
+@media(max-width:860px){.srow{grid-template-columns:minmax(0,1fr)}.srow:nth-child(even) .pic{order:0}}
+.mlist .gt{display:inline-block;max-width:0;overflow:hidden;opacity:0;transition:max-width .35s ease,opacity .35s ease}
+.mlist a:hover .gt,.mlist a:focus-visible .gt{max-width:140px;opacity:1}
+.mlist .go{gap:0}.mlist a:hover .go,.mlist a:focus-visible .go{gap:10px}
+.mlist .go::after{font-size:18px}
+.tile{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:border-color .3s,box-shadow .4s}
+.tile .pic{padding:8%;border-bottom:1px solid var(--line)}
+.ttxt{padding:22px 24px 26px}
+.ttxt .eyebrow{margin-bottom:8px}
+.ttxt p{color:var(--mute);margin-top:8px;font-size:15px}
+.tile:hover,.srow:hover .pic{border-color:light-dark(#c3cad8,#2c3d63)}
+.tile:hover{box-shadow:0 28px 50px -34px rgba(11,30,64,.5)}
+.hlist,.nlist{border-top:1px solid var(--line)}
+.hrow{display:grid;grid-template-columns:260px minmax(0,1fr) auto;gap:12px 24px;align-items:center;padding:28px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.hrow .eyebrow{margin:0}
+.ht{font:400 clamp(20px,2vw,26px)/1.25 Outfit,system-ui,sans-serif;transition:color .25s}
+.hrow .go{font-size:20px;color:var(--blue-ink);transition:transform .25s}
+.hrow:hover .ht{color:var(--blue-ink)}.hrow:hover .go{transform:translateX(6px)}
+@media(max-width:760px){.hrow{grid-template-columns:minmax(0,1fr) auto}.hrow .eyebrow{grid-column:1/-1}}
+.nrow{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px 48px;padding:44px 0;border-bottom:1px solid var(--line)}
+.nmeta{display:flex;flex-direction:column;gap:6px}
+.nmeta .eyebrow{margin:0}
+.nrow h3{font:400 clamp(22px,2.4vw,30px)/1.2 Outfit,system-ui,sans-serif;letter-spacing:-.01em}
+.nrow p{color:var(--mute);margin-top:12px;max-width:68ch}
+.nrow .src{border:0;padding:0;margin-top:16px;font-size:14px}
+@media(max-width:760px){.nrow{grid-template-columns:minmax(0,1fr)}.nmeta{flex-direction:row;gap:14px;align-items:baseline}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="logo" viewBox="0 0 93.33 100.9"><rect x="0" y="0" width="10" height="34.4"/><rect x="41.67" y="0" width="10" height="34.4"/><rect x="83.33" y="0" width="10" height="34.4"/><polygon points="59,45.6 69.2,45.6 43.2,100.9 33,100.9"/></symbol>
+ </defs>
+</svg>
+
+<header>
+ <div class="bar">
+  <a class="brand" href="#home" aria-label="Meter Motors home"><svg fill="var(--blue-ink)" aria-hidden="true"><use href="#logo"/></svg>METER MOTORS</a>
+  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+   <a href="#how-it-works">How it works</a>
+   <a href="#inspiration">Inspiration</a>
+   <a href="#news">Car news</a>
+   <a href="#faq">FAQ</a>
+   <a href="#about">About</a>
+   <a href="#contact">Contact</a>
+   <a class="btn n" href="#get-started">Get started</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<!-- HOME -->
+<section data-view="home">
+ <div class="hero-band"><div class="wrap">
+  <div class="hero">
+   <div>
+    <span class="eyebrow">Car import · USA to Nigeria</span>
+    <h1>Your next car, from the USA to your door.</h1>
+    <p class="lede">Cars of every brand, found in the United States and brought home to you in Nigeria.</p>
+    <div class="actions"><a class="btn y arrow" href="#get-started">Start your request</a><a class="btn o" href="#how-it-works">How it works</a></div>
+   </div>
+   <svg class="gauge" id="gauge" viewBox="0 0 520 430" role="img" aria-label="Gauge showing five steps, from sourcing to delivery, in 6 to 12 weeks"></svg>
+  </div>
+ </div></div>
+
+ <div class="ticker"><span class="eyebrow">Brands we source</span><div class="tmask"><div class="track" id="ticker"></div></div></div>
+
+ <div class="band dark"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">The process</span><h2>Purchase to door, in five steps</h2></div><a class="more" href="#how-it-works">The full process</a></div>
+  <ol class="steps" id="stepsHome"></ol>
+ </div></div>
+
+ <div class="band"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Inspiration</span><h2>Start with a style</h2></div><a class="more" href="#inspiration">See all styles</a></div>
+  <div class="grid three" id="tilesHome"></div>
+ </div></div>
+
+ <div class="band soft"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Car news</span><h2>What’s changing for buyers</h2></div><a class="more" href="#news">All news</a></div>
+  <div class="hlist" id="newsHome"></div>
+ </div></div>
+
+ <div class="band dark"><div class="wrap cta">
+  <div><span class="eyebrow">No pressure</span><h2>Not ready to buy yet? Talk to us anyway.</h2><p class="lede">Fill in a short form and we'll follow up to discuss options and terms.</p></div>
+  <a class="btn y arrow" href="#get-started">Fill in the form</a>
+ </div></div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section data-view="how-it-works">
+ <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+  <span class="eyebrow">How it works</span><h1>Five steps, one team</h1>
+  <p class="lede">Use us for the whole journey or only the parts you need. Either way, you deal with one team from the first search to the day your car arrives.</p>
+ </div></div>
+ <div class="band"><div class="wrap split">
+  <div class="side">
+   <span class="eyebrow">Typical timeline</span>
+   <div class="stat">6–12<small>weeks</small></div>
+   <p class="muted">From purchase to your door. The exact time depends on the vehicle, where it is in the US and shipping schedules.</p>
+   <div class="actions"><a class="btn n arrow" href="#get-started">Start your request</a></div>
+  </div>
+  <ol class="tl" id="timeline"></ol>
+ </div></div>
+ <div class="band soft"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Before we buy</span><h2>Nothing is bought until you agree</h2></div></div>
+  <div class="cols">
+   <div><h3>A short form</h3><p>Tell us the car, budget and timing you have in mind. It takes about two minutes.</p></div>
+   <div><h3>A conversation</h3><p>We call or message you to talk through options, costs and terms.</p></div>
+   <div><h3>A rules check</h3><p>Used vehicles over 12 years old can't be imported into Nigeria, and imports must be left-hand drive. We keep your search within the rules.</p></div>
+  </div>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Fuel</span><h2>Whatever it runs on</h2></div></div>
+  <div class="fuel">
+   <div><b>Petrol</b><p>The widest choice of models and years, across every brand.</p></div>
+   <div><b>Hybrid</b><p>Lower running costs, with the reach of a petrol engine.</p></div>
+   <div><b>Electric</b><p>Pure EVs are currently free of Nigerian import duty and VAT. <a href="#news">Read the news</a>.</p></div>
+  </div>
+ </div></div>
+</section>
+
+<!-- INSPIRATION -->
+<section data-view="inspiration">
+ <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+  <span class="eyebrow">Inspiration</span><h1>Find the car that fits your life</h1>
+  <p class="lede">Browse six popular styles and the models that define them. Pick one to start a request, or ask us about any other car.</p>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <div class="rows" id="rows"></div>
+  <p class="note" style="margin-top:clamp(56px,7vw,96px)">Drawings show the body style. Ask us for photos and current US listings of any model; availability changes daily.</p>
+ </div></div>
+</section>
+
+<!-- NEWS -->
+<section data-view="news">
+ <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+  <span class="eyebrow">Car news</span><h1>The market, in brief</h1>
+  <p class="lede">Nigerian import rules and the US car market, summarised and linked to the original reports.</p>
+  <p class="meta" style="margin-top:14px">Updated 30 November 2026. Rules and charges change, so confirm with us before you buy.</p>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <div class="nlist" id="newsFull"></div>
+ </div></div>
+</section>
+
+<!-- FAQ -->
+<section data-view="faq">
+ <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+  <span class="eyebrow">FAQ</span><h1>Questions, answered</h1>
+  <p class="lede">What buyers usually ask before they start.</p>
+ </div></div>
+ <div class="band"><div class="wrap narrow">
+  <div id="faqList"></div>
+  <div class="actions"><a class="btn n arrow" href="#get-started">Start your request</a><a class="btn o" href="#contact">Contact us</a></div>
+ </div></div>
+</section>
+
+<!-- ABOUT -->
+<section data-view="about">
+ <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+  <span class="eyebrow">About</span><h1>A simpler way to buy from the US</h1>
+  <p class="lede">Meter Motors is a car export business that brings vehicles from the United States to Nigeria. We think buying a car abroad should feel as easy as buying one down the road.</p>
+ </div></div>
+ <div class="band soft"><div class="wrap">
+  <div class="cols">
+   <div><h3>One point of contact</h3><p>Sourcing, buying, shipping, customs clearing and home delivery, handled by the same team throughout.</p></div>
+   <div><h3>Every brand</h3><p>From family SUVs to luxury cars, petrol to fully electric, at auction or from dealers and private sellers.</p></div>
+   <div><h3>Straight answers</h3><p>Clear costs, clear terms and honest advice, even if you're only exploring.</p></div>
+  </div>
+ </div></div>
+ <div class="band"><div class="wrap narrow">
+  <span class="eyebrow">Our name</span><h2>Why “Meter”?</h2>
+  <p class="lede">Our logo is a gauge: three dial marks and a needle. It stands for measuring every step carefully, from the first search to the day your car arrives.</p>
+ </div></div>
+</section>
+
+<!-- CONTACT -->
+<section data-view="contact">
+ <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+  <span class="eyebrow">Contact</span><h1>Let’s talk</h1>
+  <p class="lede">The quickest way to start is the <a href="#get-started">online form</a>. You can also reach us on any of our numbers.</p>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <div class="contact" id="contactCards"></div>
+ </div></div>
+</section>
+
+<!-- GET STARTED -->
+<section data-view="get-started">
+ <div class="band dark pagehead" id="formIntro"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+  <span class="eyebrow">Get started</span><h1>Tell us about your car</h1>
+  <p class="lede">It takes about two minutes. We'll follow up to discuss options and terms.</p>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <form id="req" novalidate>
+   <fieldset>
+    <legend>About you</legend>
+    <label>Full name <input id="f-name" name="name" autocomplete="name" required></label>
+    <div class="row">
+     <label>Phone or WhatsApp number <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+     <label>Email <small>(optional)</small><input id="f-email" name="email" type="email" autocomplete="email"></label>
+    </div>
+    <label>State in Nigeria <select id="f-state" name="state" required></select></label>
+    <div><span style="font-weight:500;font-size:15px">Best way to reach you</span>
+     <div class="opts" style="margin-top:8px"><label><input type="radio" name="contact" value="WhatsApp" checked>WhatsApp</label><label><input type="radio" name="contact" value="Phone call">Phone call</label><label><input type="radio" name="contact" value="Email">Email</label></div>
+    </div>
+   </fieldset>
+   <fieldset>
+    <legend>The car</legend>
+    <div class="row">
+     <label>Make <small>e.g. Toyota, Lexus, Range Rover</small><input id="f-make" name="make"></label>
+     <label>Model <small>e.g. Highlander, RX 350</small><input id="f-model" name="model"></label>
+    </div>
+    <div class="row">
+     <label>Style <select id="f-style" name="style"></select></label>
+     <label>Year range <select id="f-year" name="year"></select></label>
+    </div>
+    <div><span style="font-weight:500;font-size:15px">Fuel</span>
+     <div class="opts" style="margin-top:8px"><label><input type="radio" name="fuel" value="Petrol">Petrol</label><label><input type="radio" name="fuel" value="Hybrid">Hybrid</label><label><input type="radio" name="fuel" value="Electric">Electric</label><label><input type="radio" name="fuel" value="Not sure" checked>Not sure</label></div>
+    </div>
+    <div><span style="font-weight:500;font-size:15px">Where should we buy?</span>
+     <div class="opts" style="margin-top:8px"><label><input type="radio" name="route" value="Open to either" checked>Open to either</label><label><input type="radio" name="route" value="Auction">Auction</label><label><input type="radio" name="route" value="Dealer or private seller">Dealer or private seller</label></div>
+    </div>
+   </fieldset>
+   <fieldset>
+    <legend>Budget and timing</legend>
+    <div class="row">
+     <label>Budget <small>(optional, ₦ or $)</small><input id="f-budget" name="budget" placeholder="For example ₦35m or $25,000"></label>
+     <label>When do you want the car? <select id="f-when" name="when"><option>As soon as possible</option><option>In 1 to 3 months</option><option>In 3 to 6 months</option><option>Just exploring for now</option></select></label>
+    </div>
+    <label>Anything else? <small>(colour, mileage, features)</small><textarea id="f-notes" name="notes"></textarea></label>
+   </fieldset>
+   <label class="check"><input type="checkbox" id="f-ok" required><span>I agree Meter Motors can contact me about this request and use my details as described in the <a href="#privacy">privacy policy</a>.</span></label>
+   <p class="err" id="formErr" role="alert" hidden></p>
+   <div class="actions" style="margin-top:0"><button class="btn n arrow" type="submit">Submit request</button></div>
+  </form>
+  <div class="done" id="done" hidden>
+   <h1 id="doneTitle">Your request is ready</h1>
+   <p class="lede" id="doneText"></p>
+   <div class="actions" id="sendBtns" style="margin-top:0"></div>
+   <div class="sum" id="summary"></div>
+   <div class="actions" style="margin-top:0"><button class="btn o" type="button" id="copyBtn">Copy details</button><button class="btn o" type="button" id="editBtn">Edit request</button></div>
+   <p class="meta" id="copyMsg" role="status"></p>
+  </div>
+ </div></div>
+</section>
+
+<!-- PRIVACY -->
+<section data-view="privacy">
+ <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+  <span class="eyebrow">Legal</span><h1>Privacy policy</h1>
+  <span class="draft">Draft for review by a lawyer before launch</span>
+ </div></div>
+ <div class="band"><div class="wrap narrow legal">
+  <h3>Who we are</h3><p>Meter Motors helps customers buy vehicles in the United States and delivers them to Nigeria. This policy explains how we handle personal data shared with us through this website.</p>
+  <h3>What we collect</h3><ul><li>Details you give us in our form: name, phone or WhatsApp number, email, state, and the vehicle, budget and timing you describe.</li><li>Messages you send us by phone, WhatsApp or email.</li></ul>
+  <h3>Why we use it</h3><ul><li>To respond to your request and discuss options and terms.</li><li>To source, buy, ship, clear and deliver your vehicle if you go ahead.</li><li>To meet legal, customs and record-keeping duties.</li></ul>
+  <h3>Who we share it with</h3><p>Only the partners needed to complete your purchase, such as sellers, auction houses, shipping and clearing agents, and only the details they need. We do not sell your data.</p>
+  <h3>How long we keep it</h3><p>Requests that don't go ahead are deleted after 12 months. Records of completed purchases are kept as long as the law requires.</p>
+  <h3>Your rights</h3><p>Under the Nigeria Data Protection Act 2023 you can ask to see, correct or delete your data, or object to how we use it. Contact us using the details on our <a href="#contact">contact page</a>.</p>
+ </div></div>
+</section>
+
+<!-- TERMS -->
+<section data-view="terms">
+ <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+  <span class="eyebrow">Legal</span><h1>Website terms</h1>
+  <span class="draft">Draft for review by a lawyer before launch</span>
+ </div></div>
+ <div class="band"><div class="wrap narrow legal">
+  <h3>Using this website</h3><p>This website gives general information about our services. Submitting the form is a request for us to contact you; it is not an order or a contract.</p>
+  <h3>Prices, timings and rules</h3><p>Delivery times, costs, duties and import rules change and depend on each vehicle. Anything shown here is a guide. The terms for your purchase are agreed with you in writing before we buy.</p>
+  <h3>News and links</h3><p>Our news page summarises reports from other publishers and links to them. We are not responsible for content on other websites.</p>
+  <h3>Brands and illustrations</h3><p>Vehicle makes and models are named only to describe what customers can ask us to source. Illustrations are generic and do not show any manufacturer's design.</p>
+ </div></div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>
+   <a class="brand" href="#home"><svg fill="var(--yellow)" aria-hidden="true"><use href="#logo"/></svg>METER MOTORS</a>
+   <p style="margin-top:12px;max-width:36ch">Purchase to door, from the USA to Nigeria.</p>
+  </div>
+  <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div><h4>Explore</h4><ul><li><a href="#inspiration">Inspiration</a></li><li><a href="#news">Car news</a></li><li><a href="#faq">FAQ</a></li><li><a href="#get-started">Get started</a></li></ul></div>
+  <div><h4>Reach us</h4><ul id="footContact"></ul></div>
+ </div>
+ <div class="footmark" aria-hidden="true">METER MOTORS</div>
+ <div class="legalrow"><span>© <span id="yr">2026</span> Meter Motors. All rights reserved.</span><span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a></span></div>
+</footer>
+
+
+<script>
+{
+/* ---- Business details: fill these in before launch ---- */
+const CONFIG = {
+  phones: [],          // e.g. ["+234 801 234 5678", "+1 404 555 0100"]
+  whatsapp: "",        // digits only with country code, e.g. "2348012345678"
+  email: "",           // e.g. "hello@metermotors.com"
+  address: "Maryland, USA", // office address
+  instagram: "",       // handle without @
+  formEndpoint: ""     // optional: a form service URL (e.g. Formspree) once the site is on metermotors.com
+};
+
+const STEPS = [
+  {t:'Sourcing', s:'Start with our form, then we find the right car in the US.', l:'Fill in our short form and we follow up. Then we search US auctions, dealers and private sellers, checking condition, history and whether the car can be imported into Nigeria.'},
+  {t:'Auction & purchase', s:'We bid at auction or buy direct, on your behalf.', l:'Once you agree on a car and its terms, we bid for it at auction or buy it directly from the dealer or seller, on your behalf.'},
+  {t:'Shipping', s:'Transport to the port, then ocean freight to Nigeria.', l:'We arrange transport to a US port, then ocean freight to Nigeria.'},
+  {t:'Customs clearing', s:'We handle clearing when your car arrives.', l:'When your car lands, we handle customs clearing so it moves through the port without the stress.'},
+  {t:'Home delivery', s:'Your car, delivered to your door.', l:'We bring the car from the port to your door.'}
+];
+/* Styles for the Inspiration page. Once you have your own photos, set photo to the image path, e.g. "images/luxury-suv.jpg". */
+const STYLES = [
+  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
+   models:[{make:'Land Rover', model:'Range Rover Sport'}, {make:'Mercedes-Benz', model:'GLE'}, {make:'Lexus', model:'GX'}]},
+  {id:'family', name:'Family SUVs', shape:'family', tag:'Space', home:1, photo:'', blurb:'Three rows of seats and room for everyone.',
+   models:[{make:'Toyota', model:'Highlander'}, {make:'Honda', model:'Pilot'}, {make:'Kia', model:'Telluride'}]},
+  {id:'sedan', name:'Sedans', shape:'sedan', tag:'Comfort', photo:'', blurb:'Quiet, smooth and sharp, for everyday driving and long trips.',
+   models:[{make:'Lexus', model:'ES'}, {make:'Mercedes-Benz', model:'E-Class'}, {make:'Toyota', model:'Camry'}]},
+  {id:'sports', name:'Sports cars', shape:'coupe', tag:'Thrill', photo:'', blurb:'For weekends, open roads and turning heads.',
+   models:[{make:'Porsche', model:'911'}, {make:'Ford', model:'Mustang'}, {make:'Chevrolet', model:'Corvette'}]},
+  {id:'pickup', name:'Pickups', shape:'pickup', tag:'Capability', photo:'', blurb:'Built for work, family and rough roads.',
+   models:[{make:'Toyota', model:'Tacoma'}, {make:'Ford', model:'F-150'}, {make:'Toyota', model:'Tundra'}]},
+  {id:'electric', name:'Electric and hybrid', shape:'ev', tag:'Efficiency', home:1, photo:'', blurb:'Lower running costs, and pure EVs are currently free of Nigerian import duty and VAT.',
+   models:[{make:'Tesla', model:'Model Y', fuel:'Electric'}, {make:'Toyota', model:'RAV4 Hybrid', fuel:'Hybrid'}, {make:'Lexus', model:'RX Hybrid', fuel:'Hybrid'}]}
+];
+/* Line drawings: b = body, g = glass and mirror, d = door and character lines, h = headlight, w = wheel centres */
+const SHAPES = {
+  suv:{b:'M70.6,112 Q62.2,112 62.2,104 L62.2,70 Q62.2,58 69,54 L80.7,40 Q84.1,36 90.8,36 L248.7,36 Q255.4,36 260.5,42 L284,66 L326,72 Q336.1,74 337.8,84 L339.4,104 Q339.4,112 332.7,112 L317.1,112 A30,30 0 1 0 259.3,112 L140.7,112 A30,30 0 1 0 82.9,112 Z',
+    g:'M79,66 L79,56 Q79,48 85.8,44 Q88.3,42 92.5,42 L154.6,42 L154.6,66 Z M161.4,42 L205,42 L205,66 L161.4,66 Z M211.8,42 L245.4,42 Q251.2,42 255.4,47 L273.1,66 L211.8,66 Z M272.2,72 L277.3,63 L283.2,64 L281.5,72 Z',
+    d:'M158,72 L158,108 M208.4,72 L208.4,108 M65.6,82 L336.1,84', h:'M326,78 L336.1,82', w:[111.8,288.2], y:104, r:26},
+  family:{b:'M69.1,112 Q60.6,112 60.6,104 L60.6,80 Q60.6,66 69.1,58 L86.1,42 Q91.2,38 99.7,38 L240.8,38 Q252.7,38 261.2,48 L283.3,68 L325.8,74 Q337.7,76 339.4,88 L341.1,104 Q341.1,112 334.3,112 L318.2,112 A30,30 0 1 0 260.3,112 L139.7,112 A30,30 0 1 0 81.8,112 Z',
+    g:'M72.5,68 Q74.2,58 82.7,50 L89.5,44 Q92.9,42 99.7,42 L149,42 L149,68 Z M155.8,42 L205.1,42 L205.1,68 L155.8,68 Z M211.9,42 L240.8,42 Q249.3,42 256.1,50 L271.4,68 L211.9,68 Z M271.4,74 L276.5,65 L282.4,66 L280.8,74 Z',
+    d:'M152.4,74 L152.4,108 M208.5,74 L208.5,108 M64,85 L337.7,87', h:'M325.8,80 L336.9,84', w:[110.8,289.2], y:104, r:26},
+  sedan:{b:'M56,112 Q47,112 47,104 L47,92 Q47,84 56,82 L102.8,76 L146,50 Q153.2,46 164,46 L236,46 Q246.8,46 255.8,54 L284.6,76 L338.6,82 Q353,84 354.8,96 L354.8,104 Q354.8,112 347.6,112 L319.1,112 A28,28 0 1 0 264.5,112 L137.3,112 A28,28 0 1 0 82.7,112 Z',
+    g:'M120.8,76 L149.6,56 Q155,52 162.2,52 L194.6,52 L194.6,76 Z M201.8,52 L234.2,52 Q242.3,52 248.6,58 L268.4,76 L201.8,76 Z M270.2,80 L275.6,72 L281.9,73 L280.1,81 Z',
+    d:'M198.2,80 L198.2,110 M142.4,80 L142.4,110 M52.4,90 L349.4,92', h:'M340.4,88 L352.1,92', w:[110,291.8], y:106, r:24},
+  coupe:{b:'M52.4,112 Q43.4,112 43.4,104 L43.4,94 Q45.2,84 57.8,80 L128,64 Q164,44 200,44 Q232.4,44 255.8,58 L290,78 L340.4,86 Q354.8,90 356.6,100 L356.6,104 Q356.6,112 349.4,112 L320.3,112 A27,27 0 1 0 266.9,112 L134.9,112 A27,27 0 1 0 81.5,112 Z',
+    g:'M142.4,76 L147.8,66 Q173,50 200,50 Q225.2,50 243.2,60 L263,76 Z M263,80 L268.4,72 L274.7,73 L272.9,81 Z',
+    d:'M212.6,51 L212.6,76 M219.8,80 L219.8,108 M50.6,92 L351.2,96', h:'M340.4,92 L353,96', w:[108.2,293.6], y:108, r:23},
+  pickup:{b:'M57.2,112 Q52.1,112 52.1,106 L52.1,70 L174.2,70 L174.2,48 Q174.2,38 182.8,38 L253.3,38 Q261.9,38 267.1,46 L284.3,68 L330.7,72 Q342.8,74 344.5,86 L346.2,106 Q346.2,112 339.3,112 L323.5,112 A30,30 0 1 0 265.7,112 L136,112 A30,30 0 1 0 78.2,112 Z',
+    g:'M182.8,44 L218.9,44 L218.9,66 L182.8,66 Z M225.8,44 L251.6,44 Q257.6,44 261.9,50 L274,66 L225.8,66 Z M275.7,72 L280.8,64 L286.9,65 L285.1,73 Z',
+    d:'M53.8,78 L172.5,78 M174.2,70 L174.2,108 M222.4,72 L222.4,108 M53.8,88 L342.8,90', h:'M330.7,78 L341.9,82', w:[107.1,294.6], y:104, r:26},
+  ev:{b:'M64.1,112 Q55.5,112 55.5,104 L55.5,86 Q57.2,72 71,66 L108.8,58 Q139.8,38 179.4,36 L227.5,36 Q253.3,38 272.2,56 L291.2,72 L329,78 Q344.5,82 346.2,96 L346.2,104 Q346.2,112 339.3,112 L315.1,112 A28,28 0 1 0 260.4,112 L139.6,112 A28,28 0 1 0 84.9,112 Z',
+    g:'M117.4,68 Q141.5,46 177.6,42 L196.6,42 L196.6,68 Z M203.4,42 L225.8,42 Q246.4,44 261.9,58 L274,68 L203.4,68 Z M275.7,74 L280.8,66 L286.9,67 L285.1,75 Z',
+    d:'M200,72 L200,110 M145,72 L145,110 M59,88 L341,90', h:'M325.6,84 L342.8,88', w:[112.3,287.7], y:106, r:25}
+};
+function drawCar(shape) {
+  const s = SHAPES[shape];
+  return `<line class="gr" x1="36" y1="130.5" x2="364" y2="130.5"/><path class="bd" pathLength="1" d="${s.b}"/><path class="gl" pathLength="1" d="${s.g}"/><path class="dl" pathLength="1" d="${s.d}"/><path class="hl" d="${s.h}"/>`
+    + s.w.map(cx => `<circle class="wh" cx="${cx}" cy="${s.y}" r="${s.r}"/><circle class="rm" cx="${cx}" cy="${s.y}" r="${(s.r * .6).toFixed(1)}"/><circle class="hb" cx="${cx}" cy="${s.y}" r="2.5"/>`).join('');
+}
+function drawGauge() {
+  const cx = 260, cy = 270, R = 196, rad = d => d * Math.PI / 180;
+  const pt = (a, r) => [(cx + r * Math.cos(rad(a))).toFixed(1), (cy + r * Math.sin(rad(a))).toFixed(1)];
+  const [x0, y0] = pt(150, R), [x1, y1] = pt(390, R), arc = `M${x0},${y0} A${R},${R} 0 1 1 ${x1},${y1}`;
+  let g = `<path d="${arc}" fill="none" stroke="rgba(255,255,255,.2)" stroke-width="1.5"/>`
+    + `<path class="prog" d="${arc}" fill="none" stroke="#ffc72c" stroke-width="2" pathLength="1" stroke-dasharray="1"/>`;
+  for (let a = 150; a <= 390; a += 6) {
+    const major = (a - 150) % 60 === 0, [ax, ay] = pt(a, R - (major ? 24 : 11)), [bx, by] = pt(a, R - 4);
+    g += `<line x1="${ax}" y1="${ay}" x2="${bx}" y2="${by}" stroke="${major ? '#ffffff' : 'rgba(255,255,255,.32)'}" stroke-width="${major ? 1.8 : 1}"/>`;
+  }
+  ['Source', 'Buy', 'Ship', 'Clear', 'Deliver'].forEach((t, i) => {
+    const [x, y] = pt(150 + 60 * i, R + 26);
+    g += `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle" fill="rgba(255,255,255,.72)" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4">${t.toUpperCase()}</text>`;
+  });
+  g += `<g class="needle"><polygon points="${cx},${cy - 2.6} ${cx + R - 38},${cy - .7} ${cx + R - 38},${cy + .7} ${cx},${cy + 2.6}" fill="#ffc72c"/><polygon points="${cx - 28},${cy - 1.6} ${cx},${cy - 2.6} ${cx},${cy + 2.6} ${cx - 28},${cy + 1.6}" fill="#ffc72c" opacity=".55"/></g>`
+    + `<circle cx="${cx}" cy="${cy}" r="8" fill="#0b1e40" stroke="#ffc72c" stroke-width="2"/>`
+    + `<text x="${cx}" y="${cy + 92}" text-anchor="middle" fill="#ffffff" font-family="Outfit,system-ui,sans-serif" font-weight="300" font-size="54">6–12</text>`
+    + `<text x="${cx}" y="${cy + 122}" text-anchor="middle" fill="rgba(255,255,255,.6)" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3">WEEKS, START TO FINISH</text>`;
+  return g;
+}
+const NEWS = [
+  {tag:'Luxury',date:'November 2026',title:'A Mercedes-Benz SL is coming back in 2027',body:'Mercedes-Benz chief executive Ola Källenius has confirmed a comfort-focused, Mercedes-Benz-badged SL roadster for 2027. It will sit alongside the current AMG and Maybach versions rather than replace them. Pricing and engines have not been announced.',src:[['Motor1','https://motor1.com/news/815205/2027-mercedes-benz-sl-variant/'],['Luxe Digital','https://luxe.digital/news/mercedes-benz-sl-roadster-return-2027/']]},
+  {tag:'US auctions',home:1,date:'November 2026',title:'US auction prices hold steady',body:'The Manheim index, which tracks prices at US wholesale car auctions, was unchanged at 206.8 in the first half of November and about 0.7% higher than a year earlier. Steady US prices make budgeting for an auction car easier.',src:[['Cox Automotive','https://www.coxautoinc.com/insights/manheim-used-vehicle-value-index-mid-november-2026-trends/']]},
+  {tag:'New models',date:'October–November 2026',title:'Fresh 2027 models are on the way',body:'A fully redesigned, roomier 2027 Hyundai Tucson goes on sale in the US in early 2027, and Kia has revealed the new 2027 Telluride three-row SUV. Once new models reach US dealers, we can source them like any other car.',src:[['Kelley Blue Book','https://www.kbb.com/car-news/2027-hyundai-tucson-brings-bold-look-new-tech-rugged-capability/'],['Automotive Fleet','https://www.automotive-fleet.com/news/kia-reveals-the-2027-telluride-suv']]},
+  {tag:'Electric',home:1,date:'August 2026',title:'Electric vehicles now free of import duty and VAT',body:'Pure electric vehicles, and extended-range EVs with at least 200 km of electric-only range, are exempt from import duty and VAT. Hybrids still pay both. Reuters reported that about 4,000 EVs received tax waivers in the first half of 2026.',src:[['electrive','https://electrive.com/2026/08/11/nigeria-exempts-electric-vehicles-from-import-duty-and-vat'],['Reuters via Africa.com','https://africa.com/top-10-news/nigerias-ev-push-hindered-by-power-challenges']]},
+  {tag:'Customs',home:1,date:'July 2026',title:'Import duty on vehicles cut, and a Green Tax begins',body:'Nigeria Customs has lowered import duty on used vehicles from 15% to 5%, and on brand-new vehicles from 20% to 10%, under the 2026 fiscal policy measures. A new Green Tax surcharge also began on 1 July 2026. Some reports say other levies have pushed up the cost of tokunbo cars, so the total landed cost is what to compare.',src:[['Premium Times','https://www.premiumtimesng.com/business/business-news/893489-customs-announces-lower-tariffs-on-imported-vehicles-sets-%e2%82%a611tn-revenue-goal.html'],['Channels TV','https://www.channelstv.com/2026/07/02/fg-reduces-import-levies-on-vehicles-customs-begins-green-tax-implementation/']]},
+  {tag:'Market',date:'2026',title:'Car imports more than double',body:'Passenger car imports into Nigeria rose about 146% year on year to ₦1.18 trillion in the first half of 2026, and dealers have been adjusting tokunbo prices as demand climbs.',src:[['Legit.ng','https://www.legit.ng/business-economy/industry/1730282-dealers-release-fresh-prices-tokunbo-cars-imports-surge-n118-trillion-2026/']]},
+  {tag:'Rules',date:'2026',title:'The rules that decide which cars can come in',body:'Customs bars used vehicles more than 12 years old from their year of manufacture, and imported vehicles must be left-hand drive. Checking both before a car is bought in the US avoids costly surprises at the port.',src:[['Legit.ng','https://www.legit.ng/business-economy/industry/1725778-nigeria-car-import-rules-2026-cars-import-age-limit-lhd-rule-levies/']]}
+];
+const FAQ = [
+  ['How long does it take?','Usually 6 to 12 weeks from purchase to your door, depending on the vehicle, where it is in the US and shipping schedules.'],
+  ['How do I get started?','Fill in the short form on our Get started page. We follow up to talk through options, costs and terms before anything is bought.'],
+  ['Do you only buy at auction?','No. We buy at US auctions and directly from dealers and private sellers. If you are open to either, we look at both.'],
+  ['Which cars can you bring in?','All brands, from everyday drivers to high-end models, in petrol, hybrid and fully electric.'],
+  ['Do you handle customs clearing?','Yes. Clearing is part of our purchase-to-door service.'],
+  ['Can you deliver to my home?','Yes. We deliver your car to your door in Nigeria.'],
+  ['What will it cost?','It depends on the car, the auction or seller, shipping and Nigerian duties and levies. We talk you through the costs and terms before you commit.'],
+  ['Are there cars that can’t be imported?','Yes. Used vehicles more than 12 years old from their year of manufacture can’t be imported, and imports must be left-hand drive. We keep your search within the rules.'],
+  ['Are electric cars cheaper to import?','Pure electric vehicles are currently exempt from import duty and VAT. Hybrids still pay both. See our car news page for details.'],
+  ['I’m not ready to buy yet. Can we still talk?','Yes. We are always happy to discuss options and terms, even if you are just exploring.']
+];
+const STATES = ['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue','Borno','Cross River','Delta','Ebonyi','Edo','Ekiti','Enugu','FCT Abuja','Gombe','Imo','Jigawa','Kaduna','Kano','Katsina','Kebbi','Kogi','Kwara','Lagos','Nasarawa','Niger','Ogun','Ondo','Osun','Oyo','Plateau','Rivers','Sokoto','Taraba','Yobe','Zamfara'];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* render */
+const styleOf = id => STYLES.find(x => x.id === id);
+const picOf = s => s.photo ? `<img src="${esc(s.photo)}" alt="${esc(s.name)}" loading="lazy">`
+  : `<svg class="cd" viewBox="32 22 336 116" role="img" aria-label="Line drawing of ${esc(s.name.toLowerCase())}">${drawCar(s.shape)}</svg>`;
+$('#gauge').innerHTML = drawGauge();
+$('#stepsHome').innerHTML = STEPS.map(x => `<li><span class="ln"></span><h3>${x.t}</h3><p>${x.s}</p></li>`).join('');
+$('#timeline').innerHTML = STEPS.map(x => `<li><div><h3>${x.t}</h3><p>${x.l}</p></div></li>`).join('');
+$('#tilesHome').innerHTML = STYLES.filter(x => x.home).map(x => `<a class="tile drw" href="#inspiration"><div class="pic">${picOf(x)}</div><div class="ttxt"><span class="eyebrow">${x.tag}</span><h3>${x.name}</h3><p>${x.models.map(m => esc(m.model)).join(' · ')}</p></div></a>`).join('');
+$('#rows').innerHTML = STYLES.map(x => `<article class="srow drw"><div class="pic">${picOf(x)}</div><div><span class="eyebrow">${x.tag}</span><h2>${x.name}</h2><p class="lede">${x.blurb}</p>
+  <ul class="mlist">${x.models.map((m, j) => `<li><a href="#get-started" data-pick="${x.id}:${j}" aria-label="Ask about the ${esc(m.make)} ${esc(m.model)}"><span class="mn"><small>${esc(m.make)}</small>${esc(m.model)}</span><span class="go"><span class="gt">Ask about it</span></span></a></li>`).join('')}</ul></div></article>`).join('');
+const srcOf = n => `Source: ${n.src.map(([t, u]) => `<a href="${u}" rel="noopener">${t}</a>`).join(', ')}`;
+$('#newsFull').innerHTML = NEWS.map(n => `<article class="nrow"><div class="nmeta"><span class="eyebrow">${n.tag}</span><span class="meta">${n.date}</span></div><div><h3>${n.title}</h3><p>${n.body}</p><p class="src">${srcOf(n)}</p></div></article>`).join('');
+$('#newsHome').innerHTML = NEWS.filter(n => n.home).map(n => `<a class="hrow" href="#news"><span class="eyebrow">${n.tag} · ${n.date}</span><span class="ht">${n.title}</span><span class="go" aria-hidden="true">→</span></a>`).join('');
+$('#faqList').innerHTML = FAQ.map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+/* contact details from CONFIG */
+const contactItems = [];
+CONFIG.phones.forEach(p => contactItems.push(['Phone', p, 'tel:' + p.replace(/[^+\d]/g,'')]));
+if (CONFIG.whatsapp) contactItems.push(['WhatsApp', '+' + CONFIG.whatsapp, 'https://wa.me/' + CONFIG.whatsapp]);
+if (CONFIG.email) contactItems.push(['Email', CONFIG.email, 'mailto:' + CONFIG.email]);
+if (CONFIG.instagram) contactItems.push(['Instagram', '@' + CONFIG.instagram, 'https://instagram.com/' + CONFIG.instagram]);
+if (CONFIG.address) contactItems.push(['US office', CONFIG.address, '']);
+const direct = CONFIG.phones.length || CONFIG.whatsapp || CONFIG.email;
+$('#contactCards').innerHTML = contactItems.map(([k,v,h]) => `<div class="card"><span class="meta">${esc(k)}</span><b>${h ? `<a href="${esc(h)}">${esc(v)}</a>` : esc(v)}</b></div>`).join('')
+  + (direct ? '' : '<div class="card"><span class="meta">Phone, WhatsApp and email</span><b>Coming soon</b><p>In the meantime, send us your request through the online form.</p></div>')
+  + '<div class="card"><span class="meta">Online</span><b><a href="#get-started">Start your request</a></b><p>Takes about two minutes.</p></div>';
+$('#footContact').innerHTML = contactItems.map(([k,v,h]) => `<li>${h ? `<a href="${esc(h)}">${esc(v)}</a>` : esc(v)}</li>`).join('') + (direct ? '' : '<li><a href="#get-started">Online form</a></li>');
+
+/* form options */
+$('#f-state').innerHTML = '<option value="">Choose a state</option>' + STATES.map(s => `<option>${s}</option>`).join('');
+$('#f-style').innerHTML = '<option>Not sure yet</option>' + STYLES.map(s => `<option value="${s.name}">${s.name}</option>`).join('');
+const now = new Date().getFullYear() + 1;
+$('#f-year').innerHTML = '<option>Any year</option>' + [[now-2,now],[now-5,now-3],[now-8,now-6],[now-12,now-9]].map(([a,b]) => `<option>${a} to ${b}</option>`).join('');
+$('#yr').textContent = new Date().getFullYear();
+
+/* brand strip */
+const BRANDS = ['Toyota','Lexus','Land Rover','Mercedes-Benz','BMW','Porsche','Audi','Honda','Ford','Tesla','Hyundai','Kia','Chevrolet','Jeep','Cadillac','Infiniti','Acura','Volvo'];
+$('#ticker').innerHTML = [...BRANDS, ...BRANDS].map((b, i) => `<span${i >= BRANDS.length ? ' aria-hidden="true"' : ''}>${b}</span>`).join('');
+
+/* header contrasts with the section beneath it: white over navy, navy over white */
+const hdr = document.querySelector('header');
+function tone() {
+  const view = document.querySelector('[data-view].on'); if (!view) return;
+  const first = [...view.children].find(el => !el.hidden);
+  const y = hdr.offsetHeight + 1;
+  const under = [...view.querySelectorAll('.hero-band, .band, .ticker'), document.querySelector('footer')]
+    .find(el => { const r = el.getBoundingClientRect(); return r.height && r.top <= y && r.bottom > y; });
+  if (!under) return;
+  hdr.classList.toggle('ondark', !(under.matches('.dark, .hero-band') || under.tagName === 'FOOTER'));
+}
+addEventListener('scroll', tone, {passive: true});
+addEventListener('resize', tone);
+
+/* gentle reveal on scroll */
+const RV = '.head, .pagehead .eyebrow, .pagehead h1, .pagehead .lede, .pagehead .meta, .pagehead .draft, .hero > div, .card, .steps li, .cta > *, details, .tile, .srow, .tl li, .side, .cols > div, .fuel > div, .hrow, .nrow, .band .wrap > h2, .band .wrap > .eyebrow';
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .05, rootMargin: '0px 0px -4% 0px'});
+  document.querySelectorAll(RV).forEach(el => {
+    el.classList.add('rv');
+    const idx = [...el.parentElement.children].indexOf(el);
+    el.style.setProperty('--d', ((el.closest('.pagehead') ? idx : idx % 4) * .09).toFixed(2) + 's');
+    io.observe(el);
+  });
+}
+
+/* routing */
+const views = [...document.querySelectorAll('[data-view]')].map(v => v.dataset.view);
+function show() {
+  const id = location.hash.slice(1) === 'services' ? 'how-it-works' : location.hash.slice(1);
+  const v = views.includes(id) ? id : 'home';
+  document.querySelectorAll('[data-view]').forEach(s => s.classList.toggle('on', s.dataset.view === v));
+  document.querySelectorAll('nav a').forEach(a => a.getAttribute('href') === '#' + v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
+  $('#nav').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded','false');
+  window.scrollTo(0, 0);
+  requestAnimationFrame(tone);
+  document.title = v === 'home' ? 'Meter Motors' : 'Meter Motors · ' + (document.querySelector(`[data-view="${v}"] h1`)?.textContent || '');
+}
+addEventListener('hashchange', show); show();
+$('#menuBtn').addEventListener('click', () => { const o = $('#nav').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); });
+document.addEventListener('click', e => {
+  const p = e.target.closest('[data-pick]'); if (!p) return;
+  const [sid, j] = p.dataset.pick.split(':'), st = styleOf(sid), m = st && st.models[+j]; if (!m) return;
+  $('#f-make').value = m.make; $('#f-model').value = m.model; $('#f-style').value = st.name;
+  if (m.fuel) { const r = form.querySelector(`input[name=fuel][value="${m.fuel}"]`); if (r) r.checked = true; }
+});
+
+/* form */
+const form = $('#req');
+try { const d = JSON.parse(localStorage.getItem('mm-draft') || '{}'); for (const [k,v] of Object.entries(d)) { const el = form.elements[k]; if (el && el.type !== 'radio' && typeof v === 'string') el.value = v; } } catch (e) {}
+form.addEventListener('input', () => { try { const d = {}; ['name','phone','email','state','make','model','style','year','budget','when','notes'].forEach(k => d[k] = form.elements[k].value); localStorage.setItem('mm-draft', JSON.stringify(d)); } catch (e) {} });
+
+let lastText = '';
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = form.elements, err = $('#formErr'), miss = [];
+  if (!f.name.value.trim()) miss.push('your name');
+  if (f.phone.value.replace(/\D/g,'').length < 7) miss.push('a phone or WhatsApp number');
+  if (!f.state.value) miss.push('your state');
+  if (f.email.value && !/^\S+@\S+\.\S+$/.test(f.email.value)) miss.push('a valid email');
+  if (!$('#f-ok').checked) miss.push('your agreement to be contacted');
+  if (miss.length) { err.textContent = 'Please add ' + (miss.length > 1 ? miss.slice(0, -1).join(', ') + ' and ' + miss.at(-1) : miss[0]) + '.'; err.hidden = false; return; }
+  err.hidden = true;
+  const ref = 'MM-' + Date.now().toString(36).slice(-5).toUpperCase();
+  const car = [f.make.value.trim(), f.model.value.trim()].filter(Boolean).join(' ') || 'Not decided yet';
+  const lines = [
+    `Meter Motors request ${ref}`,
+    `Name: ${f.name.value.trim()}`, `Phone/WhatsApp: ${f.phone.value.trim()}`, f.email.value ? `Email: ${f.email.value.trim()}` : '',
+    `State: ${f.state.value}`, `Contact by: ${f.contact.value}`,
+    `Car: ${car}`, `Style: ${f.style.value}`, `Years: ${f.year.value}`, `Fuel: ${f.fuel.value}`, `Buy from: ${f.route.value}`,
+    f.budget.value ? `Budget: ${f.budget.value.trim()}` : '', `Timing: ${f.when.value}`, f.notes.value.trim() ? `Notes: ${f.notes.value.trim()}` : ''
+  ].filter(Boolean);
+  lastText = lines.join('\n');
+  let sent = false;
+  if (CONFIG.formEndpoint) {
+    try { const r = await fetch(CONFIG.formEndpoint, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify({ref, message: lastText})}); sent = r.ok; } catch (x) { sent = false; }
+  }
+  $('#summary').textContent = lastText;
+  const btns = [];
+  if (CONFIG.whatsapp) btns.push(`<a class="btn y" href="https://wa.me/${esc(CONFIG.whatsapp)}?text=${encodeURIComponent(lastText)}" rel="noopener">Send on WhatsApp</a>`);
+  if (CONFIG.email) btns.push(`<a class="btn n" href="mailto:${esc(CONFIG.email)}?subject=${encodeURIComponent('Car request ' + ref)}&body=${encodeURIComponent(lastText)}">Send by email</a>`);
+  $('#sendBtns').innerHTML = sent ? '' : btns.join('');
+  $('#doneTitle').textContent = sent ? 'Thank you, we have your request' : 'Your request is ready';
+  $('#doneText').textContent = sent
+    ? `Your reference is ${ref}. We'll follow up to discuss options and terms.`
+    : (btns.length ? `Your reference is ${ref}. Send it to us with one of the buttons below and we'll follow up from there.${CONFIG.whatsapp ? ' WhatsApp number: +' + CONFIG.whatsapp + '.' : ''}${CONFIG.email ? ' Email: ' + CONFIG.email + '.' : ''}`
+      : `Your reference is ${ref}. Copy your details below and keep them handy; our contact numbers will be listed on the Contact page.`);
+  form.hidden = true; $('#formIntro').hidden = true; $('#done').hidden = false; window.scrollTo(0, 0); tone();
+  if (sent) { try { localStorage.removeItem('mm-draft'); } catch (x) {} }
+});
+$('#copyBtn').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(lastText); $('#copyMsg').textContent = 'Copied.'; }
+  catch (e) { $('#copyMsg').textContent = 'Copy is blocked here. Select the text above and copy it.'; }
+});
+$('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formIntro').hidden = false; $('#done').hidden = true; $('#copyMsg').textContent = ''; window.scrollTo(0, 0); tone(); });
+}
+</script>
+</body>
+</html>

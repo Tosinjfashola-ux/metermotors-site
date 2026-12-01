@@ -68,7 +68,7 @@ nav .btn{min-height:42px;padding:0 18px;margin-left:12px}
 [data-view]{display:none}[data-view].on{display:block}
 /* hero */
 .hero-band{background:var(--deep);color:#fff;padding:clamp(48px,7vw,100px) max(5vw,20px) clamp(40px,5vw,64px);position:relative;overflow:hidden}
-.hero-band::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(24,39,68,.66) 0%,rgba(24,39,68,.5) 40%,rgba(24,39,68,.38) 100%),linear-gradient(180deg,rgba(24,39,68,.15) 0%,rgba(24,39,68,0) 35%,rgba(24,39,68,.3) 100%)}
+.hero-band::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(24,39,68,.66) 0%,rgba(24,39,68,.5) 38%,rgba(24,39,68,.22) 66%,rgba(24,39,68,.12) 100%),linear-gradient(180deg,rgba(24,39,68,.15) 0%,rgba(24,39,68,0) 35%,rgba(24,39,68,.3) 100%)}
 .hero{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .hero h1{color:#fff}
 .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
@@ -256,6 +256,9 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .mlist .go::after{font-size:18px}
 .tile{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:border-color .3s,box-shadow .4s}
 .tile .pic{padding:8%;border-bottom:1px solid var(--line)}
+.tile.ph .pic{aspect-ratio:4/3;overflow:hidden;background:var(--soft)}
+.tile.ph .pic img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.tile.ph:hover .pic img{transform:scale(1.045)}
 .ttxt{padding:22px 24px 26px}
 .ttxt .eyebrow{margin-bottom:8px}
 .ttxt p{color:var(--mute);margin-top:8px;font-size:15px}
@@ -637,9 +640,9 @@ const STEPS = [
 ];
 /* Styles for the Inspiration page. Once you have your own photos, set photo to the image path, e.g. "images/luxury-suv.jpg". */
 const STYLES = [
-  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'media/gallery/rrs-2022.jpg', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
+  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'media/gallery/rrs-2022.jpg', tile:'media/gallery/gle-coupe-sm.jpg', tilePos:'50% 63%', tileAlt:'Mercedes-AMG GLE Coupé', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
    models:[{make:'Land Rover', model:'Range Rover Sport'}, {make:'Mercedes-Benz', model:'GLE'}, {make:'Lexus', model:'GX'}]},
-  {id:'family', name:'Family SUVs', shape:'family', tag:'Space', home:1, photo:'media/gallery/highlander.jpg', video:{hd:'media/video/highlander-1080.mp4', sd:'media/video/highlander-720.mp4', poster:'media/video/highlander-poster.jpg', label:'Walkaround video of a grey Toyota Highlander Limited'}, blurb:'Three rows of seats and room for everyone.',
+  {id:'family', name:'Family SUVs', shape:'family', tag:'Space', home:1, photo:'media/gallery/highlander.jpg', tile:'media/gallery/highlander-sm.jpg', tilePos:'55% 60%', tileAlt:'Toyota Highlander', video:{hd:'media/video/highlander-1080.mp4', sd:'media/video/highlander-720.mp4', poster:'media/video/highlander-poster.jpg', label:'Walkaround video of a grey Toyota Highlander Limited'}, blurb:'Three rows of seats and room for everyone.',
    models:[{make:'Toyota', model:'Highlander'}, {make:'Honda', model:'Pilot'}, {make:'Kia', model:'Telluride'}]},
   {id:'sedan', name:'Sedans', shape:'sedan', tag:'Comfort', photo:'media/gallery/amg-e-front.jpg', blurb:'Quiet, smooth and sharp, for everyday driving and long trips.',
    models:[{make:'Lexus', model:'ES'}, {make:'Mercedes-Benz', model:'E-Class'}, {make:'Toyota', model:'Camry'}]},
@@ -647,7 +650,7 @@ const STYLES = [
    models:[{make:'Porsche', model:'911'}, {make:'Ford', model:'Mustang'}, {make:'Chevrolet', model:'Corvette'}]},
   {id:'pickup', name:'Pickups', shape:'pickup', tag:'Capability', photo:'', blurb:'Built for work, family and rough roads.',
    models:[{make:'Toyota', model:'Tacoma'}, {make:'Ford', model:'F-150'}, {make:'Toyota', model:'Tundra'}]},
-  {id:'electric', name:'Electric and hybrid', shape:'ev', tag:'Efficiency', home:1, photo:'media/gallery/cybertruck.jpg', blurb:'Lower running costs, and pure EVs are currently free of Nigerian import duty and VAT.',
+  {id:'electric', name:'Electric and hybrid', shape:'ev', tag:'Efficiency', home:1, photo:'media/gallery/cybertruck.jpg', tile:'media/gallery/cybertruck-sm.jpg', tilePos:'50% 55%', tileAlt:'Tesla Cybertruck', blurb:'Lower running costs, and pure EVs are currently free of Nigerian import duty and VAT.',
    models:[{make:'Tesla', model:'Cybertruck', fuel:'Electric'}, {make:'Tesla', model:'Model Y', fuel:'Electric'}, {make:'Lexus', model:'RX Hybrid', fuel:'Hybrid'}]}
 ];
 /* Line drawings: b = body, g = glass and mirror, d = door and character lines, h = headlight, w = wheel centres */
@@ -753,7 +756,7 @@ const picOf = (s, usePhoto = true) => usePhoto && s.video ? `<video class="lv" d
 $('#gauge').innerHTML = drawGauge();
 $('#stepsHome').innerHTML = STEPS.map(x => `<li><span class="ln"></span><h3>${x.t}</h3><p>${x.s}</p></li>`).join('');
 $('#timeline').innerHTML = STEPS.map(x => `<li><div><h3>${x.t}</h3><p>${x.l}</p></div></li>`).join('');
-$('#tilesHome').innerHTML = STYLES.filter(x => x.home).map(x => `<a class="tile drw" href="#showroom"><div class="pic">${picOf(x, false)}</div><div class="ttxt"><span class="eyebrow">${x.tag}</span><h3>${x.name}</h3><p>${x.models.map(m => esc(m.model)).join(' · ')}</p></div></a>`).join('');
+$('#tilesHome').innerHTML = STYLES.filter(x => x.home).map(x => `<a class="tile${x.tile ? ' ph' : ' drw'}" href="#showroom"><div class="pic">${x.tile ? `<img src="${esc(x.tile)}" alt="${esc(x.tileAlt || x.name)}" style="object-position:${x.tilePos || '50% 50%'}" loading="lazy" decoding="async">` : picOf(x, false)}</div><div class="ttxt"><span class="eyebrow">${x.tag}</span><h3>${x.name}</h3><p>${x.models.map(m => esc(m.model)).join(' · ')}</p></div></a>`).join('');
 $('#rows').innerHTML = STYLES.map(x => `<article class="srow drw"><div class="pic">${picOf(x)}</div><div><span class="eyebrow">${x.tag}</span><h2>${x.name}</h2><p class="lede">${x.blurb}</p>
   <ul class="mlist">${x.models.map((m, j) => `<li><a href="#get-started" data-pick="${x.id}:${j}" aria-label="Ask about the ${esc(m.make)} ${esc(m.model)}"><span class="mn"><small>${esc(m.make)}</small>${esc(m.model)}</span><span class="go"><span class="gt">Ask about it</span></span></a></li>`).join('')}</ul></div></article>`).join('');
 const srcOf = n => `Source: ${n.src.map(([t, u]) => `<a href="${u}" rel="noopener">${t}</a>`).join(', ')}`;

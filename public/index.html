@@ -150,6 +150,7 @@ footer a{color:#e9edf5;text-decoration:none}footer a:hover{color:var(--yellow)}
 footer h4{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#7f8ca6;margin:0 0 16px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}
 footer .brand{color:#fff}
+.hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 .legalrow{max-width:var(--maxw);margin:48px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
 @media(max-width:760px){footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap>div:first-child{grid-column:1/-1}}
 
@@ -554,6 +555,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
      <label>When do you want the car? <select id="f-when" name="when"><option>As soon as possible</option><option>In 1 to 3 months</option><option>In 3 to 6 months</option><option>Just exploring for now</option></select></label>
     </div>
     <label>Anything else? <small>(colour, mileage, features)</small><textarea id="f-notes" name="notes"></textarea></label>
+    <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
    </fieldset>
    <label class="check"><input type="checkbox" id="f-ok" required><span>I agree Meter Motors can contact me about this request and use my details as described in the <a href="#privacy">privacy policy</a>.</span></label>
    <p class="err" id="formErr" role="alert" hidden></p>
@@ -624,12 +626,12 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 {
 /* ---- Business details: fill these in before launch ---- */
 const CONFIG = {
-  phones: [],          // e.g. ["+234 801 234 5678", "+1 404 555 0100"]
-  whatsapp: "",        // digits only with country code, e.g. "2348012345678"
-  email: "",           // e.g. "hello@metermotors.com"
+  phones: ["+1 434 310 4039"],
+  whatsapp: "2348085283193",  // digits only, with country code
+  email: "hello@metermotors.com",
   address: "Maryland, USA", // office address
   instagram: "",       // handle without @
-  formEndpoint: ""     // optional: a form service URL (e.g. Formspree) once the site is on metermotors.com
+  formEndpoint: "/api/request"  // the site's own Worker emails each request to the inbox
 };
 
 const STEPS = [
@@ -939,7 +941,7 @@ form.addEventListener('submit', async e => {
   lastText = lines.join('\n');
   let sent = false;
   if (CONFIG.formEndpoint) {
-    try { const r = await fetch(CONFIG.formEndpoint, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify({ref, message: lastText})}); sent = r.ok; } catch (x) { sent = false; }
+    try { const r = await fetch(CONFIG.formEndpoint, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify({ref, message: lastText, name: f.name.value.trim(), email: f.email.value.trim(), phone: f.phone.value.trim(), car, website: f.website ? f.website.value : ''})}); sent = r.ok; } catch (x) { sent = false; }
   }
   $('#summary').textContent = lastText;
   const btns = [];

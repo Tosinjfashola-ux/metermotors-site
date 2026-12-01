@@ -1,0 +1,18 @@
+{
+  // Meter Motors website: static site in ./public plus a small Worker (src/index.js)
+  // that emails each form request to the inbox below.
+  "name": "metermotors-site",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "send_email": [
+    { "name": "INBOX", "destination_address": "tosinfashola1@gmail.com" }
+  ],
+  "vars": {
+    "INBOX_ADDRESS": "tosinfashola1@gmail.com"
+  },
+  "observability": { "enabled": true }
+}

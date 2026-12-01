@@ -89,6 +89,9 @@ nav .btn{min-height:42px;padding:0 18px;margin-left:12px}
 .dark .more{color:var(--yellow)}
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
 .grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid.four{grid-template-columns:minmax(0,1fr)}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:28px}
 .card p{color:var(--mute);margin-top:10px}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px;counter-reset:s}
@@ -451,11 +454,11 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 
  <div class="band"><div class="wrap">
   <div class="head"><div><h2>Start with a style</h2></div><a class="more" href="#showroom">See all styles</a></div>
-  <div class="grid three" id="tilesHome"></div>
+  <div class="grid four" id="tilesHome"></div>
  </div></div>
 
  <div class="band dark"><div class="wrap cta">
-  <div><h2>Not ready to buy yet? Speak to us anyway.</h2><p class="lede">Fill in a short form and we’ll be in touch to discuss options and terms.</p></div>
+  <div><h2>Still planning your next car? Speak to us anyway.</h2><p class="lede">Fill in a short form and we’ll be in touch to discuss options and terms.</p></div>
   <a class="btn y arrow" href="#get-started">Fill in the form</a>
  </div></div>
 </section>
@@ -677,11 +680,11 @@ const STYLES = [
    models:[{make:'Land Rover', model:'Range Rover Sport'}, {make:'Mercedes-Benz', model:'GLE'}, {make:'Lexus', model:'GX'}]},
   {id:'family', name:'Family SUVs', shape:'family', tag:'Space', home:1, photo:'media/gallery/highlander.jpg', tile:'media/gallery/highlander-sm.jpg', tilePos:'55% 60%', tileAlt:'Toyota Highlander', video:{hd:'media/video/highlander-1080.mp4', sd:'media/video/highlander-720.mp4', poster:'media/video/highlander-poster.jpg', label:'Walkaround video of a grey Toyota Highlander Limited'}, blurb:'Three rows of seating and room for the whole family.',
    models:[{make:'Toyota', model:'Highlander'}, {make:'Honda', model:'Pilot'}, {make:'Kia', model:'Telluride'}]},
-  {id:'sedan', name:'Saloons', shape:'sedan', tag:'Comfort', photo:'media/gallery/amg-e-front.jpg', blurb:'Quiet, smooth and refined, for everyday driving and long journeys.',
+  {id:'sedan', name:'Sedans', shape:'sedan', tag:'Comfort', photo:'media/gallery/amg-e-front.jpg', blurb:'Quiet, smooth and refined, for everyday driving and long journeys.',
    models:[{make:'Lexus', model:'ES'}, {make:'Mercedes-Benz', model:'E-Class'}, {make:'Toyota', model:'Camry'}]},
   {id:'sports', name:'Sports cars', shape:'coupe', tag:'Thrill', photo:'media/gallery/porsche-911-row.jpg', photoAlt:'Porsche 911', blurb:'For weekends, open roads and turning heads.',
    models:[{make:'Porsche', model:'911'}, {make:'Ford', model:'Mustang'}, {make:'Chevrolet', model:'Corvette'}]},
-  {id:'pickup', name:'Pick-ups', shape:'pickup', tag:'Capability', photo:'media/gallery/ram-1500-row.jpg', photoAlt:'Ram 1500', blurb:'Built for work, family and rough roads.',
+  {id:'pickup', name:'Trucks', shape:'pickup', tag:'Capability', photo:'media/gallery/ram-1500-row.jpg', photoAlt:'Ram 1500', blurb:'Built for work, family and rough roads.',
    models:[{make:'Ram', model:'1500'}, {make:'Toyota', model:'Tacoma'}, {make:'Ford', model:'F-150'}, {make:'Toyota', model:'Tundra'}]},
   {id:'electric', name:'Electric and hybrid', shape:'ev', tag:'Efficiency', home:1, photo:'media/gallery/cybertruck-front.jpg', tile:'media/gallery/cybertruck-front-tile.jpg', tilePos:'50% 50%', tileAlt:'Tesla Cybertruck', blurb:'Lower running costs, and fully electric models are currently exempt from Nigerian import duty and VAT.',
    models:[{make:'Tesla', model:'Cybertruck', fuel:'Electric'}, {make:'Tesla', model:'Model Y', fuel:'Electric'}, {make:'Lexus', model:'RX Hybrid', fuel:'Hybrid'}]}
@@ -742,7 +745,7 @@ const FAQ = [
   ['How much will it cost?','That depends on the car, the auction or seller, shipping, and Nigerian duties and levies. We take you through the full costs and terms before you commit.'],
   ['Are there cars that can’t be imported?','Yes. Used vehicles more than 12 years past their year of manufacture cannot be imported, and all imports must be left-hand drive. We keep your search within these rules.'],
   ['Are electric cars cheaper to import?','Fully electric vehicles are currently exempt from import duty and VAT. Hybrids remain subject to both.'],
-  ['I’m not ready to buy yet. Can we still talk?','Of course. We’re always happy to discuss options and terms, even if you are only exploring.']
+  ['Still planning your next car?','We’re always happy to discuss options and terms, even if you are only exploring.']
 ];
 const STATES = ['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue','Borno','Cross River','Delta','Ebonyi','Edo','Ekiti','Enugu','FCT Abuja','Gombe','Imo','Jigawa','Kaduna','Kano','Katsina','Kebbi','Kogi','Kwara','Lagos','Nasarawa','Niger','Ogun','Ondo','Osun','Oyo','Plateau','Rivers','Sokoto','Taraba','Yobe','Zamfara'];
 
@@ -790,7 +793,13 @@ const picOf = (s, usePhoto = true) => usePhoto && s.video ? `<video class="lv" d
 $('#gauge').innerHTML = drawGauge();
 $('#stepsHome').innerHTML = STEPS.map(x => `<li><span class="ln"></span><h3>${x.t}</h3><p>${x.s}</p></li>`).join('');
 $('#timeline').innerHTML = STEPS.map(x => `<li><div><h3>${x.t}</h3><p>${x.l}</p></div></li>`).join('');
-$('#tilesHome').innerHTML = STYLES.filter(x => x.home).map(x => `<a class="tile${x.tile ? ' ph' : ' drw'}" href="#showroom"><div class="pic">${x.tile ? `<img src="${esc(x.tile)}" alt="${esc(x.tileAlt || x.name)}" style="object-position:${x.tilePos || '50% 50%'}" loading="lazy" decoding="async">` : picOf(x, false)}</div><div class="ttxt"><h3>${x.name}</h3><p>${x.models.map(m => esc(m.model)).join(' · ')}</p></div></a>`).join('');
+const HOME_TILES = [
+  {name:'SUVs', img:'media/gallery/gle-coupe-sm.jpg', pos:'50% 52%', alt:'Mercedes-AMG GLE Coupé', models:'Range Rover · GLE · Highlander'},
+  {name:'Sedans', img:'media/gallery/bmw-7-sm.jpg', pos:'50% 55%', alt:'BMW 7 Series', models:'7 Series · E-Class · Camry'},
+  {name:'Electric vehicles', img:'media/gallery/cybertruck-front-tile.jpg', pos:'50% 50%', alt:'Tesla Cybertruck', models:'Cybertruck · Model Y · EQS'},
+  {name:'Trucks', img:'media/gallery/ram-1500-sm.jpg', pos:'50% 65%', alt:'Ram 1500', models:'Ram 1500 · F-150 · Tundra'}
+];
+$('#tilesHome').innerHTML = HOME_TILES.map(x => `<a class="tile ph" href="#showroom"><div class="pic"><img src="${esc(x.img)}" alt="${esc(x.alt)}" style="object-position:${x.pos}" loading="lazy" decoding="async"></div><div class="ttxt"><h3>${esc(x.name)}</h3><p>${esc(x.models)}</p></div></a>`).join('');
 $('#rows').innerHTML = STYLES.map(x => `<article class="srow drw"><div class="pic">${picOf(x)}</div><div><h2>${x.name}</h2><p class="lede">${x.blurb}</p>
   <ul class="mlist">${x.models.map((m, j) => `<li><a href="#get-started" data-pick="${x.id}:${j}" aria-label="Ask about the ${esc(m.make)} ${esc(m.model)}"><span class="mn"><small>${esc(m.make)}</small>${esc(m.model)}</span><span class="go"><span class="gt">Ask about it</span></span></a></li>`).join('')}</ul></div></article>`).join('');
 const srcOf = n => `Source: ${n.src.map(([t, u]) => `<a href="${u}" rel="noopener">${t}</a>`).join(', ')}`;

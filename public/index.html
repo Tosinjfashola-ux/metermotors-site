@@ -684,10 +684,10 @@ const STYLES = [
    models:[{make:'Toyota', model:'Highlander'}, {make:'Honda', model:'Pilot'}, {make:'Kia', model:'Telluride'}]},
   {id:'sedan', name:'Sedans', shape:'sedan', tag:'Comfort', photo:'media/gallery/amg-e-front.jpg', blurb:'Quiet, smooth and sharp, for everyday driving and long trips.',
    models:[{make:'Lexus', model:'ES'}, {make:'Mercedes-Benz', model:'E-Class'}, {make:'Toyota', model:'Camry'}]},
-  {id:'sports', name:'Sports cars', shape:'coupe', tag:'Thrill', photo:'', blurb:'For weekends, open roads and turning heads.',
+  {id:'sports', name:'Sports cars', shape:'coupe', tag:'Thrill', photo:'media/gallery/porsche-911-row.jpg', photoAlt:'Porsche 911', blurb:'For weekends, open roads and turning heads.',
    models:[{make:'Porsche', model:'911'}, {make:'Ford', model:'Mustang'}, {make:'Chevrolet', model:'Corvette'}]},
-  {id:'pickup', name:'Pickups', shape:'pickup', tag:'Capability', photo:'', blurb:'Built for work, family and rough roads.',
-   models:[{make:'Toyota', model:'Tacoma'}, {make:'Ford', model:'F-150'}, {make:'Toyota', model:'Tundra'}]},
+  {id:'pickup', name:'Pickups', shape:'pickup', tag:'Capability', photo:'media/gallery/ram-1500-row.jpg', photoAlt:'Ram 1500', blurb:'Built for work, family and rough roads.',
+   models:[{make:'Ram', model:'1500'}, {make:'Toyota', model:'Tacoma'}, {make:'Ford', model:'F-150'}, {make:'Toyota', model:'Tundra'}]},
   {id:'electric', name:'Electric and hybrid', shape:'ev', tag:'Efficiency', home:1, photo:'media/gallery/cybertruck-front.jpg', tile:'media/gallery/cybertruck-front-tile.jpg', tilePos:'50% 50%', tileAlt:'Tesla Cybertruck', blurb:'Lower running costs, and pure EVs are currently free of Nigerian import duty and VAT.',
    models:[{make:'Tesla', model:'Cybertruck', fuel:'Electric'}, {make:'Tesla', model:'Model Y', fuel:'Electric'}, {make:'Lexus', model:'RX Hybrid', fuel:'Hybrid'}]}
 ];
@@ -763,6 +763,7 @@ const REELS = [
 ];
 const GALLERY = [
   {f:'urus', cap:'Lamborghini Urus', cat:'suv', w:1200, h:2133},
+  {f:'porsche-911', cap:'Porsche 911', cat:'sports', w:939, h:1200},
   {f:'range-rover-blue', cap:'Range Rover', cat:'suv', w:640, h:480},
   {f:'g63-green', cap:'Mercedes-AMG G 63', cat:'suv', w:1200, h:900},
   {f:'gle-coupe', cap:'Mercedes-AMG GLE Coupé', cat:'suv', w:1200, h:1600},
@@ -772,6 +773,7 @@ const GALLERY = [
   {f:'bmw-7', cap:'BMW 7 Series', cat:'sedan', w:1200, h:900},
   {f:'g63-interior', cap:'Mercedes-AMG G 63 · interior', cat:'interior', w:1200, h:900},
   {f:'cybertruck-front', cap:'Tesla Cybertruck', cat:'pickup', w:1200, h:900},
+  {f:'ram-1500', cap:'Ram 1500', cat:'pickup', w:928, h:1200},
   {f:'rrs-blue', cap:'Range Rover Sport', cat:'suv', w:800, h:600},
   {f:'accord-black', cap:'Honda Accord', cat:'sedan', w:1200, h:900},
   {f:'lexus-rx', cap:'Lexus RX 350', cat:'suv', w:1200, h:900},
@@ -788,7 +790,7 @@ const GALLERY = [
 /* render */
 const styleOf = id => STYLES.find(x => x.id === id);
 const picOf = (s, usePhoto = true) => usePhoto && s.video ? `<video class="lv" data-hd="${s.video.hd}" data-sd="${s.video.sd || ''}" poster="${s.video.poster}" muted loop playsinline preload="none" aria-label="${esc(s.video.label)}"></video><button class="vbtn" type="button" aria-label="Pause video"><span aria-hidden="true">❚❚</span></button>`
-  : usePhoto && s.photo ? `<img src="${esc(s.photo)}" alt="${esc(s.name)}" loading="lazy" decoding="async">`
+  : usePhoto && s.photo ? `<img src="${esc(s.photo)}" alt="${esc(s.photoAlt || s.name)}" loading="lazy" decoding="async">`
   : `<svg class="cd" viewBox="32 22 336 116" role="img" aria-label="Line drawing of ${esc(s.name.toLowerCase())}">${drawCar(s.shape)}</svg>`;
 $('#gauge').innerHTML = drawGauge();
 $('#stepsHome').innerHTML = STEPS.map(x => `<li><span class="ln"></span><h3>${x.t}</h3><p>${x.s}</p></li>`).join('');

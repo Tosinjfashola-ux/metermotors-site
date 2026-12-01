@@ -321,16 +321,13 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 @media(max-width:860px){.showroom{grid-template-columns:minmax(0,1fr)}.sh-a,.sh-b,.sh-c,.sh-d{grid-column:auto}.sh-b{aspect-ratio:4/5}.sh-c{aspect-ratio:4/3}}
 
 /* gallery + viewer */
-.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:28px 18px}
-.gitem{margin:0;min-width:0}
-.soft .srow .pic:not(:has(img)){background:var(--bg)}
-.gitem button{display:block;position:relative;width:100%;aspect-ratio:4/3;padding:0;border:0;cursor:zoom-in;overflow:hidden;border-radius:4px;background:var(--soft)}
-.gitem img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.gitem img.fit{object-fit:contain}
-.gitem img.bgb{object-fit:cover;filter:blur(18px) brightness(.82) saturate(1.1);transform:scale(1.2)}
-.gitem button:hover img.bgb{transform:scale(1.25)}
+.gal{columns:3 300px;column-gap:16px}
+.gitem{position:relative;break-inside:avoid;margin:0 0 16px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--soft);transform:translateZ(0)}
+.gitem button{display:block;width:100%;padding:0;border:0;cursor:zoom-in;background:none}
+.gitem img{display:block;width:100%;height:auto;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 .gitem button:hover img{transform:scale(1.04)}
-.gitem figcaption{margin-top:10px;font:600 11px/1.4 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.gitem figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:44px 16px 13px;background:linear-gradient(to top,rgba(10,16,28,.74),rgba(10,16,28,.34) 55%,rgba(10,16,28,0));color:#fff;font:600 11px/1.4 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;pointer-events:none}
+.soft .srow .pic:not(:has(img)){background:var(--bg)}
 .lb{position:fixed;inset:0;z-index:60;background:rgba(5,13,31,.94);display:flex;align-items:center;justify-content:center;padding:64px 80px}
 .lb figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px;max-width:100%}
 .lb img{max-width:100%;max-height:calc(100vh - 170px);object-fit:contain;border-radius:2px}
@@ -872,7 +869,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
 }
 
 /* gallery */
-$('#gal').innerHTML = GALLERY.map((g, i) => `<figure class="gitem" data-cat="${g.cat}"><button type="button" data-i="${i}" aria-label="View larger photo: ${esc(g.cap)}">${g.fit ? `<img class="bgb" src="media/gallery/${g.f}-sm.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async">` : ''}<img${g.fit ? ' class="fit"' : ''} src="media/gallery/${g.f}-sm.jpg" width="${g.w}" height="${g.h}" alt="${esc(g.cap)}"${g.pos ? ` style="object-position:${g.pos}"` : ''} loading="lazy" decoding="async"></button><figcaption>${esc(g.cap)}</figcaption></figure>`).join('');
+$('#gal').innerHTML = GALLERY.map((g, i) => `<figure class="gitem" data-cat="${g.cat}"><button type="button" data-i="${i}" aria-label="View larger photo: ${esc(g.cap)}"><img src="media/gallery/${g.f}-sm.jpg" width="${g.w}" height="${g.h}" alt="${esc(g.cap)}" loading="lazy" decoding="async"></button><figcaption>${esc(g.cap)}</figcaption></figure>`).join('');
 $('#reels').innerHTML = REELS.map((r, i) => `<figure class="reel"><video class="lv" data-hd="media/video/${r.f}.mp4" poster="media/video/${r.f}-poster.jpg" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><button type="button" class="reel-open" data-r="${i}" aria-label="Play video full screen: ${esc(r.cap)}"></button><figcaption>${esc(r.cap)}</figcaption></figure>`).join('');
 
 /* full-screen viewer for photos and videos */

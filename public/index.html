@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://metermotors.com">
 <meta name="theme-color" content="#182744">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -10 117 121'%3E%3Crect x='-12' y='-10' width='117' height='121' rx='22' fill='%230b1e40'/%3E%3Cg fill='%23ffc72c'%3E%3Crect x='0' y='0' width='10' height='34.4'/%3E%3Crect x='41.67' y='0' width='10' height='34.4'/%3E%3Crect x='83.33' y='0' width='10' height='34.4'/%3E%3Cpolygon points='59,45.6 69.2,45.6 43.2,100.9 33,100.9'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -10 117 121'%3E%3Crect x='-12' y='-10' width='117' height='121' rx='22' fill='%23182744'/%3E%3Cg fill='%23ffc72c'%3E%3Crect x='0' y='0' width='10' height='34.4'/%3E%3Crect x='41.67' y='0' width='10' height='34.4'/%3E%3Crect x='83.33' y='0' width='10' height='34.4'/%3E%3Cpolygon points='59,45.6 69.2,45.6 43.2,100.9 33,100.9'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Outfit:wght@400&display=swap" rel="stylesheet">
@@ -51,7 +51,10 @@ a{color:var(--blue-ink)}
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:16px;padding:14px var(--gut);max-width:calc(var(--maxw) + 2 * var(--gut));margin:0 auto}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);font:400 17px Outfit,system-ui,sans-serif;letter-spacing:.16em;white-space:nowrap}
-.brand svg{width:22px;height:24px;flex:none}
+.brand{--lm:var(--blue-ink);--lt:var(--ink)}
+.brand svg.lockup{height:21px;width:241px;flex:none;display:block;overflow:visible}
+.brand svg.lockup *{transition:fill .35s}
+@media(max-width:520px){.brand svg.lockup{height:18px;width:207px}}
 nav{margin-left:auto;display:flex;align-items:center;gap:2px}
 nav a{color:var(--ink);text-decoration:none;padding:10px 12px;font-size:14px;font-weight:500;position:relative}
 nav a:not(.btn)::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:1px;background:currentColor;transform:scaleX(0);transition:transform .2s}
@@ -171,21 +174,20 @@ footer .wrap{display:grid;gap:32px;grid-template-columns:minmax(0,1.4fr) repeat(
 footer a{color:#e9edf5;text-decoration:none}footer a:hover{color:var(--yellow)}
 footer h4{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#7f8ca6;margin:0 0 16px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}
-footer .brand{color:#fff}
+footer .brand{color:#fff;--lm:var(--yellow);--lt:#fff}
+footer .brand svg.lockup{height:22px;width:253px}
 .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 .legalrow{max-width:var(--maxw);margin:48px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
 @media(max-width:760px){footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap>div:first-child{grid-column:1/-1}}
 
 /* feel: motion, depth, texture */
 body{text-rendering:optimizeLegibility}
-.brand svg{fill:var(--blue-ink);transition:fill .35s}
-footer .brand svg{fill:var(--yellow)}
 header{transition:background-color .35s,border-color .35s}
 .brand,nav a,.menu{transition:color .35s,border-color .35s}
 header.ondark{background:var(--deep);border-bottom-color:rgba(255,255,255,.08);backdrop-filter:none}
 header.ondark .brand,header.ondark nav a:not(.btn),header.ondark .menu{color:#fff}
 header.ondark nav a[aria-current=page]{color:var(--yellow)}
-header.ondark .brand svg{fill:var(--yellow)}
+header.ondark .brand{--lm:var(--yellow);--lt:#fff}
 header.ondark .btn.n{background:var(--yellow);color:#0b1e40}
 header.ondark .menu{border-color:rgba(255,255,255,.3)}
 @media(max-width:1020px){header.ondark nav{background:var(--deep);border-bottom-color:rgba(255,255,255,.08)}header.ondark nav a{border-bottom-color:rgba(255,255,255,.1)}}
@@ -387,13 +389,14 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
  <defs>
+ <symbol id="lockup" viewBox="0.00 -8.30 1389.93 121.00"><g style="fill:var(--lm)"><rect x="0.00" y="-8.30" width="11.99" height="41.25"/><rect x="49.97" y="-8.30" width="11.99" height="41.25"/><rect x="99.93" y="-8.30" width="11.99" height="41.25"/><polygon points="70.75,46.38 82.98,46.38 51.80,112.70 39.57,112.70"/></g><g style="fill:var(--lt)"><path d="M191.92 100.0V0.0H200.69L243.36 70.09H237.34L280.00 0.0H288.78V100.0H276.29V21.82L279.15 22.58L244.73 79.09H235.96L201.54 22.58L204.40 21.82V100.0Z"/><path d="M324.36 100.0V0.0H336.85V100.0ZM332.74 100.0V88.61H390.66V100.0ZM332.74 54.32V43.36H385.94V54.32ZM332.74 11.38V0.0H389.89V11.38Z"/><path d="M443.90 100.0V2.84H456.39V100.0ZM409.49 11.38V0.0H490.79V11.38Z"/><path d="M519.00 100.0V0.0H531.48V100.0ZM527.38 100.0V88.61H585.29V100.0ZM527.38 54.32V43.36H580.58V54.32ZM527.38 11.38V0.0H584.52V11.38Z"/><path d="M623.73 56.01V45.57H651.56Q660.72 45.57 665.66 40.90Q670.59 36.22 670.59 28.24Q670.59 20.68 665.70 15.80Q660.81 10.91 651.66 10.91H623.73V0.0H651.88Q661.47 0.0 668.50 3.63Q675.53 7.26 679.33 13.59Q683.13 19.91 683.13 28.05Q683.13 36.47 679.33 42.75Q675.53 49.03 668.50 52.52Q661.47 56.01 651.88 56.01ZM615.45 100.0V0.0H627.93V100.0ZM674.15 100.0 637.44 54.65 649.32 50.66 690.03 100.0Z"/><path d="M759.63 100.0V0.0H768.40L811.07 70.09H805.05L847.72 0.0H856.49V100.0H844.00V21.82L846.86 22.58L812.45 79.09H803.67L769.25 22.58L772.12 21.82V100.0Z"/><path d="M937.48 101.44Q926.84 101.44 917.66 97.47Q908.49 93.49 901.61 86.41Q894.72 79.33 890.87 69.96Q887.02 60.59 887.02 49.85Q887.02 39.06 890.85 29.76Q894.67 20.46 901.51 13.43Q908.35 6.40 917.45 2.48Q926.55 -1.44 937.19 -1.44Q947.83 -1.44 956.96 2.48Q966.08 6.40 972.94 13.43Q979.80 20.46 983.65 29.83Q987.51 39.20 987.51 50.0Q987.51 60.74 983.68 70.11Q979.85 79.48 973.02 86.49Q966.18 93.49 957.10 97.47Q948.03 101.44 937.48 101.44ZM937.19 89.48Q948.15 89.48 956.56 84.35Q964.97 79.23 969.80 70.29Q974.64 61.35 974.64 49.85Q974.64 41.30 971.86 34.12Q969.08 26.95 964.05 21.63Q959.03 16.31 952.21 13.41Q945.40 10.51 937.19 10.51Q926.32 10.51 917.92 15.56Q909.51 20.62 904.70 29.49Q899.89 38.35 899.89 49.85Q899.89 58.40 902.67 65.70Q905.45 72.99 910.43 78.29Q915.41 83.58 922.27 86.53Q929.13 89.48 937.19 89.48Z"/><path d="M1037.64 100.0V2.84H1050.12V100.0ZM1003.23 11.38V0.0H1084.53V11.38Z"/><path d="M1150.62 101.44Q1139.98 101.44 1130.80 97.47Q1121.63 93.49 1114.75 86.41Q1107.86 79.33 1104.01 69.96Q1100.16 60.59 1100.16 49.85Q1100.16 39.06 1103.99 29.76Q1107.81 20.46 1114.65 13.43Q1121.49 6.40 1130.59 2.48Q1139.69 -1.44 1150.33 -1.44Q1160.97 -1.44 1170.10 2.48Q1179.22 6.40 1186.08 13.43Q1192.94 20.46 1196.79 29.83Q1200.64 39.20 1200.64 50.0Q1200.64 60.74 1196.82 70.11Q1192.99 79.48 1186.16 86.49Q1179.32 93.49 1170.24 97.47Q1161.17 101.44 1150.62 101.44ZM1150.33 89.48Q1161.29 89.48 1169.70 84.35Q1178.11 79.23 1182.94 70.29Q1187.77 61.35 1187.77 49.85Q1187.77 41.30 1185.00 34.12Q1182.22 26.95 1177.19 21.63Q1172.17 16.31 1165.35 13.41Q1158.54 10.51 1150.33 10.51Q1139.46 10.51 1131.06 15.56Q1122.65 20.62 1117.84 29.49Q1113.03 38.35 1113.03 49.85Q1113.03 58.40 1115.81 65.70Q1118.59 72.99 1123.57 78.29Q1128.55 83.58 1135.40 86.53Q1142.26 89.48 1150.33 89.48Z"/><path d="M1239.58 56.01V45.57H1267.41Q1276.57 45.57 1281.51 40.90Q1286.45 36.22 1286.45 28.24Q1286.45 20.68 1281.56 15.80Q1276.67 10.91 1267.51 10.91H1239.58V0.0H1267.73Q1277.32 0.0 1284.35 3.63Q1291.38 7.26 1295.18 13.59Q1298.98 19.91 1298.98 28.05Q1298.98 36.47 1295.18 42.75Q1291.38 49.03 1284.35 52.52Q1277.32 56.01 1267.73 56.01ZM1231.30 100.0V0.0H1243.79V100.0ZM1290.01 100.0 1253.29 54.65 1265.17 50.66 1305.88 100.0Z"/><path d="M1356.51 101.44Q1344.76 101.44 1336.37 97.08Q1327.99 92.72 1321.59 84.58L1330.12 76.10Q1334.96 82.92 1341.39 86.36Q1347.82 89.81 1356.98 89.81Q1366.17 89.81 1371.78 85.74Q1377.39 81.68 1377.39 74.51Q1377.39 68.80 1374.71 65.19Q1372.04 61.59 1367.65 59.27Q1363.26 56.95 1358.00 55.14Q1352.74 53.32 1347.49 51.23Q1342.23 49.13 1337.84 45.98Q1333.45 42.82 1330.77 37.84Q1328.10 32.85 1328.10 25.14Q1328.10 16.83 1332.16 10.89Q1336.22 4.95 1343.24 1.75Q1350.25 -1.44 1359.11 -1.44Q1368.88 -1.44 1376.59 2.35Q1384.29 6.16 1389.31 12.48L1380.77 20.96Q1376.24 15.60 1370.99 12.89Q1365.74 10.18 1358.82 10.18Q1350.51 10.18 1345.57 13.91Q1340.63 17.65 1340.63 24.34Q1340.63 29.61 1343.31 32.88Q1345.99 36.15 1350.38 38.35Q1354.77 40.55 1360.02 42.36Q1365.28 44.17 1370.54 46.34Q1375.79 48.51 1380.18 51.83Q1384.57 55.15 1387.25 60.37Q1389.93 65.60 1389.93 73.54Q1389.93 86.69 1380.91 94.06Q1371.89 101.44 1356.51 101.44Z"/></g></symbol>
   <symbol id="logo" viewBox="0 0 93.33 100.9"><rect x="0" y="0" width="10" height="34.4"/><rect x="41.67" y="0" width="10" height="34.4"/><rect x="83.33" y="0" width="10" height="34.4"/><polygon points="59,45.6 69.2,45.6 43.2,100.9 33,100.9"/></symbol>
  </defs>
 </svg>
 
 <header>
  <div class="bar">
-  <a class="brand" href="#home" aria-label="Meter Motors home"><svg fill="var(--blue-ink)" aria-hidden="true"><use href="#logo"/></svg>METER MOTORS</a>
+  <a class="brand" href="#home" aria-label="Meter Motors home"><svg class="lockup" viewBox="0 -8.30 1389.93 121.00" aria-hidden="true"><use href="#lockup"/></svg></a>
   <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
    <a href="#home">Home</a>
@@ -637,7 +640,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 <footer>
  <div class="wrap">
   <div>
-   <a class="brand" href="#home"><svg fill="var(--yellow)" aria-hidden="true"><use href="#logo"/></svg>METER MOTORS</a>
+   <a class="brand" href="#home" aria-label="Meter Motors home"><svg class="lockup" viewBox="0 -8.30 1389.93 121.00" aria-hidden="true"><use href="#lockup"/></svg></a>
    <p style="margin-top:12px;max-width:36ch">Purchase to door, from the USA to Nigeria.</p>
   </div>
   <div><h4>Company</h4><ul><li><a href="#home">Home</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#contact">Contact</a></li></ul></div>

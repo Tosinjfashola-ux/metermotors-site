@@ -292,6 +292,27 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .vbtn{position:absolute;top:14px;right:14px;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(5,13,31,.45);color:#fff;font-size:12px;letter-spacing:-1px;cursor:pointer;backdrop-filter:blur(6px)}
 .vbtn:hover{background:rgba(5,13,31,.7)}
 @media(max-width:860px){.showroom{grid-template-columns:minmax(0,1fr)}.sh-a,.sh-b,.sh-c,.sh-d{grid-column:auto}.sh-b{aspect-ratio:4/5}.sh-c{aspect-ratio:4/3}}
+
+/* gallery + viewer */
+.gtabs{display:flex;flex-wrap:wrap;gap:0 28px;border-bottom:1px solid var(--line);margin:-12px 0 32px}
+.gtabs button{min-height:48px;padding:0;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;color:var(--mute);font:600 12px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.gtabs button:hover{color:var(--ink)}
+.gtabs button[aria-pressed=true]{color:var(--ink);border-color:var(--yellow)}
+.gal{columns:3 300px;column-gap:16px}
+.gitem{break-inside:avoid;margin:0 0 20px}
+.soft .srow .pic:not(:has(img)){background:var(--bg)}
+.gitem button{display:block;width:100%;padding:0;border:0;cursor:zoom-in;overflow:hidden;border-radius:4px;background:var(--soft)}
+.gitem img{display:block;width:100%;height:auto;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.gitem button:hover img{transform:scale(1.04)}
+.gitem figcaption{margin-top:10px;font:600 11px/1.4 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(5,13,31,.94);display:flex;align-items:center;justify-content:center;padding:64px 80px}
+.lb figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:16px;max-width:100%}
+.lb img{max-width:100%;max-height:calc(100vh - 170px);object-fit:contain;border-radius:2px}
+.lb figcaption{color:#fff;font:600 12px Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:#fff;font-size:18px;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.16)}
+.lb-x{top:16px;right:16px}.lb-prev{left:16px;top:50%;transform:translateY(-50%)}.lb-next{right:16px;top:50%;transform:translateY(-50%)}
+@media(max-width:600px){.lb{padding:72px 12px 88px}.lb-prev,.lb-next{top:auto;bottom:20px;transform:none}.lb-prev{left:calc(50% - 60px)}.lb-next{right:calc(50% - 60px)}}
 </style>
 </head>
 <body>
@@ -344,7 +365,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
     <figcaption>Range Rover Sport · walkaround</figcaption>
    </figure>
    <figure class="sh sh-b"><img src="media/g63.jpg" alt="Grey Mercedes-AMG G 63 parked outside a modern building" loading="lazy"><figcaption>Mercedes-AMG G 63</figcaption></figure>
-   <figure class="sh sh-c"><img src="media/mercedes-sedan.jpg" alt="Silver Mercedes-Benz sedan outside a dealership" loading="lazy"><figcaption>Mercedes-Benz sedan</figcaption></figure>
+   <figure class="sh sh-c"><img src="media/gallery/amg-e-side.jpg" alt="Grey Mercedes-AMG E-Class sedan in a parking lot" loading="lazy"><figcaption>Mercedes-AMG E-Class</figcaption></figure>
    <div class="sh sh-d">
     <span class="eyebrow">Seen one you like?</span>
     <h3>Any make, any model. We'll find it in the US and bring it home to you.</h3>
@@ -411,9 +432,17 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 <section data-view="inspiration">
  <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
   <span class="eyebrow">Inspiration</span><h1>Find the car that fits your life</h1>
-  <p class="lede">Browse six popular styles and the models that define them. Pick one to start a request, or ask us about any other car.</p>
+  <p class="lede">Real cars to inspire your next purchase, and the most popular models in every style. Pick one to start a request, or ask us about any other car.</p>
  </div></div>
  <div class="band"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Gallery</span><h2>See them up close</h2></div></div>
+  <div class="gtabs" id="gtabs" role="group" aria-label="Filter photos">
+   <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="suv" aria-pressed="false">SUVs</button><button type="button" data-f="sedan" aria-pressed="false">Sedans</button><button type="button" data-f="interior" aria-pressed="false">Interiors</button>
+  </div>
+  <div class="gal" id="gal"></div>
+ </div></div>
+ <div class="band soft"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Browse by style</span><h2>Six styles, and the models that define them</h2></div></div>
   <div class="rows" id="rows"></div>
   <p class="note" style="margin-top:clamp(56px,7vw,96px)">Photos and drawings show each style. Ask us for photos and current US listings of any model; availability changes daily.</p>
  </div></div>
@@ -562,6 +591,12 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
   <h3>Brands and illustrations</h3><p>Vehicle makes and models are named only to describe what customers can ask us to source. Illustrations are generic and do not show any manufacturer's design.</p>
  </div></div>
 </section>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+ <button type="button" class="lb-x" id="lbX" aria-label="Close photo viewer">✕</button>
+ <button type="button" class="lb-prev" id="lbPrev" aria-label="Previous photo">←</button>
+ <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+ <button type="button" class="lb-next" id="lbNext" aria-label="Next photo">→</button>
+</div>
 </main>
 
 <footer>
@@ -600,9 +635,9 @@ const STEPS = [
 ];
 /* Styles for the Inspiration page. Once you have your own photos, set photo to the image path, e.g. "images/luxury-suv.jpg". */
 const STYLES = [
-  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'media/range-rover-sport.jpg', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
+  {id:'luxury', name:'Luxury SUVs', shape:'suv', tag:'Presence', home:1, photo:'media/gallery/rrs-black.jpg', blurb:'A commanding view of the road, with comfort for the school run and the boardroom.',
    models:[{make:'Land Rover', model:'Range Rover Sport'}, {make:'Mercedes-Benz', model:'GLE'}, {make:'Lexus', model:'GX'}]},
-  {id:'family', name:'Family SUVs', shape:'family', tag:'Space', home:1, photo:'', blurb:'Three rows of seats and room for everyone.',
+  {id:'family', name:'Family SUVs', shape:'family', tag:'Space', home:1, photo:'media/gallery/highlander-grey.jpg', blurb:'Three rows of seats and room for everyone.',
    models:[{make:'Toyota', model:'Highlander'}, {make:'Honda', model:'Pilot'}, {make:'Kia', model:'Telluride'}]},
   {id:'sedan', name:'Sedans', shape:'sedan', tag:'Comfort', photo:'media/mercedes-sedan.jpg', blurb:'Quiet, smooth and sharp, for everyday driving and long trips.',
    models:[{make:'Lexus', model:'ES'}, {make:'Mercedes-Benz', model:'E-Class'}, {make:'Toyota', model:'Camry'}]},
@@ -685,6 +720,27 @@ const STATES = ['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
+/* Gallery photos live in media/gallery: name-sm.jpg for the grid, name.jpg for the full-screen view */
+const GALLERY = [
+  {f:'range-rover-blue', cap:'Range Rover', cat:'suv', w:640, h:480},
+  {f:'g63-green', cap:'Mercedes-AMG G 63', cat:'suv', w:760, h:570},
+  {f:'gle-coupe', cap:'Mercedes-AMG GLE Coupé', cat:'suv', w:760, h:1013},
+  {f:'rrs-cockpit', cap:'Range Rover Sport · cockpit', cat:'interior', w:760, h:570},
+  {f:'gls-silver', cap:'Mercedes-Benz GLS', cat:'suv', w:760, h:570},
+  {f:'bmw-7', cap:'BMW 7 Series', cat:'sedan', w:760, h:570},
+  {f:'g63-interior', cap:'Mercedes-AMG G 63 · interior', cat:'interior', w:760, h:570},
+  {f:'rrs-blue', cap:'Range Rover Sport', cat:'suv', w:760, h:570},
+  {f:'accord-black', cap:'Honda Accord', cat:'sedan', w:760, h:570},
+  {f:'lexus-rx', cap:'Lexus RX 350', cat:'suv', w:760, h:570},
+  {f:'gle-350', cap:'Mercedes-Benz GLE 350', cat:'suv', w:760, h:1013},
+  {f:'amg-e-front', cap:'Mercedes-AMG E-Class', cat:'sedan', w:760, h:570},
+  {f:'rrs-interior', cap:'Range Rover Sport · interior', cat:'interior', w:760, h:570},
+  {f:'g63-blue', cap:'Mercedes-AMG G 63', cat:'suv', w:760, h:497},
+  {f:'gle-green', cap:'Mercedes-Benz GLE', cat:'suv', w:760, h:558},
+  {f:'gle-silver', cap:'Mercedes-Benz GLE', cat:'suv', w:760, h:368},
+  {f:'rrs-2022', cap:'Range Rover Sport', cat:'suv', w:760, h:570}
+];
+
 /* render */
 const styleOf = id => STYLES.find(x => x.id === id);
 const picOf = (s, usePhoto = true) => usePhoto && s.photo ? `<img src="${esc(s.photo)}" alt="${esc(s.name)}" loading="lazy">`
@@ -741,7 +797,7 @@ addEventListener('scroll', tone, {passive: true});
 addEventListener('resize', tone);
 
 /* gentle reveal on scroll */
-const RV = '.head, .pagehead .eyebrow, .pagehead h1, .pagehead .lede, .pagehead .meta, .pagehead .draft, .hero > div, .card, .steps li, .cta > *, details, .tile, .srow, .tl li, .side, .cols > div, .fuel > div, .hrow, .nrow, .sh, .band .wrap > h2, .band .wrap > .eyebrow';
+const RV = '.head, .pagehead .eyebrow, .pagehead h1, .pagehead .lede, .pagehead .meta, .pagehead .draft, .hero > div, .card, .steps li, .cta > *, details, .tile, .srow, .tl li, .side, .cols > div, .fuel > div, .hrow, .nrow, .sh, .gitem, .band .wrap > h2, .band .wrap > .eyebrow';
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.classList.add('js');
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .05, rootMargin: '0px 0px -4% 0px'});
@@ -752,6 +808,31 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
     io.observe(el);
   });
 }
+
+/* gallery */
+$('#gal').innerHTML = GALLERY.map((g, i) => `<figure class="gitem" data-cat="${g.cat}"><button type="button" data-i="${i}" aria-label="View larger photo: ${esc(g.cap)}"><img src="media/gallery/${g.f}-sm.jpg" width="${g.w}" height="${g.h}" alt="${esc(g.cap)}" loading="lazy" decoding="async"></button><figcaption>${esc(g.cap)}</figcaption></figure>`).join('');
+$('#gtabs').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#gtabs button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  document.querySelectorAll('#gal .gitem').forEach(f => f.hidden = !(b.dataset.f === 'all' || f.dataset.cat === b.dataset.f));
+});
+const lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap');
+let lbAt = 0, lbFrom = null;
+const visibleIdx = () => [...document.querySelectorAll('#gal .gitem:not([hidden]) button')].map(b => +b.dataset.i);
+function lbShow(i) { lbAt = i; const g = GALLERY[i]; lbImg.src = `media/gallery/${g.f}.jpg`; lbImg.alt = g.cap; lbCap.textContent = g.cap; }
+function lbOpen(i) { lbFrom = document.activeElement; lbShow(i); lb.hidden = false; document.body.style.overflow = 'hidden'; $('#lbX').focus(); }
+function lbClose() { lb.hidden = true; document.body.style.overflow = ''; lbImg.removeAttribute('src'); if (lbFrom) lbFrom.focus(); }
+function lbStep(d) { const v = visibleIdx(); const k = v.indexOf(lbAt); lbShow(v[(k + d + v.length) % v.length]); }
+$('#gal').addEventListener('click', e => { const b = e.target.closest('button[data-i]'); if (b) lbOpen(+b.dataset.i); });
+$('#lbX').addEventListener('click', lbClose);
+$('#lbPrev').addEventListener('click', () => lbStep(-1));
+$('#lbNext').addEventListener('click', () => lbStep(1));
+lb.addEventListener('click', e => { if (e.target === lb) lbClose(); });
+document.addEventListener('keydown', e => {
+  if (lb.hidden) return;
+  if (e.key === 'Escape') lbClose(); else if (e.key === 'ArrowLeft') lbStep(-1); else if (e.key === 'ArrowRight') lbStep(1);
+  else if (e.key === 'Tab') { const f = [$('#lbX'), $('#lbPrev'), $('#lbNext')]; const k = f.indexOf(document.activeElement); e.preventDefault(); f[(k + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); }
+});
 
 /* showroom video */
 const walk = $('#walk'), walkBtn = $('#walkBtn');
@@ -775,7 +856,7 @@ function show() {
   requestAnimationFrame(tone);
   document.title = v === 'home' ? 'Meter Motors' : 'Meter Motors · ' + (document.querySelector(`[data-view="${v}"] h1`)?.textContent || '');
 }
-addEventListener('hashchange', show); show();
+addEventListener('hashchange', () => { if (!lb.hidden) lbClose(); show(); }); show();
 $('#menuBtn').addEventListener('click', () => { const o = $('#nav').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); });
 document.addEventListener('click', e => {
   const p = e.target.closest('[data-pick]'); if (!p) return;

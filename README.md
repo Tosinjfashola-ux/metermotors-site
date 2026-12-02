@@ -24,8 +24,7 @@ Each car is one entry:
   "exterior": "Polar White",
   "interior": "Black leather",
   "vin": "",
-  "checked": "2026-12-02",
-  "status": "available",
+    "status": "available",
   "photos": [
     "media/inventory/mm-1001/front.jpg",
     "media/inventory/mm-1001/rear.jpg",
@@ -38,5 +37,7 @@ Each car is one entry:
 
 - `price` is the seller's listed price in US dollars. The site adds the $5,000 Meter Motors margin and shows shipping to Nigeria as $1,700 (both set in `INV` in `index.html`).
 - `status` is `available`, `reserved` or `sold`. Sold cars show "Find me one like this" instead of "Reserve this car".
+- The order of the list is the "Best value" order on the page (the default), so put the best-priced cars first.
+- "Reserve this car" opens a short panel with the car already filled in; the customer adds their name and number and the request is emailed as "Reservation MR-… from …".
 - Put photos in the order front, rear, side, interior, then any extras. The card shows five; the rest open in the photo viewer.
 - `vin` and `trim` are optional. A car without a year, make, model, price or photo is not shown.

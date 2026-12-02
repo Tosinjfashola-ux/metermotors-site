@@ -151,6 +151,36 @@ textarea{min-height:120px;resize:vertical}
 .sched-list li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--yellow);transform:translateY(-2px)}
 .cta-btns{display:flex;flex-wrap:wrap;gap:12px}
 .sendrow{display:flex;flex-wrap:wrap;gap:12px}
+
+/* reservation panel */
+.rsv{border:0;padding:0;margin:0 0 0 auto;width:min(580px,100vw);max-width:100vw;height:100dvh;max-height:100dvh;background:var(--bg);color:var(--ink);box-shadow:-24px 0 60px rgba(5,13,31,.25)}
+.rsv::backdrop{background:rgba(5,13,31,.55)}
+.rsv[open]{animation:rsvIn .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes rsvIn{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+.rsv-in{height:100%;overflow-y:auto;padding:22px clamp(20px,4vw,36px) 40px;display:grid;gap:22px;align-content:start}
+.rsv-top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.rsv-top h2{font-size:clamp(24px,3vw,30px)}
+.rsv-x{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--bg);color:var(--ink);font-size:26px;line-height:1;cursor:pointer;flex:none}
+.rsv-car{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--soft)}
+.rsv-car img{width:132px;height:99px;object-fit:cover;border-radius:4px;display:block}
+.rsv-car b{display:block;font-size:17px;font-weight:500;line-height:1.3}
+.rsv-car span{display:block;color:var(--mute);font-size:14px;margin-top:2px}
+.rsv-car .p{color:var(--ink);font-size:15px;margin-top:8px}
+.rsv-car .p strong{font-weight:600}
+#rsvForm{max-width:none;gap:20px}
+.lbl{display:block;font-weight:500;font-size:14px;margin-bottom:8px}
+.lbl small{font-weight:400;color:var(--mute)}
+.rsv-want{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.rsv-want label{align-items:flex-start;padding:14px 16px;min-height:0}
+.rsv-want input{margin-top:3px}
+.rsv-want b{display:block;font-weight:600;font-size:15px}
+.rsv-want small{display:block;font-weight:400;color:var(--mute);font-size:13px;margin-top:3px;line-height:1.4}
+.rsv-similar{display:grid;gap:18px;padding:18px;border:1px dashed var(--line);border-radius:6px}
+.rsv-fine{margin:0;font-size:13px;color:var(--mute);line-height:1.5}
+.rsv-done{display:grid;gap:16px}
+.rsv-done h3{font-size:24px}
+.rsv-done p{margin:0;font-size:16px;line-height:1.6}
+@media(max-width:560px){.rsv-want{grid-template-columns:minmax(0,1fr)}.rsv-car{grid-template-columns:96px minmax(0,1fr)}.rsv-car img{width:96px;height:72px}}
 /* inventory */
 [data-inv-link][hidden]{display:none!important}
 .inv-bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}
@@ -653,7 +683,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
  <div class="band"><div class="wrap">
   <div class="inv-bar" id="invBar" hidden>
    <div class="inv-chips" id="invChips" role="group" aria-label="Filter by make"></div>
-   <label class="inv-sort">Sort by<select id="invSort"><option value="new">Newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="miles">Lowest mileage</option></select></label>
+   <label class="inv-sort">Sort by<select id="invSort"><option value="featured">Best value</option><option value="new">Newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="miles">Lowest mileage</option></select></label>
   </div>
   <p class="inv-count" id="invCount" aria-live="polite"></p>
   <div class="inv-grid" id="invGrid"></div>
@@ -755,6 +785,51 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
   <h3>Brands and images</h3><p>Vehicle makes, models and logos are shown only to describe what customers can ask us to source. Photographs show example vehicles and are for illustration only. Meter Motors is an independent importer and is not affiliated with any manufacturer.</p>
  </div></div>
 </section>
+<dialog class="rsv" id="rsv" aria-labelledby="rsvTitle">
+ <div class="rsv-in">
+  <div class="rsv-top"><h2 id="rsvTitle">Reserve this car</h2><button class="rsv-x" type="button" id="rsvX" aria-label="Close">&times;</button></div>
+  <div class="rsv-car" id="rsvCar"></div>
+  <div id="rsvStep">
+   <form id="rsvForm" novalidate>
+    <div><span class="lbl">What would you like us to do?</span>
+     <div class="opts rsv-want">
+      <label><input type="radio" name="want" value="exact" checked><span><b>Reserve this exact car</b><small>We hold it for you and confirm the details.</small></span></label>
+      <label><input type="radio" name="want" value="similar"><span><b>This car, or similar ones</b><small>If it sells, we find you close alternatives.</small></span></label>
+     </div>
+    </div>
+    <div class="rsv-similar" id="rsvSimilar" hidden>
+     <div><span class="lbl">Where can we be flexible? <small>(optional)</small></span>
+      <div class="opts"><label><input type="checkbox" name="flex" value="Year">Year</label><label><input type="checkbox" name="flex" value="Colour">Colour</label><label><input type="checkbox" name="flex" value="Mileage">Mileage</label><label><input type="checkbox" name="flex" value="Trim and features">Trim and features</label><label><input type="checkbox" name="flex" value="Other makes">Other makes</label></div>
+     </div>
+     <label><span>Budget up to <small>(optional, US dollars)</small></span><input name="budget" inputmode="numeric" placeholder="e.g. 60,000"></label>
+    </div>
+    <div class="row">
+     <label>Full name<input name="name" autocomplete="name" required></label>
+     <label>WhatsApp or phone number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+234 …" required></label>
+    </div>
+    <div class="row">
+     <label><span>Email <small>(optional)</small></span><input name="email" type="email" autocomplete="email"></label>
+     <label><span>City <small>(optional)</small></span><input name="city" autocomplete="address-level2" placeholder="e.g. Lagos"></label>
+    </div>
+    <div><span class="lbl">Best way to reach you</span>
+     <div class="opts"><label><input type="radio" name="via" value="WhatsApp" checked>WhatsApp</label><label><input type="radio" name="via" value="Phone call">Phone call</label><label><input type="radio" name="via" value="Email">Email</label></div>
+    </div>
+    <label><span>Anything else? <small>(optional)</small></span><textarea name="note" style="min-height:84px" placeholder="Questions, preferred delivery city, timing…"></textarea></label>
+    <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <p class="err" id="rsvErr" role="alert" hidden></p>
+    <button class="btn n arrow" type="submit" id="rsvSubmit">Reserve this car</button>
+    <p class="rsv-fine">No payment now. We confirm availability, condition and history with you before anything is bought. By sending, you agree that we may contact you about this request, as described in our <a href="#privacy">privacy policy</a>.</p>
+   </form>
+  </div>
+  <div class="rsv-done" id="rsvDone" hidden>
+   <span class="status"><i aria-hidden="true"></i>Request received</span>
+   <h3 id="rsvDoneTitle">Thank you, we have your reservation</h3>
+   <p id="rsvDoneText"></p>
+   <div class="sendrow" id="rsvSend"></div>
+   <button class="btn o" type="button" id="rsvBack">Back to the inventory</button>
+  </div>
+ </div>
+</dialog>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
  <button type="button" class="lb-x" id="lbX" aria-label="Close viewer">✕</button>
  <button type="button" class="lb-prev" id="lbPrev" aria-label="Previous photo">←</button>
@@ -1069,7 +1144,6 @@ function carHTML(c, i) {
   const specs = [['Mileage', c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' mi' : ''], ['Engine', c.engine], ['Drivetrain', c.drivetrain], ['Transmission', c.transmission], ['Fuel', c.fuel], ['Exterior', c.exterior], ['Interior', c.interior], ['VIN', c.vin]]
     .filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(String(v))}</dd></div>`).join('');
   const price = Number(c.price) + INV.markup;
-  const checked = c.checked ? new Date(c.checked + 'T12:00').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'}) : '';
   const wa = CONFIG.whatsapp ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(`Hello Meter Motors, I'm interested in the ${carTitle(c)}${c.trim ? ' ' + c.trim : ''} (ref ${c.id}) listed at ${usd(price)}.`)}` : '';
   return `<article class="car" id="car-${esc(c.id)}">
   <div class="car-gal">${gal}</div>
@@ -1082,8 +1156,7 @@ function carHTML(c, i) {
     <div class="row2"><span>Shipping to Nigeria</span><strong>${usd(INV.shipping)}</strong></div>
     <div class="row2"><span>Total before duty</span><strong>${usd(price + INV.shipping)}</strong></div>
    </div>
-   <div class="car-act">${st === 'sold' ? `<a class="btn o" href="#get-started">Find me one like this</a>` : `<a class="btn n" href="#get-started" data-reserve="${i}">Reserve this car</a>`}${wa ? `<a class="btn o" href="${wa}" rel="noopener" aria-label="Ask about this car on WhatsApp">WhatsApp</a>` : ''}</div>
-   ${checked ? `<span class="checked">Ref ${esc(c.id)} · Details checked ${checked}</span>` : ''}
+   <div class="car-act">${st === 'sold' ? `<button type="button" class="btn o" data-reserve="${i}" data-want="similar">Find me one like this</button>` : `<button type="button" class="btn n" data-reserve="${i}">Reserve this car</button>`}${wa ? `<a class="btn o" href="${wa}" rel="noopener" aria-label="Ask about this car on WhatsApp">WhatsApp</a>` : ''}</div>
   </div>
  </article>`;
 }
@@ -1094,7 +1167,8 @@ function renderInv() {
   if (sort === 'low') list.sort((a, b) => val(a[0]) - val(b[0]));
   else if (sort === 'high') list.sort((a, b) => val(b[0]) - val(a[0]));
   else if (sort === 'miles') list.sort((a, b) => (+a[0].mileage || 0) - (+b[0].mileage || 0));
-  else list.sort((a, b) => (b[0].year - a[0].year) || String(b[0].checked || '').localeCompare(String(a[0].checked || '')));
+  else if (sort === 'new') list.sort((a, b) => (b[0].year - a[0].year) || (a[1] - b[1]));
+  else list.sort((a, b) => a[1] - b[1]);
   const rank = c => ({available: 0, reserved: 1, sold: 2})[c.status || 'available'] ?? 0;
   list.sort((a, b) => rank(a[0]) - rank(b[0]));
   $('#invGrid').innerHTML = list.map(([c, i]) => carHTML(c, i)).join('');
@@ -1115,15 +1189,83 @@ async function loadInv() {
   $('#invChips').innerHTML = makes.map(m => `<button type="button" aria-pressed="${m === invMake}" data-make="${esc(m)}">${esc(m)}</button>`).join('');
   renderInv();
 }
+/* WhatsApp links open the chat in a new tab (or the app on phones) without leaving the site */
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="https://wa.me/"]'); if (a) { a.target = '_blank'; a.rel = 'noopener'; } }, true);
 $('#invChips').addEventListener('click', e => { const b = e.target.closest('[data-make]'); if (!b) return; invMake = b.dataset.make; document.querySelectorAll('#invChips button').forEach(x => x.setAttribute('aria-pressed', x === b)); renderInv(); });
 $('#invSort').addEventListener('change', renderInv);
 $('#invGrid').addEventListener('click', e => {
   const g = e.target.closest('[data-car]');
   if (g) { const c = invCars[+g.dataset.car]; lbOpen(c.photos.map((src, k) => ({src, cap: `${carTitle(c)}${c.trim ? ' ' + c.trim : ''} · Photo ${k + 1} of ${c.photos.length}`})), +g.dataset.k); return; }
   const r = e.target.closest('[data-reserve]');
-  if (r) { const c = invCars[+r.dataset.reserve];
-    $('#f-make').value = c.make; $('#f-model').value = `${c.model}${c.trim ? ' ' + c.trim : ''}`;
-    $('#f-notes').value = `I'd like to reserve inventory car ref ${c.id}: ${carTitle(c)}${c.trim ? ' ' + c.trim : ''}, ${c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' mi, ' : ''}listed at ${usd(Number(c.price) + INV.markup)} plus ${usd(INV.shipping)} shipping.`; }
+  if (r) openReserve(invCars[+r.dataset.reserve], r.dataset.want || 'exact');
+});
+
+/* reservation panel: the car is already filled in, the customer only adds how to reach them */
+const rsv = $('#rsv'), rf = $('#rsvForm');
+let rsvCar = null;
+const RSV_KEY = 'mm_contact';
+const fullName = c => `${carTitle(c)}${c.trim ? ' ' + c.trim : ''}`;
+function rsvMode() { const sim = rf.elements.want.value === 'similar'; $('#rsvSimilar').hidden = !sim; $('#rsvSubmit').textContent = sim ? 'Send my request' : 'Reserve this car'; $('#rsvTitle').textContent = sim ? 'This car, or similar ones' : 'Reserve this car'; }
+function openReserve(c, want) {
+  rsvCar = c;
+  const price = Number(c.price) + INV.markup;
+  $('#rsvCar').innerHTML = `<img src="${esc(thumb(c.photos[0]))}" alt=""><div><b>${esc(fullName(c))}</b><span>${c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' miles' : ''}${c.exterior ? ' · ' + esc(c.exterior) : ''}${c.fuel ? ' · ' + esc(c.fuel) : ''}</span><span class="p"><strong>${usd(price)}</strong> + ${usd(INV.shipping)} shipping = <strong>${usd(price + INV.shipping)}</strong> before duty</span></div>`;
+  rf.reset();
+  try { const saved = JSON.parse(localStorage.getItem(RSV_KEY) || '{}'); ['name', 'phone', 'email', 'city'].forEach(k => { if (saved[k]) rf.elements[k].value = saved[k]; }); } catch (_) {}
+  rf.elements.want.value = want === 'similar' ? 'similar' : 'exact';
+  rsvMode();
+  $('#rsvErr').hidden = true; $('#rsvStep').hidden = false; $('#rsvDone').hidden = true; $('#rsvCar').hidden = false;
+  if (typeof rsv.showModal === 'function') rsv.showModal(); else rsv.setAttribute('open', '');
+  setTimeout(() => { const f = [...rf.querySelectorAll('input[name=name], input[name=phone]')].find(x => !x.value); (f || $('#rsvSubmit')).focus(); }, 60);
+}
+function closeReserve() { if (rsv.open) { if (typeof rsv.close === 'function') rsv.close(); else rsv.removeAttribute('open'); } }
+rf.addEventListener('change', e => { if (e.target.name === 'want') rsvMode(); });
+$('#rsvX').addEventListener('click', closeReserve);
+$('#rsvBack').addEventListener('click', closeReserve);
+rsv.addEventListener('click', e => { if (e.target === rsv) closeReserve(); });
+rf.addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = rf.elements, c = rsvCar; if (!c) return;
+  const name = f.name.value.trim(), phone = f.phone.value.trim(), email = f.email.value.trim();
+  const err = $('#rsvErr');
+  if (!name || phone.replace(/\D/g, '').length < 7) { err.textContent = 'Please add your name and a WhatsApp or phone number so we can reach you.'; err.hidden = false; (name ? f.phone : f.name).focus(); return; }
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'Please check your email address, or leave it blank.'; err.hidden = false; f.email.focus(); return; }
+  err.hidden = true;
+  const sim = f.want.value === 'similar';
+  const flex = [...rf.querySelectorAll('input[name=flex]:checked')].map(x => x.value);
+  const price = Number(c.price) + INV.markup;
+  const ref = 'MR-' + Date.now().toString(36).slice(-6).toUpperCase();
+  const lines = [
+    sim ? 'REQUEST: this car, or similar options' : 'REQUEST: reserve this exact car',
+    `Car: ${fullName(c)} (inventory ref ${c.id})`,
+    `Price on site: ${usd(price)} + ${usd(INV.shipping)} shipping = ${usd(price + INV.shipping)} before duty`,
+    c.mileage ? `Mileage: ${Number(c.mileage).toLocaleString('en-US')} mi` : null,
+    sim && flex.length ? `Flexible on: ${flex.join(', ')}` : null,
+    sim && f.budget.value.trim() ? `Budget up to: $${f.budget.value.trim().replace(/^\$/, '')}` : null,
+    '',
+    `Name: ${name}`, `WhatsApp / phone: ${phone}`, email ? `Email: ${email}` : null, f.city.value.trim() ? `City: ${f.city.value.trim()}` : null,
+    `Best way to reach them: ${f.via.value}`,
+    f.note.value.trim() ? `\nNotes: ${f.note.value.trim()}` : null
+  ].filter(l => l !== null).join('\n');
+  try { localStorage.setItem(RSV_KEY, JSON.stringify({name, phone, email, city: f.city.value.trim()})); } catch (_) {}
+  const btn = $('#rsvSubmit'); btn.disabled = true; btn.textContent = 'Sending…';
+  let ok = false;
+  try {
+    const res = await fetch(CONFIG.formEndpoint, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({kind: 'reserve', ref, name, phone, email, car: `${fullName(c)} (${c.id})`, message: lines, website: f.website.value})});
+    ok = res.ok && (await res.json()).ok;
+  } catch (_) {}
+  btn.disabled = false; rsvMode();
+  const waText = `Hello Meter Motors, I've just ${sim ? 'asked about' : 'reserved'} the ${fullName(c)} (ref ${c.id}) on your website. My request number is ${ref}.`;
+  const waBtn = CONFIG.whatsapp ? `<a class="btn y" href="https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(ok ? waText : lines)}" rel="noopener">${ok ? 'Continue on WhatsApp' : 'Send it on WhatsApp'}</a>` : '';
+  $('#rsvStep').hidden = true; $('#rsvDone').hidden = false;
+  if (ok) {
+    $('#rsvDoneTitle').textContent = sim ? 'Thank you, we have your request' : 'Thank you, we have your reservation';
+    $('#rsvDoneText').innerHTML = `Your request number is <b>${ref}</b>. We'll confirm the ${esc(fullName(c))} is still available and get back to you by ${esc({'WhatsApp': 'WhatsApp', 'Phone call': 'phone', 'Email': 'email'}[f.via.value] || 'WhatsApp')}, usually within a few hours. If you'd like to speed things up, message us on WhatsApp.`;
+  } else {
+    $('#rsvDoneTitle').textContent = 'Almost there';
+    $('#rsvDoneText').innerHTML = `We couldn't send your request from this page. Please send it to us on WhatsApp${CONFIG.email ? ` or email <a href="mailto:${CONFIG.email}">${CONFIG.email}</a>` : ''}, quoting <b>${ref}</b>, and we'll take it from there.`;
+  }
+  $('#rsvSend').innerHTML = waBtn;
 });
 
 /* schedule a call */

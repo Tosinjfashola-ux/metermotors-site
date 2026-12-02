@@ -1,27 +1,5 @@
 [
  {
-  "id": "MM-C5129A",
-  "year": 2022,
-  "make": "Ram",
-  "model": "1500",
-  "trim": "Big Horn",
-  "price": 31430,
-  "mileage": 37829,
-  "engine": "3.6L V6",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/2affa717-89cb-4db8-95e3-e3bf122d6df7/8bb29c09-eee8-41d4-b766-580e780d7531/6aOrlFa_Q5KmsaC-fuKogp4QwN8.jpg",
-   "https://platform.cstatic-images.com/in/v2/2affa717-89cb-4db8-95e3-e3bf122d6df7/8bb29c09-eee8-41d4-b766-580e780d7531/UhAE0zkB-zIOd6MhKHWEhtOqqVA.jpg",
-   "https://platform.cstatic-images.com/in/v2/2affa717-89cb-4db8-95e3-e3bf122d6df7/8bb29c09-eee8-41d4-b766-580e780d7531/kbzw4v6oQtwE3-hse8oj5aKZcVA.jpg",
-   "https://platform.cstatic-images.com/in/v2/2affa717-89cb-4db8-95e3-e3bf122d6df7/8bb29c09-eee8-41d4-b766-580e780d7531/0UcCr6PGvxFzZh9RcY8de4rj17o.jpg",
-   "https://platform.cstatic-images.com/in/v2/2affa717-89cb-4db8-95e3-e3bf122d6df7/8bb29c09-eee8-41d4-b766-580e780d7531/TAfWgRjMglWkbSY_07ls9Rzmpqo.jpg"
-  ]
- },
- {
   "id": "MM-C509F9",
   "year": 2023,
   "make": "Land Rover",
@@ -37,11 +15,8 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/2e256dd8-68a2-5bb3-999a-ccc333ba59a3/223fce8b-9b46-4a09-9555-8aeb933148a8/iz7rWeUFTOKVnDjLy8Wh5sEVbRc.jpg",
-   "https://platform.cstatic-images.com/in/v2/2e256dd8-68a2-5bb3-999a-ccc333ba59a3/223fce8b-9b46-4a09-9555-8aeb933148a8/66AUc0KLbU_S68TeLeTPbcaKhZo.jpg",
    "https://platform.cstatic-images.com/in/v2/2e256dd8-68a2-5bb3-999a-ccc333ba59a3/223fce8b-9b46-4a09-9555-8aeb933148a8/hbct1KjFqO9l-_9vU154RdxS6Io.jpg",
-   "https://platform.cstatic-images.com/in/v2/2e256dd8-68a2-5bb3-999a-ccc333ba59a3/223fce8b-9b46-4a09-9555-8aeb933148a8/-e6tv-LGvDy1EJ9LefUE7XibTAo.jpg",
-   "https://platform.cstatic-images.com/in/v2/2e256dd8-68a2-5bb3-999a-ccc333ba59a3/223fce8b-9b46-4a09-9555-8aeb933148a8/upN-5zSOvNmD85ND3BnM-sd_I5A.jpg",
-   "https://platform.cstatic-images.com/in/v2/2e256dd8-68a2-5bb3-999a-ccc333ba59a3/223fce8b-9b46-4a09-9555-8aeb933148a8/1eR1_4fi0WDypKxzq1OIXQNMT9M.jpg"
+   "https://platform.cstatic-images.com/in/v2/2e256dd8-68a2-5bb3-999a-ccc333ba59a3/223fce8b-9b46-4a09-9555-8aeb933148a8/upN-5zSOvNmD85ND3BnM-sd_I5A.jpg"
   ]
  },
  {
@@ -59,12 +34,9 @@
   "exterior": "Dark grey",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/0f628b08-80d3-56dd-ba03-3842f3428f74/0964342a-132b-488f-bdd6-7f11d94e19e1/m67sVm3fqQs8QwaKwE-7eYC_BZk.jpg",
-   "https://platform.cstatic-images.com/in/v2/0f628b08-80d3-56dd-ba03-3842f3428f74/0964342a-132b-488f-bdd6-7f11d94e19e1/U3XJIWdzeeolO9cBOTuzciUTliE.jpg",
+   "https://platform.cstatic-images.com/in/v2/0f628b08-80d3-56dd-ba03-3842f3428f74/0964342a-132b-488f-bdd6-7f11d94e19e1/a6A10MNRjJWVQ3S7Fpq1yPPLksE.jpg",
    "https://platform.cstatic-images.com/in/v2/0f628b08-80d3-56dd-ba03-3842f3428f74/0964342a-132b-488f-bdd6-7f11d94e19e1/UYxQxASoKsOJPVMiyQNGFSrxUWw.jpg",
-   "https://platform.cstatic-images.com/in/v2/0f628b08-80d3-56dd-ba03-3842f3428f74/0964342a-132b-488f-bdd6-7f11d94e19e1/9m1n5nbHSNnCjtLDv76AITsaW4Q.jpg",
-   "https://platform.cstatic-images.com/in/v2/0f628b08-80d3-56dd-ba03-3842f3428f74/0964342a-132b-488f-bdd6-7f11d94e19e1/ecwNbAYjG_htexevVZ9N8WG-udg.jpg",
-   "https://platform.cstatic-images.com/in/v2/0f628b08-80d3-56dd-ba03-3842f3428f74/0964342a-132b-488f-bdd6-7f11d94e19e1/a6A10MNRjJWVQ3S7Fpq1yPPLksE.jpg"
+   "https://platform.cstatic-images.com/in/v2/0f628b08-80d3-56dd-ba03-3842f3428f74/0964342a-132b-488f-bdd6-7f11d94e19e1/9m1n5nbHSNnCjtLDv76AITsaW4Q.jpg"
   ]
  },
  {
@@ -86,8 +58,26 @@
    "https://platform.cstatic-images.com/in/v2/7a2790ff-5141-5d32-8bfd-df4749882a08/6771722d-5617-4e6c-a234-a0a93ef65102/UtjpDI5Lb0wJT8aqfWr59RoRK-I.jpg",
    "https://platform.cstatic-images.com/in/v2/7a2790ff-5141-5d32-8bfd-df4749882a08/6771722d-5617-4e6c-a234-a0a93ef65102/-V38Bw13g4kOTo0zvv6xUN4Qt1E.jpg",
    "https://platform.cstatic-images.com/in/v2/7a2790ff-5141-5d32-8bfd-df4749882a08/6771722d-5617-4e6c-a234-a0a93ef65102/j2mFYYh_czeopyZTz5EU_wRCCrA.jpg",
-   "https://platform.cstatic-images.com/in/v2/7a2790ff-5141-5d32-8bfd-df4749882a08/6771722d-5617-4e6c-a234-a0a93ef65102/Vhz82t_f-Qo9aKMt_8BZ0T9uKoo.jpg",
    "https://platform.cstatic-images.com/in/v2/7a2790ff-5141-5d32-8bfd-df4749882a08/6771722d-5617-4e6c-a234-a0a93ef65102/QNfwICGpVLy0HzMsKLbDqrheu9A.jpg"
+  ]
+ },
+ {
+  "id": "MM-BAE05E",
+  "year": 2027,
+  "make": "BMW",
+  "model": "X5",
+  "trim": "xDrive40",
+  "price": 96248,
+  "mileage": 0,
+  "engine": "3.0L 6-cylinder",
+  "drivetrain": "All-wheel drive",
+  "fuel": "Petrol",
+  "exterior": "Blue",
+  "interior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/5b0b44a0-fb77-5c91-9abb-557c8e002216/eabf5885-f9f5-435a-8c2f-b9ddc002f4bd/nQm01Gx6_tKX6Twk4XTcn2rtQ5w.jpg",
+   "https://platform.cstatic-images.com/in/v2/5b0b44a0-fb77-5c91-9abb-557c8e002216/eabf5885-f9f5-435a-8c2f-b9ddc002f4bd/tMtaOHeaHhJoWIeZSTdcIT1w0dk.jpg"
   ]
  },
  {
@@ -106,31 +96,8 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/16ef7d13-6204-43fc-b11a-d5b67935b1e8/e19bae9c-6fdd-4463-b121-8c27c5e9a336/ydLE1Tls5LPYhzsVBWGTGq3C6LA.jpg",
-   "https://platform.cstatic-images.com/in/v2/16ef7d13-6204-43fc-b11a-d5b67935b1e8/e19bae9c-6fdd-4463-b121-8c27c5e9a336/3ZBCY2Hla07TaMSS8IbjJI2mrSg.jpg",
    "https://platform.cstatic-images.com/in/v2/16ef7d13-6204-43fc-b11a-d5b67935b1e8/e19bae9c-6fdd-4463-b121-8c27c5e9a336/mpJ56_ETRX5hp4rTBFWsO6QIqC8.jpg",
    "https://platform.cstatic-images.com/in/v2/16ef7d13-6204-43fc-b11a-d5b67935b1e8/e19bae9c-6fdd-4463-b121-8c27c5e9a336/09jdIpxoRSYPSKK3FjJm_dtnKqA.jpg"
-  ]
- },
- {
-  "id": "MM-8A770A",
-  "year": 2024,
-  "make": "Toyota",
-  "model": "Camry",
-  "trim": "XSE",
-  "price": 25330,
-  "mileage": 53161,
-  "engine": "2.5L 4-cylinder",
-  "drivetrain": "Front-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/b7f85948-4631-4462-a8a1-99e98d199428/c4a25db0-ae92-4732-a2ff-e978bdf35be5/OodTM8s10OqLeJhZwUuB3MQTjfY.jpg",
-   "https://platform.cstatic-images.com/in/v2/b7f85948-4631-4462-a8a1-99e98d199428/c4a25db0-ae92-4732-a2ff-e978bdf35be5/ehIzEg0D2gjpZZ9XW2FpUZD7iKc.jpg",
-   "https://platform.cstatic-images.com/in/v2/b7f85948-4631-4462-a8a1-99e98d199428/c4a25db0-ae92-4732-a2ff-e978bdf35be5/OaPFwpH8NRLGMT3ZuLtSDLcbFfs.jpg",
-   "https://platform.cstatic-images.com/in/v2/b7f85948-4631-4462-a8a1-99e98d199428/c4a25db0-ae92-4732-a2ff-e978bdf35be5/qITTRTVJErC2b9iEN5dxXkQFSzI.jpg",
-   "https://platform.cstatic-images.com/in/v2/b7f85948-4631-4462-a8a1-99e98d199428/c4a25db0-ae92-4732-a2ff-e978bdf35be5/ulYMJi3jDEZuzFN9ARBODVXeY48.jpg"
   ]
  },
  {
@@ -153,27 +120,6 @@
    "https://platform.cstatic-images.com/in/v2/745ddc88-b788-51b3-9b4c-5ae180ffbef4/64fe1005-6789-4161-bb54-2e2859d1e886/WAwk7KkBA-29v3zAwBSRWTOUL-Y.jpg",
    "https://platform.cstatic-images.com/in/v2/745ddc88-b788-51b3-9b4c-5ae180ffbef4/64fe1005-6789-4161-bb54-2e2859d1e886/Y0L5NwblwGDmQOTUTHgweMN4V80.jpg",
    "https://platform.cstatic-images.com/in/v2/745ddc88-b788-51b3-9b4c-5ae180ffbef4/64fe1005-6789-4161-bb54-2e2859d1e886/YEjRY1EjADcqINXTeFSLcUI2tNE.jpg"
-  ]
- },
- {
-  "id": "MM-BDFEF1",
-  "year": 2025,
-  "make": "Cadillac",
-  "model": "Escalade",
-  "trim": "Luxury",
-  "price": 75662,
-  "mileage": 20745,
-  "engine": "6.2L V8",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "10-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/5c06f24e-00ac-49a2-ac44-cb212229afb8/f0005b9f-98df-4292-be74-a8ab8623ca4e/-06pV-xNvfh7Uo7q2zPDjOIDczE.jpg",
-   "https://platform.cstatic-images.com/in/v2/5c06f24e-00ac-49a2-ac44-cb212229afb8/f0005b9f-98df-4292-be74-a8ab8623ca4e/CapsmVaJX5FqejCN0PUKkvmJ27U.jpg",
-   "https://platform.cstatic-images.com/in/v2/5c06f24e-00ac-49a2-ac44-cb212229afb8/f0005b9f-98df-4292-be74-a8ab8623ca4e/QjiTBrG0EnXDh1ziCP84A-7fV9M.jpg",
-   "https://platform.cstatic-images.com/in/v2/5c06f24e-00ac-49a2-ac44-cb212229afb8/f0005b9f-98df-4292-be74-a8ab8623ca4e/ZitqJVdrwpAghn1bQAgW2sgd9QA.jpg"
   ]
  },
  {
@@ -214,54 +160,8 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/c145a407-1bce-508c-83da-acf028c71a83/319bf683-7af7-4529-989a-9dddd27f17fb/9MpZAO45TFtozTVFJYjAcxLjqVk.jpg",
-   "https://platform.cstatic-images.com/in/v2/c145a407-1bce-508c-83da-acf028c71a83/319bf683-7af7-4529-989a-9dddd27f17fb/n45QzWK1SOdj2q7gcx2uL0AKlCs.jpg",
    "https://platform.cstatic-images.com/in/v2/c145a407-1bce-508c-83da-acf028c71a83/319bf683-7af7-4529-989a-9dddd27f17fb/tI2PP6RwNnuXH2ck-vv0foetxTk.jpg",
-   "https://platform.cstatic-images.com/in/v2/c145a407-1bce-508c-83da-acf028c71a83/319bf683-7af7-4529-989a-9dddd27f17fb/GUIw_4azhCaYMBTgSKlzz-JRSAo.jpg",
    "https://platform.cstatic-images.com/in/v2/c145a407-1bce-508c-83da-acf028c71a83/319bf683-7af7-4529-989a-9dddd27f17fb/3Yo-pKfuqTv7B28z95vnw2-SY98.jpg"
-  ]
- },
- {
-  "id": "MM-34F793",
-  "year": 2022,
-  "make": "Mercedes-Benz",
-  "model": "GLC 300",
-  "trim": "4MATIC",
-  "price": 24239,
-  "mileage": 51101,
-  "engine": "2.0L turbo 4-cylinder",
-  "drivetrain": "All-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/6e5d8941-c202-5784-9dfb-dcc901c205dc/9a6a9b10-7eeb-4875-8644-64831e422b40/n1Wow5gr24pF45WwLM4EA3jbVUs.jpg",
-   "https://platform.cstatic-images.com/in/v2/6e5d8941-c202-5784-9dfb-dcc901c205dc/9a6a9b10-7eeb-4875-8644-64831e422b40/eacYXXwCA12qlwD15vGacos6wak.jpg",
-   "https://platform.cstatic-images.com/in/v2/6e5d8941-c202-5784-9dfb-dcc901c205dc/9a6a9b10-7eeb-4875-8644-64831e422b40/bheQR6yAYd5MzC_MO0pTdvR8t5I.jpg",
-   "https://platform.cstatic-images.com/in/v2/6e5d8941-c202-5784-9dfb-dcc901c205dc/9a6a9b10-7eeb-4875-8644-64831e422b40/jSLpeFRRJeJlqUlXydhzwbngt1w.jpg",
-   "https://platform.cstatic-images.com/in/v2/6e5d8941-c202-5784-9dfb-dcc901c205dc/9a6a9b10-7eeb-4875-8644-64831e422b40/PhmY5c3T9FIEe9Gma6OEn3rrZHk.jpg"
-  ]
- },
- {
-  "id": "MM-E263A9",
-  "year": 2025,
-  "make": "GMC",
-  "model": "Sierra 1500",
-  "trim": "Pro",
-  "price": 30399,
-  "mileage": 37632,
-  "engine": "2.7L turbo 4-cylinder",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/8f898617-7b99-5d81-8be4-113a7458d532/75051f06-f784-47d9-8bb1-0ec2571c3666/XjxwNVcvHT9J9BUZlapOYsgWgWs.jpg",
-   "https://platform.cstatic-images.com/in/v2/8f898617-7b99-5d81-8be4-113a7458d532/75051f06-f784-47d9-8bb1-0ec2571c3666/nOqdlTHgtBJo-Fkj_ihGm0JkOng.jpg",
-   "https://platform.cstatic-images.com/in/v2/8f898617-7b99-5d81-8be4-113a7458d532/75051f06-f784-47d9-8bb1-0ec2571c3666/rcoUBQTa7XnMo67c4ks2kSzaaOs.jpg",
-   "https://platform.cstatic-images.com/in/v2/8f898617-7b99-5d81-8be4-113a7458d532/75051f06-f784-47d9-8bb1-0ec2571c3666/klFdusCLg7o07ILWKi6Lp1NSuQ8.jpg",
-   "https://platform.cstatic-images.com/in/v2/8f898617-7b99-5d81-8be4-113a7458d532/75051f06-f784-47d9-8bb1-0ec2571c3666/dMduQDQ6-zuhoBDSjUCLvmXMCbg.jpg"
   ]
  },
  {
@@ -282,30 +182,7 @@
    "https://platform.cstatic-images.com/in/v2/99c00591-c507-51f1-badc-ee368b95cb41/a8f349a2-6047-43b2-9094-63d630385e1b/1rFzkulGmw62q3F_LKPbna10Csg.jpg",
    "https://platform.cstatic-images.com/in/v2/99c00591-c507-51f1-badc-ee368b95cb41/a8f349a2-6047-43b2-9094-63d630385e1b/F0nP5SRT6za3FllLjd67gMlwfF0.jpg",
    "https://platform.cstatic-images.com/in/v2/99c00591-c507-51f1-badc-ee368b95cb41/a8f349a2-6047-43b2-9094-63d630385e1b/6ad6Htd8PGgD7JM-hllg0kgyftQ.jpg",
-   "https://platform.cstatic-images.com/in/v2/99c00591-c507-51f1-badc-ee368b95cb41/a8f349a2-6047-43b2-9094-63d630385e1b/okU3HUma_pRyiUKHb6gOnhxD1Hw.jpg",
-   "https://platform.cstatic-images.com/in/v2/99c00591-c507-51f1-badc-ee368b95cb41/a8f349a2-6047-43b2-9094-63d630385e1b/kgM7kZZH6T1wd6hkZJNyWjlDHKI.jpg"
-  ]
- },
- {
-  "id": "MM-B1AAD6",
-  "year": 2025,
-  "make": "Toyota",
-  "model": "Highlander",
-  "trim": "LE",
-  "price": 33213,
-  "mileage": 31874,
-  "engine": "2.4L turbo 4-cylinder",
-  "drivetrain": "Front-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/110522e7-fa4b-509d-9a8d-4c4ce9a45d10/f56a4f87-9c77-4afc-b0c4-4d4dc2ddd82a/11vQrttkv-ghm7IewfLV6jP9Kzc.jpg",
-   "https://platform.cstatic-images.com/in/v2/110522e7-fa4b-509d-9a8d-4c4ce9a45d10/f56a4f87-9c77-4afc-b0c4-4d4dc2ddd82a/nFcLxJrAqPUgCkDPZ-7gcf-BQUI.jpg",
-   "https://platform.cstatic-images.com/in/v2/110522e7-fa4b-509d-9a8d-4c4ce9a45d10/f56a4f87-9c77-4afc-b0c4-4d4dc2ddd82a/YF52V9nAoA-G3IYOE-Z7wetrFXU.jpg",
-   "https://platform.cstatic-images.com/in/v2/110522e7-fa4b-509d-9a8d-4c4ce9a45d10/f56a4f87-9c77-4afc-b0c4-4d4dc2ddd82a/COxe8dPlNzgD9ueCmc7RuulNGuA.jpg",
-   "https://platform.cstatic-images.com/in/v2/110522e7-fa4b-509d-9a8d-4c4ce9a45d10/f56a4f87-9c77-4afc-b0c4-4d4dc2ddd82a/fFbwZ2g9zegdl18_X7hFR4ESUNI.jpg"
+   "https://platform.cstatic-images.com/in/v2/99c00591-c507-51f1-badc-ee368b95cb41/a8f349a2-6047-43b2-9094-63d630385e1b/okU3HUma_pRyiUKHb6gOnhxD1Hw.jpg"
   ]
  },
  {
@@ -324,32 +201,8 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/f9236247-f718-5afd-b201-fae9bd02f480/GvAfipbpOgyNc8pZJBZvfb/IrM2r2HO38_ZUYsOSCKBSgT3TQM.jpg",
-   "https://platform.cstatic-images.com/in/v2/f9236247-f718-5afd-b201-fae9bd02f480/GvAfipbpOgyNc8pZJBZvfb/vtYcSfvyRkyAFbt5ih8FCV5TlB8.jpg",
    "https://platform.cstatic-images.com/in/v2/f9236247-f718-5afd-b201-fae9bd02f480/GvAfipbpOgyNc8pZJBZvfb/RcWMoEKK64jifvaftOGb7acGldc.jpg",
-   "https://platform.cstatic-images.com/in/v2/f9236247-f718-5afd-b201-fae9bd02f480/GvAfipbpOgyNc8pZJBZvfb/DD77bIdE8IHHMtlg8-Hv2zxbdnM.jpg",
    "https://platform.cstatic-images.com/in/v2/f9236247-f718-5afd-b201-fae9bd02f480/GvAfipbpOgyNc8pZJBZvfb/nfz9HJlXEZlVi0uq0yCbh4SWy10.jpg"
-  ]
- },
- {
-  "id": "MM-720007",
-  "year": 2025,
-  "make": "Honda",
-  "model": "Pilot",
-  "trim": "Sport",
-  "price": 35491,
-  "mileage": 15621,
-  "engine": "3.5L V6",
-  "drivetrain": "Front-wheel drive",
-  "transmission": "10-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/ebfcb08c-ee60-56e4-8200-a74f48a3da5b/cdb624c8-0acd-4429-8803-51b35d4c707d/ngucXsG_YghCsBh8-cYPMHBxeww.jpg",
-   "https://platform.cstatic-images.com/in/v2/ebfcb08c-ee60-56e4-8200-a74f48a3da5b/cdb624c8-0acd-4429-8803-51b35d4c707d/gCo3DWnnZsMql1Ttnc1s8k_POYA.jpg",
-   "https://platform.cstatic-images.com/in/v2/ebfcb08c-ee60-56e4-8200-a74f48a3da5b/cdb624c8-0acd-4429-8803-51b35d4c707d/Olf-dFNTYgBcQLPVQzuJxTD7efo.jpg",
-   "https://platform.cstatic-images.com/in/v2/ebfcb08c-ee60-56e4-8200-a74f48a3da5b/cdb624c8-0acd-4429-8803-51b35d4c707d/NaGmvye3iUORbFPie0w6wOaSQTs.jpg",
-   "https://platform.cstatic-images.com/in/v2/ebfcb08c-ee60-56e4-8200-a74f48a3da5b/cdb624c8-0acd-4429-8803-51b35d4c707d/FUFRezNNVp6Pvvdnf4cGzqFq14o.jpg"
   ]
  },
  {
@@ -368,32 +221,9 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/91751b96-be68-46d2-81b2-af035dc0158c/38968ba2-1ce0-4f15-bc36-28954e3f42cd/tPLc59PmAtOUlpuDkQGE5Qcb1tA.jpg",
-   "https://platform.cstatic-images.com/in/v2/91751b96-be68-46d2-81b2-af035dc0158c/38968ba2-1ce0-4f15-bc36-28954e3f42cd/nitA6bnWoLmSGNvQwG5CrydyYkY.jpg",
    "https://platform.cstatic-images.com/in/v2/91751b96-be68-46d2-81b2-af035dc0158c/38968ba2-1ce0-4f15-bc36-28954e3f42cd/2eWA9841__XabYvxZOHwlQ7RDcI.jpg",
    "https://platform.cstatic-images.com/in/v2/91751b96-be68-46d2-81b2-af035dc0158c/38968ba2-1ce0-4f15-bc36-28954e3f42cd/_Vinc6RRwc_i73Sxa0USf_FJ9vY.jpg",
    "https://platform.cstatic-images.com/in/v2/91751b96-be68-46d2-81b2-af035dc0158c/38968ba2-1ce0-4f15-bc36-28954e3f42cd/yb9PHLCGf0upDENYCppgsg-D7qI.jpg"
-  ]
- },
- {
-  "id": "MM-D79060",
-  "year": 2025,
-  "make": "Toyota",
-  "model": "4Runner",
-  "trim": "SR5",
-  "price": 38702,
-  "mileage": 17733,
-  "engine": "2.4L turbo 4-cylinder",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/0da1c2c7-e293-4e62-9173-576218b75749/c2f36168-364c-4431-8b75-c9f18c56b883/5skf3YyFExk1W7Kwwq-XgucT3QM.jpg",
-   "https://platform.cstatic-images.com/in/v2/0da1c2c7-e293-4e62-9173-576218b75749/c2f36168-364c-4431-8b75-c9f18c56b883/_NW5jQvr1F9Y5faLHEPwqCjrW34.jpg",
-   "https://platform.cstatic-images.com/in/v2/0da1c2c7-e293-4e62-9173-576218b75749/c2f36168-364c-4431-8b75-c9f18c56b883/_8XDxddwxSGvG7K971NS-nc1fB8.jpg",
-   "https://platform.cstatic-images.com/in/v2/0da1c2c7-e293-4e62-9173-576218b75749/c2f36168-364c-4431-8b75-c9f18c56b883/2ADGrs88xurUaqz_k9MHXMqEN8Y.jpg",
-   "https://platform.cstatic-images.com/in/v2/0da1c2c7-e293-4e62-9173-576218b75749/c2f36168-364c-4431-8b75-c9f18c56b883/bTskPg3h5yo2qSkF6cmjitI_S5s.jpg"
   ]
  },
  {
@@ -412,9 +242,7 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/8152caea-c595-55e8-b80d-1951eed78291/d4ce885c-4751-4271-802a-bdb053d4f191/xCJvGFhYlxypKyP7qyoVQtHcn7c.jpg",
-   "https://platform.cstatic-images.com/in/v2/8152caea-c595-55e8-b80d-1951eed78291/d4ce885c-4751-4271-802a-bdb053d4f191/pZP09NG5f3tATGVxlKvDZbEF0bU.jpg",
    "https://platform.cstatic-images.com/in/v2/8152caea-c595-55e8-b80d-1951eed78291/d4ce885c-4751-4271-802a-bdb053d4f191/RVp12d-3OWIIkGmu--LdMfaQa8o.jpg",
-   "https://platform.cstatic-images.com/in/v2/8152caea-c595-55e8-b80d-1951eed78291/d4ce885c-4751-4271-802a-bdb053d4f191/GmQo-2qb_bckOI-nBt-hoH5ZwBU.jpg",
    "https://platform.cstatic-images.com/in/v2/8152caea-c595-55e8-b80d-1951eed78291/d4ce885c-4751-4271-802a-bdb053d4f191/RoErXL1lp5HJoh41y-eR5AtJPuA.jpg",
    "https://platform.cstatic-images.com/in/v2/8152caea-c595-55e8-b80d-1951eed78291/d4ce885c-4751-4271-802a-bdb053d4f191/Eqrks0KTde5d2M942PttSGe3Z3A.jpg"
   ]
@@ -435,56 +263,8 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/b1cf37d4-82f4-40cd-b78e-ae312837382d/19fa2e01-f7cd-4aad-960f-746c83b141a4/oiNh3wWXrklVIYDpWFeipsoFLPM.jpg",
-   "https://platform.cstatic-images.com/in/v2/b1cf37d4-82f4-40cd-b78e-ae312837382d/19fa2e01-f7cd-4aad-960f-746c83b141a4/kc_iIgBXY0vWRNFrBCH6MQXoqgs.jpg",
    "https://platform.cstatic-images.com/in/v2/b1cf37d4-82f4-40cd-b78e-ae312837382d/19fa2e01-f7cd-4aad-960f-746c83b141a4/9EcYeQrqUZJ8Tymt_G8DXQC6IuU.jpg",
-   "https://platform.cstatic-images.com/in/v2/b1cf37d4-82f4-40cd-b78e-ae312837382d/19fa2e01-f7cd-4aad-960f-746c83b141a4/K0U1WDgkW5zZBX8SfLwCslIKyzM.jpg",
-   "https://platform.cstatic-images.com/in/v2/b1cf37d4-82f4-40cd-b78e-ae312837382d/19fa2e01-f7cd-4aad-960f-746c83b141a4/heGTZ-nWZS21hbvR2dyltlPBBbg.jpg",
    "https://platform.cstatic-images.com/in/v2/b1cf37d4-82f4-40cd-b78e-ae312837382d/19fa2e01-f7cd-4aad-960f-746c83b141a4/q6fXr-UuYvBsCGuy2GMQ2UqLrOo.jpg"
-  ]
- },
- {
-  "id": "MM-1E42AB",
-  "year": 2025,
-  "make": "Land Rover",
-  "model": "Range Rover",
-  "trim": "P400 SE",
-  "price": 85501,
-  "mileage": 30862,
-  "engine": "3.0L turbo inline-6 mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/22b1ddea-2e55-4572-a065-d30191c4717e/066647b2-cd9f-4b7b-850e-795419e6a355/5_2_CgXxISnArrMy3QVfe6ClGrU.jpg",
-   "https://platform.cstatic-images.com/in/v2/22b1ddea-2e55-4572-a065-d30191c4717e/066647b2-cd9f-4b7b-850e-795419e6a355/6VMGYXXutUmM1wkOjJrqNy8uFD0.jpg",
-   "https://platform.cstatic-images.com/in/v2/22b1ddea-2e55-4572-a065-d30191c4717e/066647b2-cd9f-4b7b-850e-795419e6a355/eOJer5xAscATiylefIfLixWAgco.jpg",
-   "https://platform.cstatic-images.com/in/v2/22b1ddea-2e55-4572-a065-d30191c4717e/066647b2-cd9f-4b7b-850e-795419e6a355/q2SYKR2eyOZI7SMCg4dlCF8BsHc.jpg",
-   "https://platform.cstatic-images.com/in/v2/22b1ddea-2e55-4572-a065-d30191c4717e/066647b2-cd9f-4b7b-850e-795419e6a355/aWPF5D0j5-HZFbJKQ9PTMai6sNQ.jpg",
-   "https://platform.cstatic-images.com/in/v2/22b1ddea-2e55-4572-a065-d30191c4717e/066647b2-cd9f-4b7b-850e-795419e6a355/yGRrd76ou8-YcehC_uYMZ9fow7A.jpg"
-  ]
- },
- {
-  "id": "MM-91E775",
-  "year": 2024,
-  "make": "Honda",
-  "model": "Accord",
-  "trim": "LX 1.5T",
-  "price": 23699,
-  "mileage": 34079,
-  "engine": "1.5L turbo 4-cylinder",
-  "drivetrain": "Front-wheel drive",
-  "transmission": "CVT",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/6224e5b7-a8d8-527e-85b6-244be126e87e/556e2054-98ca-4aa2-82c9-6ef2f8500a2e/f1kE5kTSxx_LutwVqFHpJ2A_N9E.jpg",
-   "https://platform.cstatic-images.com/in/v2/6224e5b7-a8d8-527e-85b6-244be126e87e/556e2054-98ca-4aa2-82c9-6ef2f8500a2e/Z93Z2Fxnx31xGvKaOpriPoDt2L4.jpg",
-   "https://platform.cstatic-images.com/in/v2/6224e5b7-a8d8-527e-85b6-244be126e87e/556e2054-98ca-4aa2-82c9-6ef2f8500a2e/2iS7rRO_H5LDAQFHIG6hMUXHSw0.jpg",
-   "https://platform.cstatic-images.com/in/v2/6224e5b7-a8d8-527e-85b6-244be126e87e/556e2054-98ca-4aa2-82c9-6ef2f8500a2e/P1Y1RkA2F3gvc7JtrOrHmhl8hIE.jpg",
-   "https://platform.cstatic-images.com/in/v2/6224e5b7-a8d8-527e-85b6-244be126e87e/556e2054-98ca-4aa2-82c9-6ef2f8500a2e/iCtcynMGj6GcAzi6ElGYnqIb4C8.jpg"
   ]
  },
  {
@@ -505,7 +285,6 @@
    "https://platform.cstatic-images.com/in/v2/a3814d37-8256-5203-aaa1-bc8fa1c32a11/bee0ef79-7ecd-48dd-83ac-1b23a4123ec5/HIHooUbpr6Q7jAOvDxj_gvfLbnY.jpg",
    "https://platform.cstatic-images.com/in/v2/a3814d37-8256-5203-aaa1-bc8fa1c32a11/bee0ef79-7ecd-48dd-83ac-1b23a4123ec5/oJB1RxnEMMO5mKupNXbk1BeAgEs.jpg",
    "https://platform.cstatic-images.com/in/v2/a3814d37-8256-5203-aaa1-bc8fa1c32a11/bee0ef79-7ecd-48dd-83ac-1b23a4123ec5/gEg80TDo2nHzMSLav5ewZzf-IY0.jpg",
-   "https://platform.cstatic-images.com/in/v2/a3814d37-8256-5203-aaa1-bc8fa1c32a11/bee0ef79-7ecd-48dd-83ac-1b23a4123ec5/tklvmdDtchZb2F47JTj7GBQPzHA.jpg",
    "https://platform.cstatic-images.com/in/v2/a3814d37-8256-5203-aaa1-bc8fa1c32a11/bee0ef79-7ecd-48dd-83ac-1b23a4123ec5/zkkMdf_FZWyP2NEXwWtdjdBn97g.jpg"
   ]
  },
@@ -525,7 +304,6 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/c145a407-1bce-508c-83da-acf028c71a83/267a1786-a5e2-4395-9a2b-e2cd2f80ccb9/YfI1n4ANPg3LsRvB8T0YcgU-ics.jpg",
-   "https://platform.cstatic-images.com/in/v2/c145a407-1bce-508c-83da-acf028c71a83/267a1786-a5e2-4395-9a2b-e2cd2f80ccb9/GjU0sPgkrVoHBiK0VEFa4NhZ4ZQ.jpg",
    "https://platform.cstatic-images.com/in/v2/c145a407-1bce-508c-83da-acf028c71a83/267a1786-a5e2-4395-9a2b-e2cd2f80ccb9/28vVx3j6rdGX6KVM99KJjQMtA8A.jpg",
    "https://platform.cstatic-images.com/in/v2/c145a407-1bce-508c-83da-acf028c71a83/267a1786-a5e2-4395-9a2b-e2cd2f80ccb9/E4HmbcPn8kmZ-l3G0T3Qx_6tyy8.jpg",
    "https://platform.cstatic-images.com/in/v2/c145a407-1bce-508c-83da-acf028c71a83/267a1786-a5e2-4395-9a2b-e2cd2f80ccb9/_Gg6XZa5eklzu2UprBnTWoSN1G4.jpg"
@@ -555,74 +333,6 @@
   ]
  },
  {
-  "id": "MM-B6CFDF",
-  "year": 2026,
-  "make": "Tesla",
-  "model": "Model Y",
-  "trim": "All-Wheel Drive",
-  "price": 45247,
-  "mileage": 3717,
-  "engine": "Dual electric motors",
-  "drivetrain": "All-wheel drive",
-  "transmission": "Single-speed",
-  "fuel": "Electric",
-  "exterior": "",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/53f2e4e6-32b7-5173-aa70-4f38e739c372/607af1ca-d0b9-4cb1-a110-fb09e67ccfe8/dGPlvXCKQ1Cf7FFqQfCwCwDAyiQ.jpg",
-   "https://platform.cstatic-images.com/in/v2/53f2e4e6-32b7-5173-aa70-4f38e739c372/607af1ca-d0b9-4cb1-a110-fb09e67ccfe8/_Vh5SLyu0Z7gu1YsiQYCT0OANhI.jpg",
-   "https://platform.cstatic-images.com/in/v2/53f2e4e6-32b7-5173-aa70-4f38e739c372/607af1ca-d0b9-4cb1-a110-fb09e67ccfe8/5sM0EUGNHJDuM82Yl7lxghRLtKE.jpg",
-   "https://platform.cstatic-images.com/in/v2/53f2e4e6-32b7-5173-aa70-4f38e739c372/607af1ca-d0b9-4cb1-a110-fb09e67ccfe8/YV_iMImOPTqTPPnCpkwdc1RRh_I.jpg",
-   "https://platform.cstatic-images.com/in/v2/53f2e4e6-32b7-5173-aa70-4f38e739c372/607af1ca-d0b9-4cb1-a110-fb09e67ccfe8/i4fzcmAnte7YOp9bD36Xy3rDlJI.jpg"
-  ]
- },
- {
-  "id": "MM-BEF986",
-  "year": 2025,
-  "make": "Toyota",
-  "model": "Land Cruiser",
-  "trim": "1958",
-  "price": 53599,
-  "mileage": 23352,
-  "engine": "2.4L turbo hybrid (i-FORCE MAX)",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Hybrid",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/bb70d542-cda8-42a2-b814-a668adf836c3/4e627b07-a917-4082-a0d2-89ddd9e1fcb9/UTkNrhgF1nF6X37zaBkiVmQVo9Y.jpg",
-   "https://platform.cstatic-images.com/in/v2/bb70d542-cda8-42a2-b814-a668adf836c3/4e627b07-a917-4082-a0d2-89ddd9e1fcb9/Y_hAK4Ti9gYEWFm09tpXsMmApOQ.jpg",
-   "https://platform.cstatic-images.com/in/v2/bb70d542-cda8-42a2-b814-a668adf836c3/4e627b07-a917-4082-a0d2-89ddd9e1fcb9/60xUAUSok0xYB2jftcCZ47JYo1o.jpg",
-   "https://platform.cstatic-images.com/in/v2/bb70d542-cda8-42a2-b814-a668adf836c3/4e627b07-a917-4082-a0d2-89ddd9e1fcb9/uNq3vVQ-T_pfmzYUeYbsEJPWkag.jpg",
-   "https://platform.cstatic-images.com/in/v2/bb70d542-cda8-42a2-b814-a668adf836c3/4e627b07-a917-4082-a0d2-89ddd9e1fcb9/X4Y3IBMGDIJlhWXgG7gYlKTSSAQ.jpg",
-   "https://platform.cstatic-images.com/in/v2/bb70d542-cda8-42a2-b814-a668adf836c3/4e627b07-a917-4082-a0d2-89ddd9e1fcb9/7HCqjEXGDYRjbmaCVDQVEKpn1kI.jpg"
-  ]
- },
- {
-  "id": "MM-E12A12",
-  "year": 2024,
-  "make": "Land Rover",
-  "model": "Range Rover",
-  "trim": "SE",
-  "price": 82698,
-  "mileage": 20333,
-  "engine": "3.0L turbo inline-6 mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Gold",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/86846f87-7d55-5244-9863-f9657538bc43/589b98b5-fa20-4860-8281-215679440099/N5aaLAduij_tXiliMQN3CncudYg.jpeg",
-   "https://platform.cstatic-images.com/in/v2/86846f87-7d55-5244-9863-f9657538bc43/589b98b5-fa20-4860-8281-215679440099/UGjWoxfU_zrZ9H9pCnlIZi0mmao.jpeg",
-   "https://platform.cstatic-images.com/in/v2/86846f87-7d55-5244-9863-f9657538bc43/589b98b5-fa20-4860-8281-215679440099/oGFhKCvg3CCDFrOl2-h8rqSAi_w.jpeg",
-   "https://platform.cstatic-images.com/in/v2/86846f87-7d55-5244-9863-f9657538bc43/589b98b5-fa20-4860-8281-215679440099/2oJGSET1VWpub3bpeWxRVlU0p7g.jpeg",
-   "https://platform.cstatic-images.com/in/v2/86846f87-7d55-5244-9863-f9657538bc43/589b98b5-fa20-4860-8281-215679440099/0ZILKDTNNYhRRIFidLZ9I5xkedY.jpeg",
-   "https://platform.cstatic-images.com/in/v2/86846f87-7d55-5244-9863-f9657538bc43/589b98b5-fa20-4860-8281-215679440099/SuLV4dWrywVNTyYhn3fOPvJ91S8.jpeg"
-  ]
- },
- {
   "id": "MM-5A283B",
   "year": 2025,
   "make": "Land Rover",
@@ -638,9 +348,7 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/fa500e3c-5093-5047-8f04-140184648911/35c4c78d-1763-41fe-bc1b-701119dc9c07/1M1F274u_fLkoCFY3wc3wS8F914.jpg",
-   "https://platform.cstatic-images.com/in/v2/fa500e3c-5093-5047-8f04-140184648911/35c4c78d-1763-41fe-bc1b-701119dc9c07/coaqc4daIzgiORz3P6L6IoG60Vs.jpg",
    "https://platform.cstatic-images.com/in/v2/fa500e3c-5093-5047-8f04-140184648911/35c4c78d-1763-41fe-bc1b-701119dc9c07/Ecrv4BiG9Fl2xWx3wnx0MAdsakE.jpg",
-   "https://platform.cstatic-images.com/in/v2/fa500e3c-5093-5047-8f04-140184648911/35c4c78d-1763-41fe-bc1b-701119dc9c07/dMQU7RSIBS5TKTOPKg1xyhUuMOs.jpg",
    "https://platform.cstatic-images.com/in/v2/fa500e3c-5093-5047-8f04-140184648911/35c4c78d-1763-41fe-bc1b-701119dc9c07/oU_jTnGE5TRXdf5E2PK4wJc7e8E.jpg"
   ]
  },
@@ -660,10 +368,7 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/1e40ee0b-7a3c-5ca3-b930-0b5c2ff54214/f13255ff-bf58-4336-a52e-fa8f7daa2396/ibV1grysrKTXuUP7P0d7K37RbJ0.jpg",
-   "https://platform.cstatic-images.com/in/v2/1e40ee0b-7a3c-5ca3-b930-0b5c2ff54214/f13255ff-bf58-4336-a52e-fa8f7daa2396/wWdyOSg-PTMtz-swVbRx6Xe00pE.jpg",
    "https://platform.cstatic-images.com/in/v2/1e40ee0b-7a3c-5ca3-b930-0b5c2ff54214/f13255ff-bf58-4336-a52e-fa8f7daa2396/cwR0lgCtNK9CvMCzmNeyVqn29xw.jpg",
-   "https://platform.cstatic-images.com/in/v2/1e40ee0b-7a3c-5ca3-b930-0b5c2ff54214/f13255ff-bf58-4336-a52e-fa8f7daa2396/tmA8hzmCBA2246mPas2CnXV_3D0.jpg",
-   "https://platform.cstatic-images.com/in/v2/1e40ee0b-7a3c-5ca3-b930-0b5c2ff54214/f13255ff-bf58-4336-a52e-fa8f7daa2396/fLWQUtHgMu8UDvLe6RaDyINX2Iw.jpg",
    "https://platform.cstatic-images.com/in/v2/1e40ee0b-7a3c-5ca3-b930-0b5c2ff54214/f13255ff-bf58-4336-a52e-fa8f7daa2396/tgfQar8swG9UMa6qyhCGLQcG88I.jpg"
   ]
  },
@@ -706,33 +411,9 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/0ff3c5bc-1347-4b31-b669-6d49ea48a0fa/38450bf2-2b20-478e-a735-1e715f5d47f3/3xV8ySQoZ0MY6yM_wfpG7CtYWjk.jpg",
-   "https://platform.cstatic-images.com/in/v2/0ff3c5bc-1347-4b31-b669-6d49ea48a0fa/38450bf2-2b20-478e-a735-1e715f5d47f3/Csd5vPASF2ctoOElz9bcV38qS0o.jpg",
    "https://platform.cstatic-images.com/in/v2/0ff3c5bc-1347-4b31-b669-6d49ea48a0fa/38450bf2-2b20-478e-a735-1e715f5d47f3/8aHruh_Ps5uqmqKQ-BYZ_BKXU9w.jpg",
-   "https://platform.cstatic-images.com/in/v2/0ff3c5bc-1347-4b31-b669-6d49ea48a0fa/38450bf2-2b20-478e-a735-1e715f5d47f3/a_suxBaFxYt_Fn1l926kFlyKIqc.jpg",
    "https://platform.cstatic-images.com/in/v2/0ff3c5bc-1347-4b31-b669-6d49ea48a0fa/38450bf2-2b20-478e-a735-1e715f5d47f3/U_JVDDRXMGAl_Si15Y9D_WlLQJI.jpg",
    "https://platform.cstatic-images.com/in/v2/0ff3c5bc-1347-4b31-b669-6d49ea48a0fa/38450bf2-2b20-478e-a735-1e715f5d47f3/qtLr9iw-pzS4qyrw9IvAUtM2WfY.jpg"
-  ]
- },
- {
-  "id": "MM-CB624F",
-  "year": 2023,
-  "make": "Audi",
-  "model": "Q7",
-  "trim": "45 Premium",
-  "price": 29999,
-  "mileage": 28965,
-  "engine": "2.0L turbo 4-cylinder",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/ca635039-c326-5843-87c9-1d91d87d9ea2/faaa0eba-7842-4eb9-b5a0-53a95f905bc4/bNFMAVmUnqtOaWYI7OXKiyG8Ue4.jpg",
-   "https://platform.cstatic-images.com/in/v2/ca635039-c326-5843-87c9-1d91d87d9ea2/faaa0eba-7842-4eb9-b5a0-53a95f905bc4/xXFsp68T46cLkUlld7k1QJ3ZWz4.jpg",
-   "https://platform.cstatic-images.com/in/v2/ca635039-c326-5843-87c9-1d91d87d9ea2/faaa0eba-7842-4eb9-b5a0-53a95f905bc4/AmLeaFiGjZCmITVD0bWdl6Gc8vM.jpg",
-   "https://platform.cstatic-images.com/in/v2/ca635039-c326-5843-87c9-1d91d87d9ea2/faaa0eba-7842-4eb9-b5a0-53a95f905bc4/tCLG2YgJGZn-v6p1tge0NjpHo20.jpg",
-   "https://platform.cstatic-images.com/in/v2/ca635039-c326-5843-87c9-1d91d87d9ea2/faaa0eba-7842-4eb9-b5a0-53a95f905bc4/UF1Z6JYMEDngBSjzPz9-lFxZK1o.jpg"
   ]
  },
  {
@@ -774,32 +455,8 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/acee8465-61bc-4f56-8242-b0bb8f12caa5/c5d10fdd-4cbf-4edd-bc39-15fbcbb299b6/X35ZcSTfe4hQozMJYDsTEsxTiOg.jpg",
-   "https://platform.cstatic-images.com/in/v2/acee8465-61bc-4f56-8242-b0bb8f12caa5/c5d10fdd-4cbf-4edd-bc39-15fbcbb299b6/CWIOwg18M799NhRp24ZXAxHMA7U.jpg",
    "https://platform.cstatic-images.com/in/v2/acee8465-61bc-4f56-8242-b0bb8f12caa5/c5d10fdd-4cbf-4edd-bc39-15fbcbb299b6/w09Dgc-0pAurkqW6cpRPF7peUyk.jpg",
-   "https://platform.cstatic-images.com/in/v2/acee8465-61bc-4f56-8242-b0bb8f12caa5/c5d10fdd-4cbf-4edd-bc39-15fbcbb299b6/rgddAS_NRiOpS4YXZAf9Ptt3DGw.jpg",
    "https://platform.cstatic-images.com/in/v2/acee8465-61bc-4f56-8242-b0bb8f12caa5/c5d10fdd-4cbf-4edd-bc39-15fbcbb299b6/padUFpuUuL3LMM7hXHgKzRZAYzE.jpg"
-  ]
- },
- {
-  "id": "MM-A7FC9E",
-  "year": 2025,
-  "make": "Audi",
-  "model": "Q7",
-  "trim": "55 Premium Plus",
-  "price": 38198,
-  "mileage": 29796,
-  "engine": "3.0L turbo V6 mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Silver",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/9d147bf3-5d1a-5fa9-9993-10df5adf2d5c/24c995f7-c948-4545-bbf1-b0f2245efebf/79U49JHb-70QXSdFECr7WME3jtY.jpg",
-   "https://platform.cstatic-images.com/in/v2/9d147bf3-5d1a-5fa9-9993-10df5adf2d5c/24c995f7-c948-4545-bbf1-b0f2245efebf/JIbq3ISs-ZRieiwDaQjlHyp3p6Y.jpg",
-   "https://platform.cstatic-images.com/in/v2/9d147bf3-5d1a-5fa9-9993-10df5adf2d5c/24c995f7-c948-4545-bbf1-b0f2245efebf/Dpy_l8NTPSCBNer6KAFN2fRpL08.jpg",
-   "https://platform.cstatic-images.com/in/v2/9d147bf3-5d1a-5fa9-9993-10df5adf2d5c/24c995f7-c948-4545-bbf1-b0f2245efebf/YMoV_abiblN0y7azxI_o2Q10aZc.jpg",
-   "https://platform.cstatic-images.com/in/v2/9d147bf3-5d1a-5fa9-9993-10df5adf2d5c/24c995f7-c948-4545-bbf1-b0f2245efebf/aaJKwj_IyjOO7Eb1qac2OTLmkKs.jpg"
   ]
  },
  {
@@ -818,9 +475,7 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/d9ea4733-4eb0-5ba3-9bca-c3ce169e9828/02fc515c-2974-4633-8cc3-6ff5ed0578cf/_IL-hcA5zAzz9I6dzP_8Wie1OJU.jpg",
-   "https://platform.cstatic-images.com/in/v2/d9ea4733-4eb0-5ba3-9bca-c3ce169e9828/02fc515c-2974-4633-8cc3-6ff5ed0578cf/XH433o4_xuLYfgJ--QBDPsmrQcw.jpg",
    "https://platform.cstatic-images.com/in/v2/d9ea4733-4eb0-5ba3-9bca-c3ce169e9828/02fc515c-2974-4633-8cc3-6ff5ed0578cf/2Axzv6LA03qkeh4qxyuQrNEOz8Q.jpg",
-   "https://platform.cstatic-images.com/in/v2/d9ea4733-4eb0-5ba3-9bca-c3ce169e9828/02fc515c-2974-4633-8cc3-6ff5ed0578cf/hBfF9RDAcQgMnB2NrUwleHYdO0c.jpg",
    "https://platform.cstatic-images.com/in/v2/d9ea4733-4eb0-5ba3-9bca-c3ce169e9828/02fc515c-2974-4633-8cc3-6ff5ed0578cf/NbDOlb_Ec6iCIdqkmL-7ojtk2eg.jpg",
    "https://platform.cstatic-images.com/in/v2/d9ea4733-4eb0-5ba3-9bca-c3ce169e9828/02fc515c-2974-4633-8cc3-6ff5ed0578cf/cTouvhuwhLEM17SRmO90TvtaB8Y.jpg"
   ]
@@ -841,32 +496,8 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/69ecc3dd-af5a-53dc-bc08-f8a426914992/8a6365e5-466d-4f21-bc1c-bd920447e6ef/ybWGAatFeln2HyQEWy7-YbF1zPs.jpg",
-   "https://platform.cstatic-images.com/in/v2/69ecc3dd-af5a-53dc-bc08-f8a426914992/8a6365e5-466d-4f21-bc1c-bd920447e6ef/Zzl-v7WH2XepJIVzx4uzizszZDA.jpg",
    "https://platform.cstatic-images.com/in/v2/69ecc3dd-af5a-53dc-bc08-f8a426914992/8a6365e5-466d-4f21-bc1c-bd920447e6ef/SAUHHb9NLxO7ZyO9ERAKhAEnCgA.jpg",
-   "https://platform.cstatic-images.com/in/v2/69ecc3dd-af5a-53dc-bc08-f8a426914992/8a6365e5-466d-4f21-bc1c-bd920447e6ef/LKbkcLt47m3D5RY_ANVJKECvP_8.jpg",
    "https://platform.cstatic-images.com/in/v2/69ecc3dd-af5a-53dc-bc08-f8a426914992/8a6365e5-466d-4f21-bc1c-bd920447e6ef/kIzEmOoqPT5wAxfKPSO1uKcTYt8.jpg"
-  ]
- },
- {
-  "id": "MM-EA39F8",
-  "year": 2024,
-  "make": "Honda",
-  "model": "Accord Hybrid",
-  "trim": "Sport",
-  "price": 26314,
-  "mileage": 25525,
-  "engine": "2.0L 4-cylinder hybrid",
-  "drivetrain": "Front-wheel drive",
-  "transmission": "e-CVT",
-  "fuel": "Hybrid",
-  "exterior": "Red",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/3390dc70-ebd9-5f5d-b3f6-8f80bab98f08/88f6bcb7-1821-4881-8351-1378b0c76eb5/eiXbuhBP-GGbM0N8EkYyS909H80.jpg",
-   "https://platform.cstatic-images.com/in/v2/3390dc70-ebd9-5f5d-b3f6-8f80bab98f08/88f6bcb7-1821-4881-8351-1378b0c76eb5/t3ubErOspqHOJF2FK9IRSJIzMjE.jpg",
-   "https://platform.cstatic-images.com/in/v2/3390dc70-ebd9-5f5d-b3f6-8f80bab98f08/88f6bcb7-1821-4881-8351-1378b0c76eb5/luPe-MF5EywX6gmAk15VeaoMt7k.jpg",
-   "https://platform.cstatic-images.com/in/v2/3390dc70-ebd9-5f5d-b3f6-8f80bab98f08/88f6bcb7-1821-4881-8351-1378b0c76eb5/TBdG_eYb7diYCU8QkaW-EIg4rEc.jpg",
-   "https://platform.cstatic-images.com/in/v2/3390dc70-ebd9-5f5d-b3f6-8f80bab98f08/88f6bcb7-1821-4881-8351-1378b0c76eb5/iEzYEi-e_hVFhWlexNiXt20_dxk.jpg"
   ]
  },
  {
@@ -885,33 +516,8 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/c615d3a9-ee82-5cef-8c2c-86d97e2c8989/1c4b584b-86ba-4774-a7f3-257809742f45/2AjjtohQROuz4siuG77aehybk_Q.jpg",
-   "https://platform.cstatic-images.com/in/v2/c615d3a9-ee82-5cef-8c2c-86d97e2c8989/1c4b584b-86ba-4774-a7f3-257809742f45/_EoCbQrWsQmomrU62Um_t9lk5bA.jpg",
    "https://platform.cstatic-images.com/in/v2/c615d3a9-ee82-5cef-8c2c-86d97e2c8989/1c4b584b-86ba-4774-a7f3-257809742f45/ufkY9PRwuPXBUFf2WBL7_4kzqBo.jpg",
-   "https://platform.cstatic-images.com/in/v2/c615d3a9-ee82-5cef-8c2c-86d97e2c8989/1c4b584b-86ba-4774-a7f3-257809742f45/Xvq7wYjPblcLky4yUbgABA_ms2Q.jpg",
    "https://platform.cstatic-images.com/in/v2/c615d3a9-ee82-5cef-8c2c-86d97e2c8989/1c4b584b-86ba-4774-a7f3-257809742f45/8ssewL7CuCUStVIIuyKTrPBayxk.jpg"
-  ]
- },
- {
-  "id": "MM-35E0AA",
-  "year": 2025,
-  "make": "Mercedes-Benz",
-  "model": "GLS 450",
-  "trim": "4MATIC",
-  "price": 62999,
-  "mileage": 20909,
-  "engine": "3.0L turbo inline-6 mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Blue",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/1bbf11d9-58fc-5cdd-8a59-d62218d69e8c/9d587bcf-6c62-4dda-8730-720f338f9594/URorE7gmFwldk1Fi08fLG2ad4gE.jpg",
-   "https://platform.cstatic-images.com/in/v2/1bbf11d9-58fc-5cdd-8a59-d62218d69e8c/9d587bcf-6c62-4dda-8730-720f338f9594/6bHr1eaMai-RlcVmee7XNeJ_C4Q.jpg",
-   "https://platform.cstatic-images.com/in/v2/1bbf11d9-58fc-5cdd-8a59-d62218d69e8c/9d587bcf-6c62-4dda-8730-720f338f9594/sW0KXdxUOkdvpPRb4DXsE60xgiA.jpg",
-   "https://platform.cstatic-images.com/in/v2/1bbf11d9-58fc-5cdd-8a59-d62218d69e8c/9d587bcf-6c62-4dda-8730-720f338f9594/OiSj_s0Tuj5pzg3J0yNRFKighMk.jpg",
-   "https://platform.cstatic-images.com/in/v2/1bbf11d9-58fc-5cdd-8a59-d62218d69e8c/9d587bcf-6c62-4dda-8730-720f338f9594/b70cBpe9EQd_LGy18MbPLSeKu2c.jpg",
-   "https://platform.cstatic-images.com/in/v2/1bbf11d9-58fc-5cdd-8a59-d62218d69e8c/9d587bcf-6c62-4dda-8730-720f338f9594/14pt8TNUdmJxghcX10lQCNxCB94.jpg"
   ]
  },
  {
@@ -930,7 +536,6 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/71d2ddce-ce48-5475-95f4-659c7ded3796/9f6ab849-1a75-4c33-8057-29ac8ff54a8c/510pUdvQWP0kk9Z8LgxyjejyW1I.jpg",
-   "https://platform.cstatic-images.com/in/v2/71d2ddce-ce48-5475-95f4-659c7ded3796/9f6ab849-1a75-4c33-8057-29ac8ff54a8c/ZcedvPV6WJ5OBE9TBNSyBiXjmG8.jpg",
    "https://platform.cstatic-images.com/in/v2/71d2ddce-ce48-5475-95f4-659c7ded3796/9f6ab849-1a75-4c33-8057-29ac8ff54a8c/eKulwBi3jlRIqkjaZqJQL5tWEDo.jpg",
    "https://platform.cstatic-images.com/in/v2/71d2ddce-ce48-5475-95f4-659c7ded3796/9f6ab849-1a75-4c33-8057-29ac8ff54a8c/L_ALsXZL4zEoJJARU66mWgR3OK8.jpg",
    "https://platform.cstatic-images.com/in/v2/71d2ddce-ce48-5475-95f4-659c7ded3796/9f6ab849-1a75-4c33-8057-29ac8ff54a8c/522mlnKg7OQVv95fwNzL-wyxP5Q.jpg",
@@ -953,32 +558,9 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/15801e6c-b2b4-429e-903a-e4e0143f9f59/2db97fc9-a965-4789-95eb-eaff7d44e448/S4GA_i1i-wtV4MMl5AlwAG-HgKw.jpg",
-   "https://platform.cstatic-images.com/in/v2/15801e6c-b2b4-429e-903a-e4e0143f9f59/2db97fc9-a965-4789-95eb-eaff7d44e448/uq34aroxDpSEGXiYH2lc3yaO9qE.jpg",
    "https://platform.cstatic-images.com/in/v2/15801e6c-b2b4-429e-903a-e4e0143f9f59/2db97fc9-a965-4789-95eb-eaff7d44e448/AZiL5VT7RFReYvmcnGZOgERB8Us.jpg",
    "https://platform.cstatic-images.com/in/v2/15801e6c-b2b4-429e-903a-e4e0143f9f59/2db97fc9-a965-4789-95eb-eaff7d44e448/2rXOF766lwvAGACifY82DxJyKj8.jpg",
    "https://platform.cstatic-images.com/in/v2/15801e6c-b2b4-429e-903a-e4e0143f9f59/2db97fc9-a965-4789-95eb-eaff7d44e448/DpzB4UNN4DQUNg0sNMT-xglpRk0.jpg"
-  ]
- },
- {
-  "id": "MM-EF0042",
-  "year": 2025,
-  "make": "Ford",
-  "model": "Bronco",
-  "trim": "Big Bend",
-  "price": 34397,
-  "mileage": 39478,
-  "engine": "2.3L EcoBoost 4-cylinder",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/39ec7c87-5173-5f82-930f-5b0c9870bc61/45a7da7a-0bbd-4a99-8ee1-eaed0d2cfe99/de4e5kkHdxvI7mYZhXaeMqi4tj0.jpg",
-   "https://platform.cstatic-images.com/in/v2/39ec7c87-5173-5f82-930f-5b0c9870bc61/45a7da7a-0bbd-4a99-8ee1-eaed0d2cfe99/bar3PcZd2dCFTvH-CVTBsaKtom4.jpg",
-   "https://platform.cstatic-images.com/in/v2/39ec7c87-5173-5f82-930f-5b0c9870bc61/45a7da7a-0bbd-4a99-8ee1-eaed0d2cfe99/TyLik7Dd3yTD2mx9apyQ6sNP38I.jpg",
-   "https://platform.cstatic-images.com/in/v2/39ec7c87-5173-5f82-930f-5b0c9870bc61/45a7da7a-0bbd-4a99-8ee1-eaed0d2cfe99/xXbnBpDEgABx7-CMBlO9Qutl36Q.jpg",
-   "https://platform.cstatic-images.com/in/v2/39ec7c87-5173-5f82-930f-5b0c9870bc61/45a7da7a-0bbd-4a99-8ee1-eaed0d2cfe99/EV8S88-1f4up3b_lNleqyQgRH9I.jpg"
   ]
  },
  {
@@ -1018,31 +600,8 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/ad7abbc6-bfee-5ad3-9bc4-8f933640c7a5/831c6b4c-32fb-4882-bf03-8aa09c16a059/1p-VSH3u5B4VybdzaqYCIVtPNIY.jpg",
-   "https://platform.cstatic-images.com/in/v2/ad7abbc6-bfee-5ad3-9bc4-8f933640c7a5/831c6b4c-32fb-4882-bf03-8aa09c16a059/HLZwMJ7mj0Vb86MZ0RIzZbOqmKE.jpg",
    "https://platform.cstatic-images.com/in/v2/ad7abbc6-bfee-5ad3-9bc4-8f933640c7a5/831c6b4c-32fb-4882-bf03-8aa09c16a059/87k0vzOZnNMLnATeTETgsdxXEXU.jpg",
-   "https://platform.cstatic-images.com/in/v2/ad7abbc6-bfee-5ad3-9bc4-8f933640c7a5/831c6b4c-32fb-4882-bf03-8aa09c16a059/Zba71edMb0y7ENd4q5WH6EK3wiQ.jpg",
    "https://platform.cstatic-images.com/in/v2/ad7abbc6-bfee-5ad3-9bc4-8f933640c7a5/831c6b4c-32fb-4882-bf03-8aa09c16a059/VgX3AThgls77AtouBT2J_o3a13M.jpg"
-  ]
- },
- {
-  "id": "MM-963AB1",
-  "year": 2023,
-  "make": "Mercedes-Benz",
-  "model": "GLE 450",
-  "trim": "4MATIC",
-  "price": 45495,
-  "mileage": 22486,
-  "engine": "3.0L turbo inline-6 mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/9ddab847-7a5c-5c43-8abb-ccd248799e39/012be36a-51ae-4217-9959-32079e5a3b6f/Ddrb2AUxSC7ts5WyZagJ76TXuv8.jpg",
-   "https://platform.cstatic-images.com/in/v2/9ddab847-7a5c-5c43-8abb-ccd248799e39/012be36a-51ae-4217-9959-32079e5a3b6f/QLO53r8bGUckX8mmaYCMSqmEKJU.jpg",
-   "https://platform.cstatic-images.com/in/v2/9ddab847-7a5c-5c43-8abb-ccd248799e39/012be36a-51ae-4217-9959-32079e5a3b6f/M1PdeEZrl4VCiLNwg9P0IAKQlg4.jpg",
-   "https://platform.cstatic-images.com/in/v2/9ddab847-7a5c-5c43-8abb-ccd248799e39/012be36a-51ae-4217-9959-32079e5a3b6f/jJQoN5M8P_OEHmgiexmITpsZLNA.jpg"
   ]
  },
  {
@@ -1083,9 +642,7 @@
   "status": "available",
   "photos": [
    "https://platform.cstatic-images.com/in/v2/cfce0f9d-4d45-564b-b3e3-bd7aa801e3a7/2cecb808-40d3-4929-9c15-d45a766faa01/kGDZ8foU2BI_E_tk9INeBIyHtKE.jpg",
-   "https://platform.cstatic-images.com/in/v2/cfce0f9d-4d45-564b-b3e3-bd7aa801e3a7/2cecb808-40d3-4929-9c15-d45a766faa01/PDodoLVCkRPD-b3o7cLaswjyh0Y.jpg",
    "https://platform.cstatic-images.com/in/v2/cfce0f9d-4d45-564b-b3e3-bd7aa801e3a7/2cecb808-40d3-4929-9c15-d45a766faa01/UlMpp_WmSNy3nDy4N6kwhvlfFUE.jpg",
-   "https://platform.cstatic-images.com/in/v2/cfce0f9d-4d45-564b-b3e3-bd7aa801e3a7/2cecb808-40d3-4929-9c15-d45a766faa01/zTiUHGvEgMsM3kaiWzSoVakcCmk.jpg",
    "https://platform.cstatic-images.com/in/v2/cfce0f9d-4d45-564b-b3e3-bd7aa801e3a7/2cecb808-40d3-4929-9c15-d45a766faa01/tT1I1kIQQxuu0R1VB89nc5venUQ.jpg"
   ]
  },
@@ -1129,8 +686,7 @@
    "https://platform.cstatic-images.com/in/v2/0ee5d1aa-ea98-5d59-89bd-c2ccc19e9eec/4016d596-2cef-4fba-aa8d-74bb9a53629a/awBWCTnTNxRMY7iNQ1ViDvsKYkk.jpg",
    "https://platform.cstatic-images.com/in/v2/0ee5d1aa-ea98-5d59-89bd-c2ccc19e9eec/4016d596-2cef-4fba-aa8d-74bb9a53629a/_xvctaqMBPTR7hT7g6XQDiqyOp0.jpg",
    "https://platform.cstatic-images.com/in/v2/0ee5d1aa-ea98-5d59-89bd-c2ccc19e9eec/4016d596-2cef-4fba-aa8d-74bb9a53629a/cw__L737pbdXfThXVUvI7qW7c0o.jpg",
-   "https://platform.cstatic-images.com/in/v2/0ee5d1aa-ea98-5d59-89bd-c2ccc19e9eec/4016d596-2cef-4fba-aa8d-74bb9a53629a/XT6hyN6lQEjoON-ijJexYvEoIqY.jpg",
-   "https://platform.cstatic-images.com/in/v2/0ee5d1aa-ea98-5d59-89bd-c2ccc19e9eec/4016d596-2cef-4fba-aa8d-74bb9a53629a/NFF_TjMNZzTmzm-o7IXWoO8oVYs.jpg"
+   "https://platform.cstatic-images.com/in/v2/0ee5d1aa-ea98-5d59-89bd-c2ccc19e9eec/4016d596-2cef-4fba-aa8d-74bb9a53629a/XT6hyN6lQEjoON-ijJexYvEoIqY.jpg"
   ]
  }
 ]

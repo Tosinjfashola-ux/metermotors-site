@@ -143,6 +143,15 @@ textarea{min-height:120px;resize:vertical}
 .check input{width:20px;height:20px;min-height:0;margin-top:3px;accent-color:var(--blue);flex:none}
 .err{color:light-dark(#b3261e,#ff8a7a);font-size:14px;font-weight:500}
 .done{max-width:760px;display:grid;gap:22px}
+.sched{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(32px,5vw,72px);align-items:start}
+.sched-intro{position:sticky;top:110px}
+.sched-intro .lede{margin-top:16px}
+.sched-list{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:14px}
+.sched-list li{display:flex;gap:14px;align-items:baseline;font-size:16px}
+.sched-list li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--yellow);transform:translateY(-2px)}
+.cta-btns{display:flex;flex-wrap:wrap;gap:12px}
+.sendrow{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:980px){.sched{grid-template-columns:minmax(0,1fr)}.sched-intro{position:static}}
 .sum{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:24px;white-space:pre-wrap;font-size:15px;overflow-wrap:anywhere}
 /* legal, contact, footer */
 .legal h3{margin:36px 0 10px}.legal p,.legal li{color:var(--mute);max-width:75ch}.legal ul{padding-left:20px}
@@ -459,7 +468,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 
  <div class="band dark"><div class="wrap cta">
   <div><h2>Still planning your next car? Speak to us anyway.</h2><p class="lede">Fill in a short form and we’ll be in touch to discuss options and terms.</p></div>
-  <a class="btn y arrow" href="#get-started">Fill in the form</a>
+  <div class="cta-btns"><a class="btn y arrow" href="#get-started">Fill in the form</a><a class="btn o" href="#schedule-a-call">Schedule a call</a></div>
  </div></div>
 </section>
 
@@ -532,12 +541,61 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
     <h2>Prefer to start online?</h2>
     <p>Tell us the car, your budget and your timeline. It takes about two minutes, and we’ll be in touch to discuss options and terms.</p>
     <a class="btn y" href="#get-started">Start your request</a>
+    <a class="more" href="#schedule-a-call" style="margin-top:6px">Or schedule a call</a>
     <ul class="cnext">
      <li><b>01</b><span>We review your request</span></li>
      <li><b>02</b><span>We share options and terms</span></li>
      <li><b>03</b><span>We source, ship and deliver your car</span></li>
     </ul>
    </aside>
+  </div>
+ </div></div>
+ <div class="band soft" id="schedule"><div class="wrap">
+  <div class="sched">
+   <div class="sched-intro">
+    <h2>Schedule a call</h2>
+    <p class="lede">Choose a day and a time that suits you, and how you would like to talk. We’ll confirm the exact time by WhatsApp or email.</p>
+    <ul class="sched-list">
+     <li>Talk through the car you have in mind</li>
+     <li>Get options, costs and timelines explained</li>
+     <li>Phone call, WhatsApp call or WhatsApp video</li>
+    </ul>
+   </div>
+   <div>
+    <form id="callForm" novalidate>
+     <fieldset>
+      <legend>Your details</legend>
+      <div class="row">
+       <label>Full name<input name="name" autocomplete="name" required></label>
+       <label>Phone or WhatsApp number<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+      </div>
+      <label>Email address <small>(optional)</small><input name="email" type="email" autocomplete="email"></label>
+     </fieldset>
+     <fieldset>
+      <legend>Your call</legend>
+      <div><span style="font-weight:500;font-size:14px">How would you like to talk?</span>
+       <div class="opts" style="margin-top:8px"><label><input type="radio" name="via" value="Phone call" checked>Phone call</label><label><input type="radio" name="via" value="WhatsApp call">WhatsApp call</label><label><input type="radio" name="via" value="WhatsApp video">WhatsApp video</label></div>
+      </div>
+      <div class="row">
+       <label>Preferred date<input name="date" type="date" required></label>
+       <label>Preferred time<select name="slot"><option>Morning (9am–12pm)</option><option>Afternoon (12pm–4pm)</option><option>Evening (4pm–7pm)</option></select></label>
+      </div>
+      <label>Your time zone<select name="tz"><option>Nigeria (WAT)</option><option>US Eastern (ET)</option><option>US Central (CT)</option><option>US Pacific (PT)</option><option>United Kingdom (GMT)</option><option>Other</option></select></label>
+      <label>What would you like to discuss? <small>(optional)</small><textarea name="topic" style="min-height:96px"></textarea></label>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+     </fieldset>
+     <label class="check"><input type="checkbox" name="consent" required><span>I agree that Meter Motors may contact me to arrange this call and use my details as described in the <a href="#privacy">privacy policy</a>.</span></label>
+     <p class="err" id="callErr" role="alert" hidden></p>
+     <div><button class="btn n arrow" type="submit">Request a call</button></div>
+    </form>
+    <div class="done" id="callDone" hidden>
+     <h3 id="callDoneTitle">Thank you, we have received your call request</h3>
+     <p class="lede" id="callDoneText" style="margin:0"></p>
+     <div class="sum" id="callSum"></div>
+     <div class="sendrow" id="callSend" hidden></div>
+     <div><button class="btn o" type="button" id="callAgain">Schedule another call</button></div>
+    </div>
+   </div>
   </div>
  </div></div>
 </section>
@@ -646,7 +704,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
    <p style="margin-top:12px;max-width:36ch">Purchase to door, from the USA to Nigeria.</p>
   </div>
   <div><h4>Company</h4><ul><li><a href="#home">Home</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#contact">Contact</a></li></ul></div>
-  <div><h4>Explore</h4><ul><li><a href="#showroom">Showroom</a></li><li><a href="#faq">FAQ</a></li><li><a href="#get-started">Get started</a></li></ul></div>
+  <div><h4>Explore</h4><ul><li><a href="#showroom">Showroom</a></li><li><a href="#faq">FAQ</a></li><li><a href="#schedule-a-call">Schedule a call</a></li><li><a href="#get-started">Get started</a></li></ul></div>
   <div><h4>Get in touch</h4><ul id="footContact"></ul></div>
  </div>
  <div class="legalrow"><span>© <span id="yr">2026</span> Meter Motors. All rights reserved.</span><span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a></span></div>
@@ -931,17 +989,63 @@ document.addEventListener('click', e => {
   if (pause) v.pause(); else { vsrc(v); v.play().catch(() => {}); }
 });
 
+/* schedule a call */
+const cf = $('#callForm');
+const tomorrow = () => { const d = new Date(); d.setDate(d.getDate() + 1); return d.toISOString().slice(0, 10); };
+cf.elements.date.min = tomorrow();
+cf.addEventListener('submit', async e => {
+  e.preventDefault();
+  const f = cf.elements, err = $('#callErr'), miss = [];
+  if (!f.name.value.trim()) miss.push('your name');
+  if (f.phone.value.replace(/\D/g, '').length < 7) miss.push('a phone or WhatsApp number');
+  if (!f.date.value) miss.push('a preferred date');
+  if (f.email.value && !f.email.checkValidity()) miss.push('a valid email address');
+  if (!f.consent.checked) miss.push('your agreement to be contacted');
+  if (miss.length) { err.textContent = 'Please provide ' + miss.join(', ').replace(/, ([^,]*)$/, ' and $1') + '.'; err.hidden = false; return; }
+  err.hidden = true;
+  if (f.website.value) return;
+  const ref = 'MC-' + Date.now().toString(36).slice(-5).toUpperCase();
+  const day = new Date(f.date.value + 'T12:00').toLocaleDateString('en-GB', {weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'});
+  const via = (cf.querySelector('input[name=via]:checked') || {}).value || 'Phone call';
+  const when = `${day}, ${f.slot.value}, ${f.tz.value}`;
+  const msg = [`Meter Motors call request ${ref}`, `Name: ${f.name.value.trim()}`, `Phone/WhatsApp: ${f.phone.value.trim()}`,
+    f.email.value.trim() ? `Email: ${f.email.value.trim()}` : '', `Call type: ${via}`, `Preferred date: ${day}`,
+    `Preferred time: ${f.slot.value}, ${f.tz.value}`, f.topic.value.trim() ? `To discuss: ${f.topic.value.trim()}` : ''].filter(Boolean).join('\n');
+  const btn = cf.querySelector('button[type=submit]'); btn.disabled = true;
+  let sent = false;
+  if (CONFIG.formEndpoint) {
+    try {
+      const r = await fetch(CONFIG.formEndpoint, {method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({kind: 'call', ref, message: msg, name: f.name.value.trim(), email: f.email.value.trim(), phone: f.phone.value.trim(), when, website: ''})});
+      sent = r.ok;
+    } catch (_) {}
+  }
+  btn.disabled = false;
+  $('#callSum').textContent = msg;
+  $('#callDoneTitle').textContent = sent ? 'Thank you, we have received your call request' : 'Your call request is ready';
+  $('#callDoneText').textContent = sent ? `Your reference is ${ref}. We’ll confirm the exact time by WhatsApp or email.`
+    : 'Send it to us using one of the buttons below and we’ll confirm the time.';
+  const send = $('#callSend');
+  send.hidden = sent;
+  send.innerHTML = sent ? '' : (CONFIG.whatsapp ? `<a class="btn y" href="https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}" rel="noopener">Send on WhatsApp</a>` : '')
+    + (CONFIG.email ? `<a class="btn o" href="mailto:${CONFIG.email}?subject=${encodeURIComponent('Call request ' + ref)}&body=${encodeURIComponent(msg)}">Send by email</a>` : '');
+  cf.hidden = true; $('#callDone').hidden = false;
+  $('#schedule').scrollIntoView({behavior: 'smooth', block: 'start'});
+});
+$('#callAgain').addEventListener('click', () => { cf.reset(); cf.elements.date.min = tomorrow(); $('#callDone').hidden = true; cf.hidden = false; });
+
 /* routing */
 const views = [...document.querySelectorAll('[data-view]')].map(v => v.dataset.view);
 function show() {
   const raw = location.hash.slice(1);
-  const id = ({services: 'how-it-works', faq: 'how-it-works', inspiration: 'showroom'})[raw] || raw;
+  const id = ({services: 'how-it-works', faq: 'how-it-works', inspiration: 'showroom', 'schedule-a-call': 'contact', 'book-a-call': 'contact'})[raw] || raw;
   const v = views.includes(id) ? id : 'home';
   document.querySelectorAll('[data-view]').forEach(s => s.classList.toggle('on', s.dataset.view === v));
   document.querySelectorAll('nav a').forEach(a => a.getAttribute('href') === '#' + v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
   $('#nav').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded','false');
   window.scrollTo(0, 0);
   if (raw === 'faq') requestAnimationFrame(() => $('#questions').scrollIntoView());
+  if (raw === 'schedule-a-call' || raw === 'book-a-call') requestAnimationFrame(() => $('#schedule').scrollIntoView());
   if (v === 'home') fillTicker();
   requestAnimationFrame(tone);
   document.title = v === 'home' ? 'Meter Motors' : 'Meter Motors · ' + (document.querySelector(`[data-view="${v}"] h1`)?.textContent || '');

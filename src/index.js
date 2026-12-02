@@ -41,8 +41,12 @@ async function handleRequest(request, env) {
   const message = String(d.message ?? "").slice(0, MAX_LEN);
   if (!name || phone.replace(/\D/g, "").length < 7 || !message) return json({ ok: false, error: "Missing details" }, 400);
 
+  const kind = d.kind === "call" ? "call" : "car";
+  const callWhen = clean(d.when, 160);
   const replyTo = /^[^\s@<>",]+@[^\s@<>",]+\.[^\s@<>",]+$/.test(email) ? email : "";
-  const subject = `New car request ${ref} from ${name}${car && car !== "Not decided yet" ? " · " + car : ""}`;
+  const subject = kind === "call"
+    ? `Call request ${ref} from ${name}${callWhen ? " · " + callWhen : ""}`
+    : `New car request ${ref} from ${name}${car && car !== "Not decided yet" ? " · " + car : ""}`;
   const when = new Date().toLocaleString("en-US", { timeZone: "America/New_York", dateStyle: "medium", timeStyle: "short" });
   const body = [
     message,

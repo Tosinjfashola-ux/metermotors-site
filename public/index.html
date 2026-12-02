@@ -151,6 +151,49 @@ textarea{min-height:120px;resize:vertical}
 .sched-list li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--yellow);transform:translateY(-2px)}
 .cta-btns{display:flex;flex-wrap:wrap;gap:12px}
 .sendrow{display:flex;flex-wrap:wrap;gap:12px}
+/* inventory */
+[data-inv-link][hidden]{display:none!important}
+.inv-bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}
+.inv-chips{display:flex;flex-wrap:wrap;gap:8px}
+.inv-chips button{min-height:42px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:500 14px Inter,system-ui,sans-serif;cursor:pointer}
+.inv-chips button[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:#fff}
+.inv-sort{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute)}
+.inv-sort select{min-height:42px;width:auto;padding:8px 12px}
+.inv-count{font-size:14px;color:var(--mute);margin:0 0 22px}
+.inv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:28px}
+.car{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.car-gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px;background:var(--soft)}
+.car-gal button{position:relative;display:block;padding:0;border:0;background:var(--line);cursor:zoom-in;overflow:hidden;aspect-ratio:4/3;border-radius:3px}
+.car-gal button:first-child{grid-column:1 / -1;aspect-ratio:16/10}
+.car-gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.car-gal button:hover img{transform:scale(1.04)}
+.car-gal .more-n{position:absolute;inset:0;display:grid;place-items:center;background:rgba(10,16,28,.55);color:#fff;font:600 13px Inter,system-ui,sans-serif;letter-spacing:.08em}
+.car-body{display:flex;flex-direction:column;gap:14px;padding:22px 24px 24px;flex:1}
+.status{display:inline-flex;align-items:center;gap:9px;font:600 12px Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:light-dark(#15803d,#4ade80)}
+.status i{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.18),0 0 10px 2px rgba(34,197,94,.7)}
+.status.reserved{color:light-dark(#b45309,#fbbf24)}.status.reserved i{background:#f59e0b;box-shadow:0 0 0 3px rgba(245,158,11,.18),0 0 10px 2px rgba(245,158,11,.6)}
+.status.sold{color:var(--mute)}.status.sold i{background:#9aa3b2;box-shadow:none}
+.car h3{font-size:22px;line-height:1.25;letter-spacing:-.018em}
+.car .trim{margin:-8px 0 0;color:var(--mute);font-size:15px}
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin:4px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.specs div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.specs dt{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.specs dd{margin:0;font-size:15px;overflow-wrap:anywhere}
+.price{margin-top:auto;display:grid;gap:6px;padding:16px 0 0;border-top:1px solid var(--line)}
+.price .main{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.price .main span{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.price .main b{font:500 30px/1 Inter,system-ui,sans-serif;letter-spacing:-.03em;color:var(--ink)}
+.price .row2{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mute)}
+.price .row2 strong{color:var(--ink);font-weight:500}
+.car-act{display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:6px}
+.car-act .btn{min-height:48px;padding:0 18px;white-space:nowrap}
+@media (max-width:440px){.car-act{grid-template-columns:1fr}}
+.checked{font-size:13px;color:var(--mute)}
+.inv-empty{max-width:640px;padding:40px 0 20px}
+.inv-empty .lede{margin:14px 0 26px}
+.inv-note{margin:40px 0 0;font-size:13px;color:var(--mute);max-width:820px}
+@media (prefers-reduced-motion:no-preference){.car{animation:carIn .6s cubic-bezier(.2,.7,.2,1) both}@keyframes carIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}}
+
 @media(max-width:980px){.sched{grid-template-columns:minmax(0,1fr)}.sched-intro{position:static}}
 .sum{background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:24px;white-space:pre-wrap;font-size:15px;overflow-wrap:anywhere}
 /* legal, contact, footer */
@@ -414,6 +457,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
    <a href="#home">Home</a>
    <a href="#how-it-works">How it works</a>
    <a href="#showroom">Showroom</a>
+   <a href="#inventory" data-inv-link hidden>Inventory</a>
    <a href="#contact">Contact</a>
    <a class="btn n" href="#get-started">Get started</a>
   </nav>
@@ -600,6 +644,28 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
  </div></div>
 </section>
 
+<!-- INVENTORY -->
+<section data-view="inventory">
+ <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+  <h1>Available inventory</h1>
+  <p class="lede">Selected vehicles in the United States, ready to be bought, shipped and delivered to your door in Nigeria. Reserve a car and we’ll confirm the details with you before anything is bought.</p>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <div class="inv-bar" id="invBar" hidden>
+   <div class="inv-chips" id="invChips" role="group" aria-label="Filter by make"></div>
+   <label class="inv-sort">Sort by<select id="invSort"><option value="new">Newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="miles">Lowest mileage</option></select></label>
+  </div>
+  <p class="inv-count" id="invCount" aria-live="polite"></p>
+  <div class="inv-grid" id="invGrid"></div>
+  <div class="inv-empty" id="invEmpty" hidden>
+   <h2>New arrivals are on the way</h2>
+   <p class="lede">We’re adding vehicles to our inventory. In the meantime, tell us the car you’re looking for and we’ll source it for you.</p>
+   <div class="cta-btns"><a class="btn n arrow" href="#get-started">Start your request</a><a class="btn o" href="#schedule-a-call">Schedule a call</a></div>
+  </div>
+  <p class="inv-note">Prices are in US dollars and include sourcing and purchase. Shipping to Nigeria is shown separately. Nigerian customs duty and clearing are not included and are confirmed with you before purchase. Availability is checked on the date shown on each car.</p>
+ </div></div>
+</section>
+
 <!-- GET STARTED -->
 <section data-view="get-started">
  <div class="band dark pagehead" id="formIntro"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
@@ -704,7 +770,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
    <p style="margin-top:12px;max-width:36ch">Purchase to door, from the USA to Nigeria.</p>
   </div>
   <div><h4>Company</h4><ul><li><a href="#home">Home</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#contact">Contact</a></li></ul></div>
-  <div><h4>Explore</h4><ul><li><a href="#showroom">Showroom</a></li><li><a href="#faq">FAQ</a></li><li><a href="#schedule-a-call">Schedule a call</a></li><li><a href="#get-started">Get started</a></li></ul></div>
+  <div><h4>Explore</h4><ul><li><a href="#showroom">Showroom</a></li><li data-inv-link hidden><a href="#inventory">Inventory</a></li><li><a href="#faq">FAQ</a></li><li><a href="#schedule-a-call">Schedule a call</a></li><li><a href="#get-started">Get started</a></li></ul></div>
   <div><h4>Get in touch</h4><ul id="footContact"></ul></div>
  </div>
  <div class="legalrow"><span>© <span id="yr">2026</span> Meter Motors. All rights reserved.</span><span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a></span></div>
@@ -989,6 +1055,77 @@ document.addEventListener('click', e => {
   if (pause) v.pause(); else { vsrc(v); v.play().catch(() => {}); }
 });
 
+/* inventory: cars live in inventory.json; price shown = listed price + markup; shipping shown separately */
+const INV = { markup: 5000, shipping: 1700, file: 'inventory.json' };
+let invCars = [], invMake = 'All', invLoaded = false;
+const usd = n => '$' + Math.round(n).toLocaleString('en-US');
+const VIEWS = ['Front', 'Rear', 'Side', 'Interior', 'Detail', 'Detail', 'Detail', 'Detail'];
+function carTitle(c) { return `${c.year} ${c.make} ${c.model}`; }
+function carHTML(c, i) {
+  const st = c.status || 'available', label = {available: 'Available', reserved: 'Reserved', sold: 'Sold'}[st] || 'Available';
+  const ph = (c.photos || []).slice(0, 5);
+  const extra = (c.photos || []).length - ph.length;
+  const gal = ph.map((src, k) => `<button type="button" data-car="${i}" data-k="${k}" aria-label="View ${esc(carTitle(c))}, ${VIEWS[k] || 'photo'}"><img src="${esc(src)}" alt="${esc(carTitle(c))}, ${VIEWS[k] || 'photo'}" loading="lazy" decoding="async">${k === 4 && extra > 0 ? `<span class="more-n">+${extra} PHOTOS</span>` : ''}</button>`).join('');
+  const specs = [['Mileage', c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' mi' : ''], ['Engine', c.engine], ['Drivetrain', c.drivetrain], ['Transmission', c.transmission], ['Fuel', c.fuel], ['Exterior', c.exterior], ['Interior', c.interior], ['VIN', c.vin]]
+    .filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(String(v))}</dd></div>`).join('');
+  const price = Number(c.price) + INV.markup;
+  const checked = c.checked ? new Date(c.checked + 'T12:00').toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'}) : '';
+  const wa = CONFIG.whatsapp ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(`Hello Meter Motors, I'm interested in the ${carTitle(c)}${c.trim ? ' ' + c.trim : ''} (ref ${c.id}) listed at ${usd(price)}.`)}` : '';
+  return `<article class="car" id="car-${esc(c.id)}">
+  <div class="car-gal">${gal}</div>
+  <div class="car-body">
+   <span class="status ${st}"><i aria-hidden="true"></i>${label}</span>
+   <h3>${esc(carTitle(c))}</h3>${c.trim ? `<p class="trim">${esc(c.trim)}</p>` : ''}
+   <dl class="specs">${specs}</dl>
+   <div class="price">
+    <div class="main"><span>Price</span><b>${usd(price)}</b></div>
+    <div class="row2"><span>Shipping to Nigeria</span><strong>${usd(INV.shipping)}</strong></div>
+    <div class="row2"><span>Total before duty</span><strong>${usd(price + INV.shipping)}</strong></div>
+   </div>
+   <div class="car-act">${st === 'sold' ? `<a class="btn o" href="#get-started">Find me one like this</a>` : `<a class="btn n" href="#get-started" data-reserve="${i}">Reserve this car</a>`}${wa ? `<a class="btn o" href="${wa}" rel="noopener" aria-label="Ask about this car on WhatsApp">WhatsApp</a>` : ''}</div>
+   ${checked ? `<span class="checked">Ref ${esc(c.id)} · Details checked ${checked}</span>` : ''}
+  </div>
+ </article>`;
+}
+function renderInv() {
+  const sort = $('#invSort').value;
+  let list = invCars.map((c, i) => [c, i]).filter(([c]) => invMake === 'All' || c.make === invMake);
+  const val = c => Number(c.price) || 0;
+  if (sort === 'low') list.sort((a, b) => val(a[0]) - val(b[0]));
+  else if (sort === 'high') list.sort((a, b) => val(b[0]) - val(a[0]));
+  else if (sort === 'miles') list.sort((a, b) => (+a[0].mileage || 0) - (+b[0].mileage || 0));
+  else list.sort((a, b) => (b[0].year - a[0].year) || String(b[0].checked || '').localeCompare(String(a[0].checked || '')));
+  const rank = c => ({available: 0, reserved: 1, sold: 2})[c.status || 'available'] ?? 0;
+  list.sort((a, b) => rank(a[0]) - rank(b[0]));
+  $('#invGrid').innerHTML = list.map(([c, i]) => carHTML(c, i)).join('');
+  const avail = list.filter(([c]) => (c.status || 'available') === 'available').length;
+  $('#invCount').textContent = list.length ? `${list.length} vehicle${list.length === 1 ? '' : 's'}${invMake === 'All' ? '' : ' from ' + invMake} · ${avail} available` : '';
+}
+const invValid = c => c && c.year && c.make && c.model && Number(c.price) > 0 && (c.photos || []).length;
+const invReady = fetch(INV.file, {cache: 'no-cache'}).then(r => r.ok ? r.json() : []).catch(() => [])
+  .then(d => (Array.isArray(d) ? d : []).filter(invValid));
+invReady.then(d => { if (d.length) document.querySelectorAll('[data-inv-link]').forEach(el => el.hidden = false); });
+async function loadInv() {
+  if (invLoaded) return; invLoaded = true;
+  invCars = await invReady;
+  const has = invCars.length > 0;
+  $('#invBar').hidden = !has; $('#invEmpty').hidden = has;
+  if (!has) { $('#invCount').textContent = ''; return; }
+  const makes = ['All', ...[...new Set(invCars.map(c => c.make))].sort()];
+  $('#invChips').innerHTML = makes.map(m => `<button type="button" aria-pressed="${m === invMake}" data-make="${esc(m)}">${esc(m)}</button>`).join('');
+  renderInv();
+}
+$('#invChips').addEventListener('click', e => { const b = e.target.closest('[data-make]'); if (!b) return; invMake = b.dataset.make; document.querySelectorAll('#invChips button').forEach(x => x.setAttribute('aria-pressed', x === b)); renderInv(); });
+$('#invSort').addEventListener('change', renderInv);
+$('#invGrid').addEventListener('click', e => {
+  const g = e.target.closest('[data-car]');
+  if (g) { const c = invCars[+g.dataset.car]; lbOpen(c.photos.map((src, k) => ({src, cap: `${carTitle(c)} · ${VIEWS[k] || 'Photo'}`})), +g.dataset.k); return; }
+  const r = e.target.closest('[data-reserve]');
+  if (r) { const c = invCars[+r.dataset.reserve];
+    $('#f-make').value = c.make; $('#f-model').value = `${c.model}${c.trim ? ' ' + c.trim : ''}`;
+    $('#f-notes').value = `I'd like to reserve inventory car ref ${c.id}: ${carTitle(c)}${c.trim ? ' ' + c.trim : ''}, ${c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' mi, ' : ''}listed at ${usd(Number(c.price) + INV.markup)} plus ${usd(INV.shipping)} shipping.`; }
+});
+
 /* schedule a call */
 const cf = $('#callForm');
 const tomorrow = () => { const d = new Date(); d.setDate(d.getDate() + 1); return d.toISOString().slice(0, 10); };
@@ -1047,6 +1184,7 @@ function show() {
   if (raw === 'faq') requestAnimationFrame(() => $('#questions').scrollIntoView());
   if (raw === 'schedule-a-call' || raw === 'book-a-call') requestAnimationFrame(() => $('#schedule').scrollIntoView());
   if (v === 'home') fillTicker();
+  if (v === 'inventory') loadInv();
   requestAnimationFrame(tone);
   document.title = v === 'home' ? 'Meter Motors' : 'Meter Motors · ' + (document.querySelector(`[data-view="${v}"] h1`)?.textContent || '');
 }

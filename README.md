@@ -1,5 +1,42 @@
 # Meter Motors website
 
-The live site for metermotors.com. Everything Cloudflare Pages publishes is in the `public` folder.
+The live site for metermotors.com, served by the Cloudflare Worker `metermotors-site` (build command `npx wrangler deploy`, production branch `main`). Everything the site shows is in the `public` folder; the request and call forms are handled by `src/index.js`.
 
-Cloudflare Pages settings: production branch `main`, framework preset None, build command empty, build output directory `public`.
+## Inventory
+
+The Inventory page (metermotors.com/#inventory) reads `public/inventory.json`. While the list is empty the page shows a "New arrivals are on the way" message and the Inventory links stay hidden in the header and footer. They appear on their own once at least one car is listed.
+
+Each car is one entry:
+
+```json
+{
+  "id": "MM-1001",
+  "year": 2023,
+  "make": "Mercedes-Benz",
+  "model": "GLE",
+  "trim": "450 4MATIC",
+  "price": 62000,
+  "mileage": 18500,
+  "engine": "3.0L inline-6 mild hybrid",
+  "drivetrain": "AWD",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Polar White",
+  "interior": "Black leather",
+  "vin": "",
+  "checked": "2026-12-02",
+  "status": "available",
+  "photos": [
+    "media/inventory/mm-1001/front.jpg",
+    "media/inventory/mm-1001/rear.jpg",
+    "media/inventory/mm-1001/side.jpg",
+    "media/inventory/mm-1001/interior.jpg",
+    "media/inventory/mm-1001/detail.jpg"
+  ]
+}
+```
+
+- `price` is the seller's listed price in US dollars. The site adds the $5,000 Meter Motors margin and shows shipping to Nigeria as $1,700 (both set in `INV` in `index.html`).
+- `status` is `available`, `reserved` or `sold`. Sold cars show "Find me one like this" instead of "Reserve this car".
+- Put photos in the order front, rear, side, interior, then any extras. The card shows five; the rest open in the photo viewer.
+- `vin` and `trim` are optional. A car without a year, make, model, price or photo is not shown.

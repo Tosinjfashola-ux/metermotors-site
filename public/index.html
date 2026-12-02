@@ -662,7 +662,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
    <p class="lede">We’re adding vehicles to our inventory. In the meantime, tell us the car you’re looking for and we’ll source it for you.</p>
    <div class="cta-btns"><a class="btn n arrow" href="#get-started">Start your request</a><a class="btn o" href="#schedule-a-call">Schedule a call</a></div>
   </div>
-  <p class="inv-note">Prices are in US dollars and include sourcing and purchase. Shipping to Nigeria is shown separately. Nigerian customs duty and clearing are not included and are confirmed with you before purchase. Availability is checked on the date shown on each car.</p>
+  <p class="inv-note">Prices are in US dollars and include sourcing and purchase. Shipping to Nigeria is shown separately. Nigerian customs duty and clearing are not included and are confirmed with you before purchase. These vehicles are offered by US dealers and can sell quickly, so we confirm availability, condition and history with you before anything is paid. Photos are supplied by the seller.</p>
  </div></div>
 </section>
 
@@ -1059,13 +1059,13 @@ document.addEventListener('click', e => {
 const INV = { markup: 5000, shipping: 1700, file: 'inventory.json' };
 let invCars = [], invMake = 'All', invLoaded = false;
 const usd = n => '$' + Math.round(n).toLocaleString('en-US');
-const VIEWS = ['Front', 'Rear', 'Side', 'Interior', 'Detail', 'Detail', 'Detail', 'Detail'];
+const thumb = src => /platform\.cstatic-images\.com\/in\//.test(src) ? src.replace('/in/v2/', '/large/in/v2/') : src;
 function carTitle(c) { return `${c.year} ${c.make} ${c.model}`; }
 function carHTML(c, i) {
   const st = c.status || 'available', label = {available: 'Available', reserved: 'Reserved', sold: 'Sold'}[st] || 'Available';
   const ph = (c.photos || []).slice(0, 5);
   const extra = (c.photos || []).length - ph.length;
-  const gal = ph.map((src, k) => `<button type="button" data-car="${i}" data-k="${k}" aria-label="View ${esc(carTitle(c))}, ${VIEWS[k] || 'photo'}"><img src="${esc(src)}" alt="${esc(carTitle(c))}, ${VIEWS[k] || 'photo'}" loading="lazy" decoding="async">${k === 4 && extra > 0 ? `<span class="more-n">+${extra} PHOTOS</span>` : ''}</button>`).join('');
+  const gal = ph.map((src, k) => `<button type="button" data-car="${i}" data-k="${k}" aria-label="View ${esc(carTitle(c))}, photo ${k + 1}"><img src="${esc(k ? thumb(src) : src)}" alt="${esc(carTitle(c))}, photo ${k + 1}" loading="lazy" decoding="async">${k === 4 && extra > 0 ? `<span class="more-n">+${extra} PHOTOS</span>` : ''}</button>`).join('');
   const specs = [['Mileage', c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' mi' : ''], ['Engine', c.engine], ['Drivetrain', c.drivetrain], ['Transmission', c.transmission], ['Fuel', c.fuel], ['Exterior', c.exterior], ['Interior', c.interior], ['VIN', c.vin]]
     .filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(String(v))}</dd></div>`).join('');
   const price = Number(c.price) + INV.markup;
@@ -1119,7 +1119,7 @@ $('#invChips').addEventListener('click', e => { const b = e.target.closest('[dat
 $('#invSort').addEventListener('change', renderInv);
 $('#invGrid').addEventListener('click', e => {
   const g = e.target.closest('[data-car]');
-  if (g) { const c = invCars[+g.dataset.car]; lbOpen(c.photos.map((src, k) => ({src, cap: `${carTitle(c)} · ${VIEWS[k] || 'Photo'}`})), +g.dataset.k); return; }
+  if (g) { const c = invCars[+g.dataset.car]; lbOpen(c.photos.map((src, k) => ({src, cap: `${carTitle(c)}${c.trim ? ' ' + c.trim : ''} · Photo ${k + 1} of ${c.photos.length}`})), +g.dataset.k); return; }
   const r = e.target.closest('[data-reserve]');
   if (r) { const c = invCars[+r.dataset.reserve];
     $('#f-make').value = c.make; $('#f-model').value = `${c.model}${c.trim ? ' ' + c.trim : ''}`;

@@ -469,6 +469,50 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .hero-band h1,.hero-band .lede,.hero-band .eyebrow{text-shadow:0 1px 3px rgba(0,0,0,.7),0 0 12px rgba(0,0,0,.45),0 4px 30px rgba(0,0,0,.45)}
 .hero-band .lede{color:#eef2f8}
 @media(max-width:820px){.hero-band::before{background:linear-gradient(180deg,rgba(24,39,68,.66) 0%,rgba(24,39,68,.52) 45%,rgba(24,39,68,.6) 100%)}.hero-bg{object-position:38% 50%}}
+
+/* chat assistant: small launcher bottom-right, panel opens only when asked, minimises back to the launcher */
+.cb-launch{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:50;display:inline-flex;align-items:center;gap:9px;height:52px;padding:0 18px 0 15px;border:0;border-radius:26px;background:var(--navy);color:#fff;font:600 14px Inter,system-ui,sans-serif;box-shadow:0 6px 20px rgba(11,30,64,.3);cursor:pointer;transition:transform .15s,background .15s}
+.cb-launch:hover{background:#16305f;transform:translateY(-1px)}.cb-launch:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.cb-launch svg{width:22px;height:22px;flex:none}
+.cb-launch .cb-dot{position:absolute;top:8px;left:31px;width:9px;height:9px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 2px var(--navy)}
+.cb{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:calc(max(20px,env(safe-area-inset-bottom)) + 64px);z-index:50;width:min(380px,calc(100vw - 40px));height:min(560px,calc(100dvh - 150px));display:flex;flex-direction:column;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 50px rgba(11,30,64,.28);overflow:hidden;font-size:14.5px;line-height:1.5}
+.cb[hidden]{display:none!important}
+.cb-head{display:flex;align-items:center;gap:10px;padding:12px 10px 12px 16px;background:var(--navy);color:#fff}
+.cb-head div{flex:1}.cb-head b{display:block;font:600 15px Inter,system-ui,sans-serif}.cb-head small{display:block;color:#b9c6de;font-size:12px}
+.cb-wa{color:#0b1e40;background:var(--yellow);text-decoration:none;font:600 12px Inter,system-ui,sans-serif;padding:7px 10px;border-radius:16px;white-space:nowrap}
+.cb-min{width:40px;height:40px;border:0;border-radius:50%;background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center}.cb-min:hover{background:rgba(255,255,255,.12)}.cb-min svg{width:22px;height:22px}
+.cb-log{flex:1;overflow-y:auto;padding:14px 14px 6px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.cb-msg{max-width:88%;display:flex;flex-direction:column;gap:8px}
+.cb-msg p{margin:0;padding:9px 12px;border-radius:12px;background:var(--soft);white-space:normal;overflow-wrap:anywhere}
+.cb-msg.me{align-self:flex-end}.cb-msg.me p{background:var(--blue);color:#fff;border-bottom-right-radius:4px}
+.cb-msg.bot p{border-bottom-left-radius:4px}
+.cb-msg a{color:var(--blue-ink);font-weight:600}
+.cb-car{display:flex;gap:10px;align-items:center;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.cb-car img{width:84px;height:63px;object-fit:cover;border-radius:6px;flex:none;background:var(--soft)}
+.cb-car b{display:block;font-size:13.5px;line-height:1.3}.cb-car span{display:block;font-size:12.5px;color:var(--mute)}
+.cb-acts{display:flex!important;gap:6px;margin-top:5px}
+.cb-acts button{font:600 12px Inter,system-ui,sans-serif;padding:5px 9px;border-radius:14px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.cb-acts button[data-cb-reserve]{background:var(--yellow);border-color:var(--yellow);color:#0b1e40}
+.cb-typing{display:flex;gap:4px;width:fit-content}.cb-typing span{width:7px;height:7px;border-radius:50%;background:var(--mute);animation:cbdot 1s infinite}.cb-typing span:nth-child(2){animation-delay:.15s}.cb-typing span:nth-child(3){animation-delay:.3s}
+@keyframes cbdot{0%,80%,100%{opacity:.3}40%{opacity:1}}
+.cb-chips{display:flex;gap:6px;overflow-x:auto;padding:6px 14px;scrollbar-width:none}.cb-chips::-webkit-scrollbar{display:none}
+.cb-chips button{flex:none;font:500 12.5px Inter,system-ui,sans-serif;padding:6px 11px;border-radius:16px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer;white-space:nowrap}.cb-chips button:hover{border-color:var(--blue-ink)}
+.cb-form{display:flex;gap:8px;padding:8px 12px 4px;border-top:1px solid var(--line)}
+.cb-form input{flex:1;min-height:42px;padding:0 12px;border:1px solid var(--line);border-radius:21px;background:var(--bg);color:var(--ink);font:15px Inter,system-ui,sans-serif}
+.cb-form input:focus{outline:2px solid var(--blue-ink);outline-offset:0}
+.cb-form button{min-height:42px;padding:0 16px;border:0;border-radius:21px;background:var(--navy);color:#fff;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
+.cb-note{margin:0;padding:2px 14px 10px;font-size:11px;color:var(--mute)}
+.cb-lead{display:grid;gap:6px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.cb-lead input{min-height:38px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:14px Inter,system-ui,sans-serif}
+.cb-lead button{min-height:38px;border:0;border-radius:8px;background:var(--yellow);color:#0b1e40;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
+.cb .vh,.cb .hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:560px){
+ .cb-launch{width:52px;padding:0;justify-content:center;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}.cb-launch span{display:none}.cb-launch .cb-dot{left:32px}
+ .cb{right:0;left:0;bottom:0;width:100%;height:min(86dvh,calc(100dvh - 48px));border-radius:16px 16px 0 0;border-width:1px 0 0}
+ .cb-launch.is-open{display:none}
+ footer{padding-bottom:96px}
+}
+@media print{.cb,.cb-launch{display:none!important}}
 </style>
 </head>
 <body>
@@ -1388,6 +1432,148 @@ $('#copyBtn').addEventListener('click', async () => {
 });
 $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formIntro').hidden = false; $('#done').hidden = true; $('#copyMsg').textContent = ''; window.scrollTo(0, 0); tone(); });
 }
+
+/* ---------- chat assistant ----------
+   A small launcher in the bottom-right corner. The panel opens only when the visitor clicks it,
+   and the minimise button (or Esc) folds it back. Quick questions are answered instantly on the page;
+   typed questions go to /api/chat (Workers AI, grounded on the cars on this site), with on-page answers as a fallback. */
+(() => {
+  const LOG = 'mm_chat_log', AIN = 'mm_chat_ai', MAX_AI = 30;
+  const ss = { get(k, d) { try { const v = sessionStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (_) { return d; } }, set(k, v) { try { sessionStorage.setItem(k, JSON.stringify(v)); } catch (_) {} } };
+  let log = ss.get(LOG, []), aiUsed = ss.get(AIN, 0), busy = false, cars = [];
+  const wa = t => CONFIG.whatsapp ? `https://wa.me/${CONFIG.whatsapp}${t ? '?text=' + encodeURIComponent(t) : ''}` : '';
+  const ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 9.5h7M8.5 12.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  const DOWN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const launch = document.createElement('button');
+  launch.type = 'button'; launch.className = 'cb-launch'; launch.setAttribute('aria-controls', 'cb'); launch.setAttribute('aria-expanded', 'false');
+  const box = document.createElement('section');
+  box.className = 'cb'; box.id = 'cb'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-labelledby', 'cbTitle');
+  box.innerHTML = `<div class="cb-head"><div><b id="cbTitle">Meter Motors</b><small>Ask about our cars, costs or importing</small></div>`
+    + (CONFIG.whatsapp ? `<a class="cb-wa" href="${wa('Hello Meter Motors')}" target="_blank" rel="noopener">WhatsApp us</a>` : '')
+    + `<button type="button" class="cb-min" aria-label="Minimise chat" title="Minimise">${DOWN}</button></div>
+    <div class="cb-log" role="log" aria-live="polite"></div>
+    <div class="cb-chips" aria-label="Suggested questions"></div>
+    <form class="cb-form" autocomplete="off" novalidate><label class="vh" for="cbIn">Your message</label><input id="cbIn" maxlength="500" placeholder="Ask a question…" enterkeyhint="send"><button type="submit">Send</button></form>
+    <p class="cb-note">Automated answers. Our team confirms every price and term before you buy.</p>`;
+  document.body.append(box, launch);
+  const logEl = box.querySelector('.cb-log'), chipsEl = box.querySelector('.cb-chips'), form = box.querySelector('.cb-form'), input = box.querySelector('#cbIn');
+  const priceOf = c => Number(c.price) + INV.markup;
+  const byId = id => cars.find(c => c.id === id);
+  const PAGES = {'Get started': 'get-started', 'Inventory': 'inventory', 'Schedule a call': 'schedule-a-call', 'Contact': 'contact', 'How it works': 'how-it-works', 'FAQ': 'faq'};
+  const fmt = t => esc(t).replace(/\[\[([^\]]+)\]\]/g, (m, k) => PAGES[k] ? `<a href="#${PAGES[k]}">${esc(k === 'Get started' ? 'Get started form' : k === 'Inventory' ? 'Inventory page' : k)}</a>` : esc(k))
+    .replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\n/g, '<br>');
+  const card = c => `<div class="cb-car"><img src="${esc(thumb(c.photos[0]))}" alt="" loading="lazy" decoding="async"><div><b>${esc(fullName(c))}</b><span>${usd(priceOf(c))} + ${usd(INV.shipping)} shipping${c.mileage ? ' · ' + Number(c.mileage).toLocaleString('en-US') + ' mi' : ' · New'}</span>${c.status === 'sold' ? '<span>Sold</span>' : `<span class="cb-acts"><button type="button" data-cb-photos="${esc(c.id)}">Photos</button><button type="button" data-cb-reserve="${esc(c.id)}">Reserve</button></span>`}</div></div>`;
+  const leadForm = () => { let s = {}; try { s = JSON.parse(localStorage.getItem('mm_contact') || '{}'); } catch (_) {} return `<form class="cb-lead"><label class="vh" for="cbN">Your name</label><input id="cbN" name="n" placeholder="Your name" value="${esc(s.name || '')}" autocomplete="name"><label class="vh" for="cbP">WhatsApp or phone number</label><input id="cbP" name="p" placeholder="WhatsApp or phone number" inputmode="tel" value="${esc(s.phone || '')}" autocomplete="tel"><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Ask the team to message me</button></form>`; };
+  const CHIPS = ['Show me SUVs', 'Cars under $40,000', 'How does it work?', 'What does it cost?', 'How long does it take?', 'Talk to a person'];
+  function save() { log = log.slice(-40); ss.set(LOG, log); }
+  function render() {
+    const last = log.length - 1;
+    logEl.innerHTML = log.map((m, i) => `<div class="cb-msg ${m.r === 'me' ? 'me' : 'bot'}">${m.t ? `<p>${fmt(m.t)}</p>` : ''}${(m.cars || []).map(byId).filter(Boolean).map(card).join('')}${m.lead === 'open' && i === last ? leadForm() : ''}</div>`).join('')
+      + (busy ? '<div class="cb-msg bot"><p class="cb-typing" aria-label="Typing"><span></span><span></span><span></span></p></div>' : '');
+    chipsEl.innerHTML = CHIPS.map(c => `<button type="button">${esc(c)}</button>`).join('');
+    logEl.scrollTop = logEl.scrollHeight;
+  }
+  function push(m) { log.push(m); save(); render(); }
+  const greet = () => push({r: 'bot', t: 'Hello! I can help you find a car on our site, explain how importing to Nigeria works, or put you in touch with our team. What are you looking for?'});
+
+  /* instant answers on the page */
+  const TRUCK = /tacoma|tundra|f-150|silverado|sierra|\bram\b|ranger|frontier|titan|cybertruck|gladiator/i;
+  const SEDAN = /camry|accord|corolla|civic|^(es|is|ls|gs) |s-class|e-class|c-class|cla|^a[3-8]|ct[45]|model 3|model s|series|^m[345]|panamera|taycan|giulia|altima|sonata|k5/i;
+  const bodyOf = c => TRUCK.test(c.model) ? 'truck' : SEDAN.test(c.model) ? 'sedan' : 'suv';
+  const ALIAS = [[/prado|land ?cruiser|landcruiser/, c => /land cruiser/i.test(c.model)], [/g[ -]?wagon|g[ -]?class|\bg ?63\b|\bg ?550\b/, c => /\bG[- ]?(63|550|580|Class)\b/i.test(c.model)], [/benz|mercedes/, c => c.make === 'Mercedes-Benz'], [/range ?rover|rover/, c => /range rover/i.test(c.model) || c.make === 'Land Rover'], [/beemer|bmw/, c => c.make === 'BMW'], [/chevy|chevrolet/, c => c.make === 'Chevrolet']];
+  function findCars(q) {
+    const s = q.toLowerCase(); let list = cars.filter(c => c.status !== 'sold'), crit = 0, budget = 0, wanted = '';
+    const b = s.match(/(?:under|below|less than|max(?:imum)?|up to|within|budget(?: of| is)?|around|about|for)\s*\$?\s*([\d][\d.,]*)\s*(k|thousand|m|million)?\b/);
+    if (b && !/naira|₦|ngn|\bn\d/.test(s)) { let n = parseFloat(b[1].replace(/,/g, '')); if (/^(k|thousand)$/.test(b[2] || '')) n *= 1e3; else if (/^(m|million)$/.test(b[2] || '')) n *= 1e6; else if (n < 1000) n *= 1e3; if (n >= 5000) { budget = n * (/around|about/.test(b[0]) ? 1.1 : 1); list = list.filter(c => priceOf(c) <= budget); crit++; } }
+    const body = /\bsuvs?\b|4x4/.test(s) ? 'suv' : /\b(trucks?|pick-?ups?)\b/.test(s) ? 'truck' : /\b(sedans?|saloons?)\b/.test(s) ? 'sedan' : '';
+    if (body) { list = list.filter(c => bodyOf(c) === body); crit++; }
+    if (/\b(electric|evs?)\b/.test(s)) { list = list.filter(c => c.fuel === 'Electric'); crit++; } else if (/\bhybrid\b/.test(s)) { list = list.filter(c => /hybrid/i.test(c.fuel || '') || /hybrid/i.test(c.engine || '')); crit++; }
+    const al = ALIAS.find(([re]) => re.test(s));
+    if (al) { wanted = (s.match(al[0]) || [''])[0]; list = list.filter(al[1]); crit++; }
+    else {
+      const makes = [...new Set(cars.map(c => c.make))].filter(m => s.includes(m.toLowerCase()));
+      const models = [...new Set(cars.map(c => c.model))].filter(m => new RegExp('\\b' + m.toLowerCase().replace(/[^a-z0-9]+/g, '[ -]?') + '\\b').test(s));
+      if (models.length) { list = list.filter(c => models.includes(c.model)); crit++; wanted = models.join(', '); }
+      else if (makes.length) { list = list.filter(c => makes.includes(c.make)); crit++; wanted = makes.join(', '); }
+    }
+    const y = s.match(/\b(20[12]\d)\b/); if (y && crit) { list = list.filter(c => c.year >= +y[1]); }
+    if (!crit) return null;
+    if (budget) list.sort((a, b2) => priceOf(a) - priceOf(b2));
+    if (!list.length) return {r: 'bot', t: `I can’t see ${wanted ? 'a ' + wanted.replace(/\b\w/g, x => x.toUpperCase()) : 'a matching car'} on our site right now, but we can find one for you in the US. Tell us what you want on the [[Get started]] form, or message our team on WhatsApp.`};
+    return {r: 'bot', t: (list.length > 4 ? `Here are 4 of the ${list.length} cars that match.` : `Here ${list.length === 1 ? 'is the car' : 'are the cars'} that match.`) + ` Each price is shown with shipping to Nigeria; Nigerian duty and clearance come on top and our team confirms them with you.` + (list.length > 4 ? ' You can see them all on the [[Inventory]].' : ''), cars: list.slice(0, 4).map(c => c.id)};
+  }
+  function local(q) {
+    const s = q.toLowerCase();
+    if (/\b(person|human|agent|someone|staff|team|whatsapp|call me|phone|speak|talk|contact|number)\b/.test(s)) return {r: 'bot', t: `Our team is happy to help. Message us on WhatsApp (${CONFIG.whatsappLabel}), call ${CONFIG.phones[0]}, or leave your name and number below and we’ll message you.`, lead: 'open'};
+    const carHit = findCars(q); if (carHit) return carHit;
+    if (/how long|weeks|timeline|how soon|when will|arrive|delivery time|take\b/.test(s)) return {r: 'bot', t: FAQ[0][1] + ' We keep you updated at every step.'};
+    if (/cost|price|duty|duties|customs|fee|charge|how much|shipping|clearing|clearance|tariff/.test(s)) return {r: 'bot', t: `Each car on our [[Inventory]] shows its price plus ${usd(INV.shipping)} shipping to Nigeria. Nigerian import duty, levies and clearance depend on the car, and we take you through the full cost before anything is bought. Fully electric cars are currently exempt from import duty and VAT.`};
+    if (/how (does|do|it)|process|work|steps|procedure|start|begin/.test(s)) return {r: 'bot', t: 'We handle everything from purchase to door: we find the car in the US, buy it at auction or from a dealer or private seller, ship it to Nigeria, clear customs and deliver it to your door. To begin, reserve a car on the [[Inventory]] or tell us what you want on the [[Get started]] form.'};
+    if (/(old|age|year).*(import|allowed|limit)|right[- ]hand|left[- ]hand/.test(s)) return {r: 'bot', t: FAQ[7][1]};
+    if (/electric|\bevs?\b/.test(s)) return {r: 'bot', t: FAQ[8][1]};
+    if (/reserve|book|deposit|buy this|order/.test(s)) return {r: 'bot', t: 'To reserve a car, press “Reserve” on any car here or on the [[Inventory]]. We only need your name and a number, and we’ll take it from there.'};
+    if (/^(hi|hello|hey|good (morning|afternoon|evening)|hiya)\b/.test(s)) return {r: 'bot', t: 'Hello! Are you looking for a particular car, or would you like to know how importing works?'};
+    return null;
+  }
+  async function ask(q, quick) {
+    q = q.trim(); if (!q || busy) return;
+    push({r: 'me', t: q});
+    const mine = local(q);
+    if (quick && mine) { push(mine); return; }
+    if (aiUsed < MAX_AI) {
+      busy = true; render();
+      try {
+        const msgs = log.filter(m => m.t).slice(-10).map(m => ({role: m.r === 'me' ? 'user' : 'assistant', content: m.t + ((m.cars || []).length ? ' ' + m.cars.map(id => `[${id}]`).join(' ') : '')}));
+        const res = await fetch('/api/chat', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({messages: msgs})});
+        const j = res.ok ? await res.json() : null;
+        busy = false;
+        if (j && j.ok && j.reply) {
+          aiUsed++; ss.set(AIN, aiUsed);
+          const ids = [...new Set([...j.reply.matchAll(/\[(MM-[A-Z0-9]{6})\]/g)].map(x => x[1]))].filter(byId).slice(0, 4);
+          const text = j.reply.replace(/\s*\[(MM-[A-Z0-9]{6})\]/g, '').replace(/[ \t]+([.,;:!?])/g, '$1').trim();
+          const lead = /leave (your|a) (name|number)|message you|call you back/i.test(text) ? 'open' : undefined;
+          push({r: 'bot', t: text, cars: ids, lead}); return;
+        }
+      } catch (_) { busy = false; }
+    }
+    push(mine || {r: 'bot', t: `I’m not sure about that one. Our team can help: message us on WhatsApp (${CONFIG.whatsappLabel}) or leave your name and number below.`, lead: 'open'});
+  }
+  function setOpen(open, focus) {
+    box.hidden = !open; launch.classList.toggle('is-open', open);
+    launch.setAttribute('aria-expanded', String(open));
+    launch.setAttribute('aria-label', open ? 'Minimise chat' : 'Chat with Meter Motors');
+    launch.innerHTML = open ? `${DOWN}<span>Minimise</span>` : `${ICON}<span>Chat with us</span>`;
+    if (open) { if (!log.length) greet(); else render(); if (focus && matchMedia('(pointer:fine)').matches) setTimeout(() => input.focus({preventScroll: true}), 30); }
+    else if (focus) launch.focus({preventScroll: true});
+  }
+  launch.addEventListener('click', () => setOpen(box.hidden, true));
+  box.querySelector('.cb-min').addEventListener('click', () => setOpen(false, true));
+  box.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) { e.stopPropagation(); setOpen(false, true); } });
+  chipsEl.addEventListener('click', e => { const b = e.target.closest('button'); if (b) ask(b.textContent, true); });
+  form.addEventListener('submit', e => { e.preventDefault(); const q = input.value; input.value = ''; ask(q, false); });
+  logEl.addEventListener('click', e => {
+    const p = e.target.closest('[data-cb-photos]'), r = e.target.closest('[data-cb-reserve]'), a = e.target.closest('a[href^="#"]');
+    if (p) { const c = byId(p.dataset.cbPhotos); if (c) lbOpen(c.photos.map((src, k) => ({src, cap: `${fullName(c)} · Photo ${k + 1} of ${c.photos.length}`})), 0); }
+    if (r) { const c = byId(r.dataset.cbReserve); if (c) openReserve(c, 'exact'); }
+    if (a && matchMedia('(max-width:560px)').matches) setOpen(false);
+  });
+  logEl.addEventListener('submit', async e => {
+    const f = e.target.closest('.cb-lead'); if (!f) return; e.preventDefault();
+    const name = f.n.value.trim(), phone = f.p.value.trim();
+    if (!name || phone.replace(/\D/g, '').length < 7) { (name ? f.p : f.n).focus(); f.querySelector('button').textContent = 'Please add your name and number'; return; }
+    f.querySelector('button').disabled = true; f.querySelector('button').textContent = 'Sending…';
+    const ref = 'MC-' + Date.now().toString(36).slice(-6).toUpperCase();
+    const transcript = log.filter(m => m.t).slice(-16).map(m => `${m.r === 'me' ? 'Customer' : 'Assistant'}: ${m.t.replace(/\[\[([^\]]+)\]\]/g, '$1')}${(m.cars || []).length ? ' (cars shown: ' + m.cars.join(', ') + ')' : ''}`).join('\n');
+    let ok = false;
+    try { const res = await fetch(CONFIG.formEndpoint, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({kind: 'chat', ref, name, phone, message: `CHAT ENQUIRY from the website chat\n\nName: ${name}\nWhatsApp / phone: ${phone}\n\nConversation:\n${transcript}`, website: f.website.value})}); ok = res.ok && (await res.json()).ok; } catch (_) {}
+    try { const s = JSON.parse(localStorage.getItem('mm_contact') || '{}'); localStorage.setItem('mm_contact', JSON.stringify({...s, name, phone})); } catch (_) {}
+    log[log.length - 1].lead = 'done';
+    push(ok ? {r: 'bot', t: `Thank you, ${name.split(' ')[0]}. Our team will message you on ${phone} shortly. Your reference is ${ref}.`}
+      : {r: 'bot', t: `Sorry, that didn’t send. Please message us on WhatsApp (${CONFIG.whatsappLabel}) and we’ll reply there.`});
+  });
+  invReady.then(d => { cars = Array.isArray(d) ? d : []; if (!box.hidden) render(); });
+  setOpen(false, false);
+})();
 </script>
 </body>
 </html>

@@ -11,6 +11,8 @@
   "send_email": [
     { "name": "INBOX", "destination_address": "tosinfashola1@gmail.com" }
   ],
+  // Workers AI, used by the website chat assistant (/api/chat)
+  "ai": { "binding": "AI" },
   "vars": {
     "INBOX_ADDRESS": "tosinfashola1@gmail.com"
   },

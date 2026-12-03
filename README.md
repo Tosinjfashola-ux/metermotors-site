@@ -41,3 +41,12 @@ Each car is one entry:
 - "Reserve this car" opens a short panel with the car already filled in; the customer adds their name and number and the request is emailed as "Reservation MR-… from …".
 - Put photos in the order front, rear, side, interior, then any extras. The card shows five; the rest open in the photo viewer.
 - `vin` and `trim` are optional. A car without a year, make, model, price or photo is not shown.
+
+## Chat assistant
+
+A small "Chat with us" button sits in the bottom-right corner of every page. The panel opens only when a visitor clicks it, and the arrow button (or Esc) minimises it again; on phones it opens as a sheet from the bottom and the button shrinks to an icon.
+
+- The suggested questions (SUVs, budget, how it works, costs, timing, talk to a person) are answered instantly on the page from `inventory.json` and the FAQ.
+- Typed questions go to `POST /api/chat`, which asks Workers AI (`ai` binding in `wrangler.jsonc`, model in `src/index.js`) using the site's facts and the current car list. If the AI is unavailable, the page falls back to its own answers.
+- Cars the assistant mentions appear as small cards with Photos and Reserve buttons.
+- "Talk to a person" offers WhatsApp and a short name-and-number form; it is emailed to the inbox as a "Chat enquiry" with the conversation attached.

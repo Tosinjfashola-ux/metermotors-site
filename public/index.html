@@ -1431,7 +1431,6 @@ $('#copyBtn').addEventListener('click', async () => {
   catch (e) { $('#copyMsg').textContent = 'Copying isn’t available here. Please select the text above and copy it manually.'; }
 });
 $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formIntro').hidden = false; $('#done').hidden = true; $('#copyMsg').textContent = ''; window.scrollTo(0, 0); tone(); });
-}
 
 /* ---------- chat assistant ----------
    A small launcher in the bottom-right corner. The panel opens only when the visitor clicks it,
@@ -1574,6 +1573,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
   invReady.then(d => { cars = Array.isArray(d) ? d : []; if (!box.hidden) render(); });
   setOpen(false, false);
 })();
+}
 </script>
 </body>
 </html>

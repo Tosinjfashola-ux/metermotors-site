@@ -1459,7 +1459,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
   const priceOf = c => Number(c.price) + INV.markup;
   const byId = id => cars.find(c => c.id === id);
   const PAGES = {'Get started': 'get-started', 'Inventory': 'inventory', 'Schedule a call': 'schedule-a-call', 'Contact': 'contact', 'How it works': 'how-it-works', 'FAQ': 'faq'};
-  const fmt = t => esc(t).replace(/\[\[([^\]]+)\]\]/g, (m, k) => PAGES[k] ? `<a href="#${PAGES[k]}">${esc(k === 'Get started' ? 'Get started form' : k === 'Inventory' ? 'Inventory page' : k)}</a>` : esc(k))
+  const fmt = t => esc(t).replace(/\[\[([^\]]+)\]\]/g, (m, k) => PAGES[k] ? `<a href="#${PAGES[k]}">${esc(k)}</a>` : esc(k))
     .replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\n/g, '<br>');
   const card = c => `<div class="cb-car"><img src="${esc(thumb(c.photos[0]))}" alt="" loading="lazy" decoding="async"><div><b>${esc(fullName(c))}</b><span>${usd(priceOf(c))} + ${usd(INV.shipping)} shipping${c.mileage ? ' · ' + Number(c.mileage).toLocaleString('en-US') + ' mi' : ' · New'}</span>${c.status === 'sold' ? '<span>Sold</span>' : `<span class="cb-acts"><button type="button" data-cb-photos="${esc(c.id)}">Photos</button><button type="button" data-cb-reserve="${esc(c.id)}">Reserve</button></span>`}</div></div>`;
   const leadForm = () => { let s = {}; try { s = JSON.parse(localStorage.getItem('mm_contact') || '{}'); } catch (_) {} return `<form class="cb-lead"><label class="vh" for="cbN">Your name</label><input id="cbN" name="n" placeholder="Your name" value="${esc(s.name || '')}" autocomplete="name"><label class="vh" for="cbP">WhatsApp or phone number</label><input id="cbP" name="p" placeholder="WhatsApp or phone number" inputmode="tel" value="${esc(s.phone || '')}" autocomplete="tel"><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Ask the team to message me</button></form>`; };
@@ -1499,18 +1499,18 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
     if (!crit) return null;
     if (budget) list.sort((a, b2) => priceOf(a) - priceOf(b2));
     if (!list.length) return {r: 'bot', t: `I can’t see ${wanted ? 'a ' + wanted.replace(/\b\w/g, x => x.toUpperCase()) : 'a matching car'} on our site right now, but we can find one for you in the US. Tell us what you want on the [[Get started]] form, or message our team on WhatsApp.`};
-    return {r: 'bot', t: (list.length > 4 ? `Here are 4 of the ${list.length} cars that match.` : `Here ${list.length === 1 ? 'is the car' : 'are the cars'} that match.`) + ` Each price is shown with shipping to Nigeria; Nigerian duty and clearance come on top and our team confirms them with you.` + (list.length > 4 ? ' You can see them all on the [[Inventory]].' : ''), cars: list.slice(0, 4).map(c => c.id)};
+    return {r: 'bot', t: (list.length > 4 ? `Here are 4 of the ${list.length} cars that match.` : `Here ${list.length === 1 ? 'is the car' : 'are the cars'} that match.`) + ` Each price is shown with shipping to Nigeria; Nigerian duty and clearance come on top and our team confirms them with you.` + (list.length > 4 ? ' You can see them all on our [[Inventory]] page.' : ''), cars: list.slice(0, 4).map(c => c.id)};
   }
   function local(q) {
     const s = q.toLowerCase();
     if (/\b(person|human|agent|someone|staff|team|whatsapp|call me|phone|speak|talk|contact|number)\b/.test(s)) return {r: 'bot', t: `Our team is happy to help. Message us on WhatsApp (${CONFIG.whatsappLabel}), call ${CONFIG.phones[0]}, or leave your name and number below and we’ll message you.`, lead: 'open'};
     const carHit = findCars(q); if (carHit) return carHit;
     if (/how long|weeks|timeline|how soon|when will|arrive|delivery time|take\b/.test(s)) return {r: 'bot', t: FAQ[0][1] + ' We keep you updated at every step.'};
-    if (/cost|price|duty|duties|customs|fee|charge|how much|shipping|clearing|clearance|tariff/.test(s)) return {r: 'bot', t: `Each car on our [[Inventory]] shows its price plus ${usd(INV.shipping)} shipping to Nigeria. Nigerian import duty, levies and clearance depend on the car, and we take you through the full cost before anything is bought. Fully electric cars are currently exempt from import duty and VAT.`};
-    if (/how (does|do|it)|process|work|steps|procedure|start|begin/.test(s)) return {r: 'bot', t: 'We handle everything from purchase to door: we find the car in the US, buy it at auction or from a dealer or private seller, ship it to Nigeria, clear customs and deliver it to your door. To begin, reserve a car on the [[Inventory]] or tell us what you want on the [[Get started]] form.'};
+    if (/cost|price|duty|duties|customs|fee|charge|how much|shipping|clearing|clearance|tariff/.test(s)) return {r: 'bot', t: `Each car on our [[Inventory]] page shows its price plus ${usd(INV.shipping)} shipping to Nigeria. Nigerian import duty, levies and clearance depend on the car, and we take you through the full cost before anything is bought. Fully electric cars are currently exempt from import duty and VAT.`};
+    if (/how (does|do|it)|process|work|steps|procedure|start|begin/.test(s)) return {r: 'bot', t: 'We handle everything from purchase to door: we find the car in the US, buy it at auction or from a dealer or private seller, ship it to Nigeria, clear customs and deliver it to your door. To begin, reserve a car on our [[Inventory]] page or tell us what you want on the [[Get started]] form.'};
     if (/(old|age|year).*(import|allowed|limit)|right[- ]hand|left[- ]hand/.test(s)) return {r: 'bot', t: FAQ[7][1]};
     if (/electric|\bevs?\b/.test(s)) return {r: 'bot', t: FAQ[8][1]};
-    if (/reserve|book|deposit|buy this|order/.test(s)) return {r: 'bot', t: 'To reserve a car, press “Reserve” on any car here or on the [[Inventory]]. We only need your name and a number, and we’ll take it from there.'};
+    if (/reserve|book|deposit|buy this|order/.test(s)) return {r: 'bot', t: 'To reserve a car, press “Reserve” on any car here or on our [[Inventory]] page. We only need your name and a number, and we’ll take it from there.'};
     if (/^(hi|hello|hey|good (morning|afternoon|evening)|hiya)\b/.test(s)) return {r: 'bot', t: 'Hello! Are you looking for a particular car, or would you like to know how importing works?'};
     return null;
   }

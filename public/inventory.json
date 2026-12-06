@@ -109,6 +109,51 @@
   ]
  },
  {
+  "id": "MM-29D433",
+  "year": 2022,
+  "make": "Mercedes-Benz",
+  "model": "G-Class",
+  "trim": "AMG G 63",
+  "price": 154170,
+  "mileage": 30138,
+  "engine": "4.0L twin-turbo V8",
+  "drivetrain": "Four-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/e6900c37-ecd0-42c1-87f3-7824c0704562/9X_5rKtDL2ymBqKv7t6MD5o1fgo.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/e6900c37-ecd0-42c1-87f3-7824c0704562/UZfH7nCDXlO8spM5TC9Dl10MfL4.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/e6900c37-ecd0-42c1-87f3-7824c0704562/2XHlRcAUj2SYbI9VeMR7K4sPgHo.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/e6900c37-ecd0-42c1-87f3-7824c0704562/c2eomhS_8YY8woprztOgGzZnB3k.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/e6900c37-ecd0-42c1-87f3-7824c0704562/GyW3DEOQmkFnnREIWlCv4Pyo1Nk.jpg"
+  ]
+ },
+ {
+  "id": "MM-3FF670",
+  "year": 2021,
+  "make": "Mercedes-Benz",
+  "model": "G-Class",
+  "trim": "AMG G 63",
+  "price": 141900,
+  "mileage": 25900,
+  "engine": "4.0L twin-turbo V8",
+  "drivetrain": "Four-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "interior": "Red",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/799207be-08b9-460b-87a8-ec0d612a3bbc/9254edb7-7064-4b26-a838-c85543d7c738.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/799207be-08b9-460b-87a8-ec0d612a3bbc/2a852a71-a516-4847-b752-cd5db4dabe49.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/799207be-08b9-460b-87a8-ec0d612a3bbc/3b2f230f-47b8-4da6-8d17-e30cef8be7d5.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/799207be-08b9-460b-87a8-ec0d612a3bbc/629251b0-3052-43e6-8f51-37fab4e497b2.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/799207be-08b9-460b-87a8-ec0d612a3bbc/9737fe29-cb04-4f53-ac88-c3be9b99f46c.jpg"
+  ]
+ },
+ {
   "id": "MM-5B1BBF",
   "year": 2022,
   "make": "BMW",
@@ -149,28 +194,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/e1f36c3b-4040-4647-b907-69e0aa5d9bc9/9643f3f7-83b2-446d-b1eb-850a7e097648.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/e1f36c3b-4040-4647-b907-69e0aa5d9bc9/452769ae-1ce6-4b3a-989a-052920b93577.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/e1f36c3b-4040-4647-b907-69e0aa5d9bc9/e19ba27b-e7ea-4759-adb6-85b750110c8a.jpeg"
-  ]
- },
- {
-  "id": "MM-913399",
-  "year": 2024,
-  "make": "Mercedes-Benz",
-  "model": "S-Class",
-  "trim": "S 580 4MATIC",
-  "price": 91000,
-  "mileage": 10700,
-  "engine": "4.0L twin-turbo V8 mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/95079a15-2d12-46b7-bc52-0fa06d3a69f8/b66ec7b4-3db2-4085-9cdd-e7a93d70d58c.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/95079a15-2d12-46b7-bc52-0fa06d3a69f8/ef83d543-ad62-4c7d-a859-abe4273b1514.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/95079a15-2d12-46b7-bc52-0fa06d3a69f8/930481c3-6500-4fe2-89ff-935758f264d1.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/95079a15-2d12-46b7-bc52-0fa06d3a69f8/34536a5c-9746-48b6-ae6a-54e2592c9af6.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/95079a15-2d12-46b7-bc52-0fa06d3a69f8/c39c37d2-8fa5-4f89-9d8e-52a4690cfe00.jpeg"
   ]
  },
  {
@@ -727,7 +750,7 @@
   "year": 2023,
   "make": "Mercedes-Benz",
   "model": "AMG GLE 53",
-  "trim": "4MATIC+ Coup\u00e9",
+  "trim": "4MATIC+ Coupé",
   "price": 59995,
   "mileage": 34500,
   "engine": "3.0L turbo 6-cylinder mild hybrid",
@@ -981,28 +1004,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/1d11573d-26e4-46f5-8081-565e6eb03201/0bfb7559-7545-47c2-b734-367521794035.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/1d11573d-26e4-46f5-8081-565e6eb03201/36da4975-c6b5-45a1-8be6-2316bedff5a2.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/1d11573d-26e4-46f5-8081-565e6eb03201/52e10cff-844c-4195-b548-2c1961866c63.jpeg"
-  ]
- },
- {
-  "id": "MM-1C8EF1",
-  "year": 2024,
-  "make": "Audi",
-  "model": "Q5",
-  "trim": "45 S line Premium Plus",
-  "price": 29488,
-  "mileage": 37350,
-  "engine": "2.0L turbo 4-cylinder",
-  "drivetrain": "All-wheel drive",
-  "transmission": "7-speed S tronic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/71d2ddce-ce48-5475-95f4-659c7ded3796/9f6ab849-1a75-4c33-8057-29ac8ff54a8c/510pUdvQWP0kk9Z8LgxyjejyW1I.jpg",
-   "https://platform.cstatic-images.com/in/v2/71d2ddce-ce48-5475-95f4-659c7ded3796/9f6ab849-1a75-4c33-8057-29ac8ff54a8c/eKulwBi3jlRIqkjaZqJQL5tWEDo.jpg",
-   "https://platform.cstatic-images.com/in/v2/71d2ddce-ce48-5475-95f4-659c7ded3796/9f6ab849-1a75-4c33-8057-29ac8ff54a8c/L_ALsXZL4zEoJJARU66mWgR3OK8.jpg",
-   "https://platform.cstatic-images.com/in/v2/71d2ddce-ce48-5475-95f4-659c7ded3796/9f6ab849-1a75-4c33-8057-29ac8ff54a8c/522mlnKg7OQVv95fwNzL-wyxP5Q.jpg",
-   "https://platform.cstatic-images.com/in/v2/71d2ddce-ce48-5475-95f4-659c7ded3796/9f6ab849-1a75-4c33-8057-29ac8ff54a8c/FFLFSY8v9yT4x9bLLZR7ZZ6gqhw.jpg"
   ]
  },
  {

@@ -153,6 +153,51 @@
   ]
  },
  {
+  "id": "MM-561651",
+  "year": 2023,
+  "make": "Lexus",
+  "model": "LX 600",
+  "trim": "Ultra Luxury",
+  "price": 115889,
+  "mileage": 14799,
+  "engine": "3.4L twin-turbo V6",
+  "drivetrain": "Four-wheel drive",
+  "transmission": "10-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "interior": "Sunflare orange",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/04da4d39-dffa-5dc1-a451-a18e163532e7/e0e87390-34e1-4b23-aeb7-56bc1a721a38/4J0cValOpUmTRKx2bRkHdKwnp2g.jpg",
+   "https://platform.cstatic-images.com/in/v2/04da4d39-dffa-5dc1-a451-a18e163532e7/e0e87390-34e1-4b23-aeb7-56bc1a721a38/oRQmKFaSh8UyOAtMLBNm8HTZwBA.jpg",
+   "https://platform.cstatic-images.com/in/v2/04da4d39-dffa-5dc1-a451-a18e163532e7/e0e87390-34e1-4b23-aeb7-56bc1a721a38/AZd9vJkoKFKI0kqSVd3H2dTjsNs.jpg",
+   "https://platform.cstatic-images.com/in/v2/04da4d39-dffa-5dc1-a451-a18e163532e7/e0e87390-34e1-4b23-aeb7-56bc1a721a38/nlxbA_ecf1VsOmfX3uLBmcfJ5Uc.jpg",
+   "https://platform.cstatic-images.com/in/v2/04da4d39-dffa-5dc1-a451-a18e163532e7/e0e87390-34e1-4b23-aeb7-56bc1a721a38/LkyHdojbokdhTjEvRb6YpYrbiqs.jpg"
+  ]
+ },
+ {
+  "id": "MM-093E31",
+  "year": 2023,
+  "make": "Lexus",
+  "model": "LX 600",
+  "trim": "F SPORT Handling",
+  "price": 89966,
+  "mileage": 23010,
+  "engine": "3.4L twin-turbo V6",
+  "drivetrain": "Four-wheel drive",
+  "transmission": "10-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Silver",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/04da4d39-dffa-5dc1-a451-a18e163532e7/71ebd0a4-5f8e-45cb-b784-67ecc4a8850f/8yMQXGrbiRk47v64p8degu0qK6A.jpg",
+   "https://platform.cstatic-images.com/in/v2/04da4d39-dffa-5dc1-a451-a18e163532e7/71ebd0a4-5f8e-45cb-b784-67ecc4a8850f/o17Rn--8y9BoKoCGfwyaxgz2Cco.jpg",
+   "https://platform.cstatic-images.com/in/v2/04da4d39-dffa-5dc1-a451-a18e163532e7/71ebd0a4-5f8e-45cb-b784-67ecc4a8850f/LrUm9E0SqCNaxyvKxKXrWd-_s_4.jpg",
+   "https://platform.cstatic-images.com/in/v2/04da4d39-dffa-5dc1-a451-a18e163532e7/71ebd0a4-5f8e-45cb-b784-67ecc4a8850f/XShYsnbInt1arWNwk-Z-RpRMyfc.jpg",
+   "https://platform.cstatic-images.com/in/v2/04da4d39-dffa-5dc1-a451-a18e163532e7/71ebd0a4-5f8e-45cb-b784-67ecc4a8850f/hmAwIxv9QNoUyfXO--Cm_SbFbJU.jpg"
+  ]
+ },
+ {
   "id": "MM-5B1BBF",
   "year": 2022,
   "make": "BMW",
@@ -592,68 +637,24 @@
   ]
  },
  {
-  "id": "MM-905CCF",
-  "year": 2023,
-  "make": "Toyota",
-  "model": "Tundra",
-  "trim": "Platinum",
-  "price": 51000,
-  "mileage": 26500,
-  "engine": "3.4L twin-turbo V6",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "10-speed automatic",
+  "id": "MM-8F5072",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "GLE 350",
+  "price": 58816,
+  "mileage": 5773,
+  "engine": "2.0L turbo 4-cylinder mild hybrid",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "9-speed automatic",
   "fuel": "Petrol",
   "exterior": "Silver",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/7b36495f-bd97-4d05-8755-b3be21c651fa/96890a59-f3df-4e84-a36c-89e4f3882d1e.JPEG",
-   "https://platform.cstatic-images.com/in/v2/p2p/7b36495f-bd97-4d05-8755-b3be21c651fa/5f86891e-c14c-493a-9b11-d0ddadfff768.JPEG",
-   "https://platform.cstatic-images.com/in/v2/p2p/7b36495f-bd97-4d05-8755-b3be21c651fa/b9f36385-830f-40f9-959b-374e901730bd.JPEG",
-   "https://platform.cstatic-images.com/in/v2/p2p/7b36495f-bd97-4d05-8755-b3be21c651fa/cc804716-7e94-4ef0-8107-cce301c37079.JPEG",
-   "https://platform.cstatic-images.com/in/v2/p2p/7b36495f-bd97-4d05-8755-b3be21c651fa/02a219a5-9d84-4e9e-9033-afcba147a9ad.JPEG"
-  ]
- },
- {
-  "id": "MM-32019F",
-  "year": 2025,
-  "make": "Ford",
-  "model": "F-150",
-  "trim": "Raptor",
-  "price": 79900,
-  "mileage": 1756,
-  "engine": "3.5L twin-turbo V6",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "10-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/7106814e-10d5-4a89-9097-b77e405f724c/d24e4532-aa77-4242-82c5-0ebdcd81b919.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/7106814e-10d5-4a89-9097-b77e405f724c/56e79ee3-43de-4569-9d3c-19443e2f508c.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/7106814e-10d5-4a89-9097-b77e405f724c/dc739bbd-6b1d-48c7-a045-0aa5068cd298.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/7106814e-10d5-4a89-9097-b77e405f724c/bacf2595-2cc0-4786-a4fc-d4009831058c.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/7106814e-10d5-4a89-9097-b77e405f724c/baf4c382-3d5a-444c-8df6-683a89128036.jpg"
-  ]
- },
- {
-  "id": "MM-592753",
-  "year": 2022,
-  "make": "Toyota",
-  "model": "Tacoma",
-  "trim": "TRD Pro",
-  "price": 33500,
-  "mileage": 45000,
-  "engine": "3.5L V6",
-  "drivetrain": "Four-wheel drive",
-  "fuel": "Petrol",
-  "exterior": "Green",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/93ab8af2-9fe3-4ba4-b5b5-4b61b437ddba/4605308c-732c-48b8-841e-c201130e88c0.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/93ab8af2-9fe3-4ba4-b5b5-4b61b437ddba/72a13d90-5f57-4316-9d3b-e68de20e640a.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/93ab8af2-9fe3-4ba4-b5b5-4b61b437ddba/12bbdaf9-f694-4455-84a7-48245f9fa147.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/93ab8af2-9fe3-4ba4-b5b5-4b61b437ddba/6fb9ef1a-b407-4ce8-ba35-4843d5e512e3.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/93ab8af2-9fe3-4ba4-b5b5-4b61b437ddba/87302a3a-d2f9-4554-83af-41cab624b923.jpeg"
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/58c2ad0c-0187-44c9-9027-d99a5800f400/RBOgwKy_p856IasMRK5JvSfpZYY.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/58c2ad0c-0187-44c9-9027-d99a5800f400/wspcxx4LkcwKXeERm5MoV2f-6bc.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/58c2ad0c-0187-44c9-9027-d99a5800f400/lyItsZR0sSgtKx9hRWrJOidxkKU.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/58c2ad0c-0187-44c9-9027-d99a5800f400/WVkNQ9vGqiv_37sHPVPiOhffgVg.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/58c2ad0c-0187-44c9-9027-d99a5800f400/mPPrSnHAG1mC24PZIexqntsbg9k.jpg"
   ]
  },
  {

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meter Motors</title>
+<script>try{history.scrollRestoration='manual'}catch(e){}</script>
 <meta name="description" content="Meter Motors sources, buys, ships, clears and delivers cars from the USA to your door in Nigeria. Purchase to door.">
 <meta property="og:title" content="Meter Motors · Cars from the USA to your door in Nigeria">
 <meta property="og:description" content="Sourcing, auction buying, shipping, customs clearance and home delivery. Purchase to door in 6 to 12 weeks.">
@@ -1342,6 +1343,10 @@ $('#callAgain').addEventListener('click', () => { cf.reset(); cf.elements.date.m
 
 /* routing */
 const views = [...document.querySelectorAll('[data-view]')].map(v => v.dataset.view);
+/* a refresh always starts at the top of the page */
+const reloaded = (() => { try { return performance.getEntriesByType('navigation')[0].type === 'reload'; } catch (_) { return false; } })();
+let firstShow = true;
+if (reloaded) addEventListener('load', () => window.scrollTo(0, 0));
 function show() {
   const raw = location.hash.slice(1);
   const id = ({services: 'how-it-works', faq: 'how-it-works', inspiration: 'showroom', 'schedule-a-call': 'contact', 'book-a-call': 'contact'})[raw] || raw;
@@ -1350,8 +1355,9 @@ function show() {
   document.querySelectorAll('nav a').forEach(a => a.getAttribute('href') === '#' + v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
   $('#nav').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded','false');
   window.scrollTo(0, 0);
-  if (raw === 'faq') requestAnimationFrame(() => $('#questions').scrollIntoView());
-  if (raw === 'schedule-a-call' || raw === 'book-a-call') requestAnimationFrame(() => $('#schedule').scrollIntoView());
+  const jump = !(firstShow && reloaded); firstShow = false;
+  if (jump && raw === 'faq') requestAnimationFrame(() => $('#questions').scrollIntoView());
+  if (jump && (raw === 'schedule-a-call' || raw === 'book-a-call')) requestAnimationFrame(() => $('#schedule').scrollIntoView());
   if (v === 'home') fillTicker();
   if (v === 'inventory') loadInv();
   requestAnimationFrame(tone);

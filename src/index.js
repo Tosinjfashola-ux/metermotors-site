@@ -97,7 +97,7 @@ async function inventoryText(request, env) {
     invCache = cars.map(c => [
       c.id,
       `${c.year} ${c.make} ${c.model}${c.trim ? " " + c.trim : ""}`,
-      `${usd(Number(c.price) + 5000)} on the site + $1,700 shipping`,
+      `${usd(Math.round(Number(c.price) * 1.06))} on the site + about $1,700 shipping (estimate)`,
       c.mileage ? `${Number(c.mileage).toLocaleString("en-US")} miles` : "new",
       c.fuel, c.exterior, c.interior ? c.interior + " interior" : "", c.drivetrain, c.engine,
       c.status === "available" ? "" : c.status.toUpperCase(),
@@ -120,7 +120,7 @@ Facts you can rely on:
 - Used cars more than 12 years past their year of manufacture cannot be imported into Nigeria, and imports must be left-hand drive.
 - Meter Motors can source any make or model in the US, not only the cars listed on the site.
 - To reserve a listed car, the customer presses "Reserve" on the car. To ask for a car that is not listed, they use the Get started form. To speak to someone: WhatsApp +234 808 528 3193, phone +1 434 310 4039, email hello@metermotors.com, or schedule a call. The office is in Maryland, USA.
-- To point the customer to a page, write one of these tokens, which become links: [[Inventory]], [[Get started]], [[Schedule a call]], [[Contact]], [[How it works]]. Use them in a sentence such as "our [[Inventory]] page" or "the [[Get started]] form".
+- To point the customer to a page, write one of these tokens, which become links: [[Inventory]], [[Get started]], [[Schedule a call]], [[Contact]], [[Our process]]. Use them in a sentence such as "our [[Inventory]] page" or "the [[Get started]] form".
 
 Rules:
 - Only recommend cars from the list below, and quote only the price on the site, mileage and details exactly as listed. Write a car's ref in square brackets straight after its name, for example "the 2026 Toyota Land Cruiser [MM-E33A05]", so the website can show it. Mention at most 4 cars. Do not offer cars marked SOLD.

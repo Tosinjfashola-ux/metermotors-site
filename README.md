@@ -35,7 +35,7 @@ Each car is one entry:
 }
 ```
 
-- `price` is the seller's listed price in US dollars. The site adds the $5,000 Meter Motors margin and shows shipping to Nigeria as $1,700 (both set in `INV` in `index.html`).
+- `price` is the seller's listed price in US dollars. The site shows the listed price plus 6% (rounded to the dollar) and an estimated $1,700 for shipping to Nigeria (both set in `INV` in `index.html`).
 - `status` is `available`, `reserved` or `sold`. Sold cars show "Find me one like this" instead of "Reserve this car".
 - The order of the list is the "Most relevant" order on the page (the default), so put the cars you most want people to see first.
 - "Reserve this car" opens a short panel with the car already filled in; the customer adds their name and number and the request is emailed as "Reservation MR-… from …".
@@ -46,7 +46,7 @@ Each car is one entry:
 
 A small "Chat with us" button sits in the bottom-right corner of every page. The panel opens only when a visitor clicks it, and the arrow button (or Esc) minimises it again; on phones it opens as a sheet from the bottom and the button shrinks to an icon.
 
-- The suggested questions (SUVs, budget, how it works, costs, timing, talk to a person) are answered instantly on the page from `inventory.json` and the FAQ.
+- The suggested questions (SUVs, budget, our process, costs, timing, talk to a person) are answered instantly on the page from `inventory.json` and the FAQ.
 - Typed questions go to `POST /api/chat`, which asks Workers AI (`ai` binding in `wrangler.jsonc`, model in `src/index.js`) using the site's facts and the current car list. If the AI is unavailable, the page falls back to its own answers.
 - Cars the assistant mentions appear as small cards with Photos and Reserve buttons.
 - "Talk to a person" offers WhatsApp and a short name-and-number form; it is emailed to the inbox as a "Chat enquiry" with the conversation attached.

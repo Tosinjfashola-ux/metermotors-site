@@ -383,6 +383,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:clamp(40px,7vw,112px);align-items:start}
 .side{position:sticky;top:112px}
 .stat{font:300 clamp(72px,9vw,120px)/.9 Inter,system-ui,sans-serif;letter-spacing:-.045em;margin:4px 0 20px}
+.stat .rg{display:inline-block;margin:0 .14em;font-weight:200;letter-spacing:0}
 .stat small{display:block;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-top:16px}
 .muted{color:var(--mute);max-width:40ch}
 @media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}.side{position:static}}
@@ -581,7 +582,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
   <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav id="nav" aria-label="Main">
    <a href="#home">Home</a>
-   <a href="#how-it-works">How it works</a>
+   <a href="#our-process">Our process</a>
    <a href="#showroom">Showroom</a>
    <a href="#inventory" data-inv-link hidden>Inventory</a>
    <a href="#contact">Contact</a>
@@ -601,7 +602,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
     
     <h1>Your next car, from the USA to your door.</h1>
     <p class="lede">Every make and model, sourced in the United States and delivered to you in Nigeria.</p>
-    <div class="actions"><a class="btn y arrow" href="#get-started">Start your request</a><a class="btn o" href="#how-it-works">How it works</a></div>
+    <div class="actions"><a class="btn y arrow" href="#get-started">Start your request</a><a class="btn o" href="#our-process">Our process</a></div>
    </div>
    <svg class="gauge" id="gauge" viewBox="0 0 520 430" role="img" aria-label="Gauge showing five steps, from sourcing to delivery, in 6 to 12 weeks"></svg>
   </div>
@@ -627,7 +628,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
  </div></div>
 
  <div class="band dark"><div class="wrap">
-  <div class="head"><div><h2>Purchase to door in five steps</h2></div><a class="more" href="#how-it-works">See the full process</a></div>
+  <div class="head"><div><h2>Purchase to door in five steps</h2></div><a class="more" href="#our-process">See the full process</a></div>
   <ol class="steps" id="stepsHome"></ol>
  </div></div>
 
@@ -642,15 +643,15 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
  </div></div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section data-view="how-it-works">
+<!-- OUR PROCESS -->
+<section data-view="our-process">
  <div class="band pagehead"><div class="wrap">
   <h1>Five steps, one team</h1>
  </div></div>
  <div class="band"><div class="wrap split">
   <div class="side">
    <span class="eyebrow">Typical timeline</span>
-   <div class="stat">6–12<small>weeks</small></div>
+   <div class="stat">6<span class="rg">–</span>12<small>weeks</small></div>
    <p class="muted">From purchase to delivery.</p>
    <div class="actions"><a class="btn n arrow" href="#get-started">Start your request</a></div>
   </div>
@@ -935,7 +936,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
    <a class="brand" href="#home" aria-label="Meter Motors home"><svg class="lockup" viewBox="0 -8.30 1389.93 121.00" aria-hidden="true"><use href="#lockup"/></svg></a>
    <p style="margin-top:12px;max-width:36ch">Purchase to door, from the USA to Nigeria.</p>
   </div>
-  <div><h4>Company</h4><ul><li><a href="#home">Home</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div><h4>Company</h4><ul><li><a href="#home">Home</a></li><li><a href="#our-process">Our process</a></li><li><a href="#contact">Contact</a></li></ul></div>
   <div><h4>Explore</h4><ul><li><a href="#showroom">Showroom</a></li><li data-inv-link hidden><a href="#inventory">Inventory</a></li><li><a href="#faq">FAQ</a></li><li><a href="#schedule-a-call">Schedule a call</a></li><li><a href="#get-started">Get started</a></li></ul></div>
   <div><h4>Get in touch</h4><ul id="footContact"></ul></div>
  </div>
@@ -1020,7 +1021,7 @@ function drawGauge() {
   });
   g += `<g class="needle"><polygon points="${cx},${cy - 2.6} ${cx + R - 38},${cy - .7} ${cx + R - 38},${cy + .7} ${cx},${cy + 2.6}" fill="#ffc72c"/><polygon points="${cx - 28},${cy - 1.6} ${cx},${cy - 2.6} ${cx},${cy + 2.6} ${cx - 28},${cy + 1.6}" fill="#ffc72c" opacity=".55"/></g>`
     + `<circle cx="${cx}" cy="${cy}" r="8" fill="#182744" stroke="#ffc72c" stroke-width="2"/>`
-    + `<text x="${cx}" y="${cy + 92}" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-weight="300" font-size="52" letter-spacing="-1.5">6–12</text>`
+    + `<text x="${cx}" y="${cy + 92}" text-anchor="middle" fill="#ffffff" font-family="Inter,system-ui,sans-serif" font-weight="300" font-size="52" letter-spacing="-1">6<tspan dx="9">–</tspan><tspan dx="9">12</tspan></text>`
     + `<text x="${cx}" y="${cy + 122}" text-anchor="middle" fill="rgba(255,255,255,.9)" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3">WEEKS, START TO FINISH</text>`;
   return g;
 }
@@ -1221,8 +1222,8 @@ document.addEventListener('click', e => {
   if (pause) v.pause(); else { vsrc(v); v.play().catch(() => {}); }
 });
 
-/* inventory: cars live in inventory.json; price shown = listed price + markup; shipping shown separately */
-const INV = { markup: 5000, shipping: 1700, file: 'inventory.json' };
+/* inventory: cars live in inventory.json; price shown = listed price + 6%; estimated shipping shown separately */
+const INV = { rate: 0.06, shipping: 1700, file: 'inventory.json' };
 let invCars = [], invLoaded = false;
 const usd = n => '$' + Math.round(n).toLocaleString('en-US');
 const thumb = src => /platform\.cstatic-images\.com\/in\//.test(src) ? src.replace('/in/v2/', '/large/in/v2/') : src;
@@ -1234,7 +1235,7 @@ function carHTML(c, i) {
   const gal = ph.map((src, k) => `<button type="button" data-car="${i}" data-k="${k}" aria-label="View ${esc(carTitle(c))}, photo ${k + 1}"><img src="${esc(k ? thumb(src) : src)}" alt="${esc(carTitle(c))}, photo ${k + 1}" loading="lazy" decoding="async">${k === 4 && extra > 0 ? `<span class="more-n">+${extra} PHOTOS</span>` : ''}</button>`).join('');
   const specs = [['Mileage', c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' mi' : ''], ['Engine', c.engine], ['Drivetrain', c.drivetrain], ['Transmission', c.transmission], ['Fuel', c.fuel], ['Exterior', c.exterior], ['Interior', c.interior], ['VIN', c.vin]]
     .filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(String(v))}</dd></div>`).join('');
-  const price = Number(c.price) + INV.markup;
+  const price = sitePrice(c);
   const wa = CONFIG.whatsapp ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(`Hello Meter Motors, I'm interested in the ${carTitle(c)}${c.trim ? ' ' + c.trim : ''} (ref ${c.id}) listed at ${usd(price)}.`)}` : '';
   return `<article class="car" id="car-${esc(c.id)}">
   <div class="car-gal">${gal}</div>
@@ -1244,8 +1245,7 @@ function carHTML(c, i) {
    <dl class="specs">${specs}</dl>
    <div class="price">
     <div class="main"><span>Price</span><b>${usd(price)}</b></div>
-    <div class="row2"><span>Shipping to Nigeria</span><strong>${usd(INV.shipping)}</strong></div>
-    <div class="row2"><span>Total before duty</span><strong>${usd(price + INV.shipping)}</strong></div>
+    <div class="row2"><span>Estimated shipping to Nigeria</span><strong>${usd(INV.shipping)}</strong></div>
    </div>
    <div class="car-act">${st === 'sold' ? `<button type="button" class="btn o" data-reserve="${i}" data-want="similar">Find me one like this</button>` : `<button type="button" class="btn n" data-reserve="${i}">Reserve this car</button>`}${wa ? `<a class="btn o" href="${wa}" rel="noopener" aria-label="Ask about this car on WhatsApp">WhatsApp</a>` : ''}</div>
   </div>
@@ -1259,7 +1259,7 @@ const bodyOf = c => /\b(F-150|F-250|Tundra|Tacoma|Silverado|Sierra|Ram|Ranger|Fr
 const driveOf = c => /four|4wd|all|awd|4matic|xdrive|quattro/i.test(c.drivetrain || '') ? '4WD / AWD' : /front/i.test(c.drivetrain || '') ? 'Front-wheel drive' : /rear/i.test(c.drivetrain || '') ? 'Rear-wheel drive' : '';
 const COLOURS = {Black: '#111', White: '#fff', Grey: '#7b8190', Silver: '#c9ced6', Blue: '#2c5aa0', Red: '#b3262e', Green: '#3f6b4a', Beige: '#d8c7a6', Gold: '#c9a54a', Brown: '#6b4a32', Orange: '#e07a1f', Yellow: '#f1c40f'};
 const colourOf = c => { const x = (c.exterior || '').toLowerCase(); return Object.keys(COLOURS).find(k => x.includes(k.toLowerCase()) || (k === 'Grey' && x.includes('gray'))) || ''; };
-const sitePrice = c => (Number(c.price) || 0) + INV.markup;
+const sitePrice = c => Math.round((Number(c.price) || 0) * (1 + INV.rate));
 const val = {make: c => c.make, model: c => c.model, body: bodyOf, fuel: c => c.fuel || '', drive: driveOf, colour: colourOf};
 function passes(c, skip) {
   for (const k of SETS) if (k !== skip && F[k].size && !F[k].has(val[k](c))) return false;
@@ -1386,8 +1386,8 @@ const fullName = c => `${carTitle(c)}${c.trim ? ' ' + c.trim : ''}`;
 function rsvMode() { const sim = rf.elements.want.value === 'similar'; $('#rsvSimilar').hidden = !sim; $('#rsvSubmit').textContent = sim ? 'Send my request' : 'Reserve this car'; $('#rsvTitle').textContent = sim ? 'This car, or similar ones' : 'Reserve this car'; }
 function openReserve(c, want) {
   rsvCar = c;
-  const price = Number(c.price) + INV.markup;
-  $('#rsvCar').innerHTML = `<img src="${esc(thumb(c.photos[0]))}" alt=""><div><b>${esc(fullName(c))}</b><span>${c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' miles' : ''}${c.exterior ? ' · ' + esc(c.exterior) : ''}${c.fuel ? ' · ' + esc(c.fuel) : ''}</span><span class="p"><strong>${usd(price)}</strong> + ${usd(INV.shipping)} shipping = <strong>${usd(price + INV.shipping)}</strong> before duty</span></div>`;
+  const price = sitePrice(c);
+  $('#rsvCar').innerHTML = `<img src="${esc(thumb(c.photos[0]))}" alt=""><div><b>${esc(fullName(c))}</b><span>${c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' miles' : ''}${c.exterior ? ' · ' + esc(c.exterior) : ''}${c.fuel ? ' · ' + esc(c.fuel) : ''}</span><span class="p"><strong>${usd(price)}</strong> · estimated shipping ${usd(INV.shipping)}</span></div>`;
   rf.reset();
   try { const saved = JSON.parse(localStorage.getItem(RSV_KEY) || '{}'); ['name', 'phone', 'email', 'city'].forEach(k => { if (saved[k]) rf.elements[k].value = saved[k]; }); } catch (_) {}
   rf.elements.want.value = want === 'similar' ? 'similar' : 'exact';
@@ -1411,12 +1411,12 @@ rf.addEventListener('submit', async e => {
   err.hidden = true;
   const sim = f.want.value === 'similar';
   const flex = [...rf.querySelectorAll('input[name=flex]:checked')].map(x => x.value);
-  const price = Number(c.price) + INV.markup;
+  const price = sitePrice(c);
   const ref = 'MR-' + Date.now().toString(36).slice(-6).toUpperCase();
   const lines = [
     sim ? 'REQUEST: this car, or similar options' : 'REQUEST: reserve this exact car',
     `Car: ${fullName(c)} (inventory ref ${c.id})`,
-    `Price on site: ${usd(price)} + ${usd(INV.shipping)} shipping = ${usd(price + INV.shipping)} before duty`,
+    `Price on site: ${usd(price)}, estimated shipping ${usd(INV.shipping)}`,
     c.mileage ? `Mileage: ${Number(c.mileage).toLocaleString('en-US')} mi` : null,
     sim && flex.length ? `Flexible on: ${flex.join(', ')}` : null,
     sim && f.budget.value.trim() ? `Budget up to: $${f.budget.value.trim().replace(/^\$/, '')}` : null,
@@ -1499,7 +1499,7 @@ let firstShow = true;
 if (reloaded) addEventListener('load', () => window.scrollTo(0, 0));
 function show() {
   const raw = location.hash.slice(1);
-  const id = ({services: 'how-it-works', faq: 'how-it-works', inspiration: 'showroom', 'schedule-a-call': 'contact', 'book-a-call': 'contact'})[raw] || raw;
+  const id = ({'how-it-works': 'our-process', services: 'our-process', faq: 'our-process', inspiration: 'showroom', 'schedule-a-call': 'contact', 'book-a-call': 'contact'})[raw] || raw;
   const v = views.includes(id) ? id : 'home';
   document.querySelectorAll('[data-view]').forEach(s => s.classList.toggle('on', s.dataset.view === v));
   document.querySelectorAll('nav a').forEach(a => a.getAttribute('href') === '#' + v ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
@@ -1594,12 +1594,12 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
     <form class="cb-form" autocomplete="off" novalidate><label class="vh" for="cbIn">Your message</label><input id="cbIn" maxlength="500" placeholder="Ask a question…" enterkeyhint="send"><button type="submit">Send</button></form>`;
   document.body.append(box, launch);
   const logEl = box.querySelector('.cb-log'), chipsEl = box.querySelector('.cb-chips'), form = box.querySelector('.cb-form'), input = box.querySelector('#cbIn');
-  const priceOf = c => Number(c.price) + INV.markup;
+  const priceOf = c => sitePrice(c);
   const byId = id => cars.find(c => c.id === id);
-  const PAGES = {'Get started': 'get-started', 'Inventory': 'inventory', 'Schedule a call': 'schedule-a-call', 'Contact': 'contact', 'How it works': 'how-it-works', 'FAQ': 'faq'};
+  const PAGES = {'Get started': 'get-started', 'Inventory': 'inventory', 'Schedule a call': 'schedule-a-call', 'Contact': 'contact', 'Our process': 'our-process', 'How it works': 'our-process', 'FAQ': 'faq'};
   const fmt = t => esc(t).replace(/\[\[([^\]]+)\]\]/g, (m, k) => PAGES[k] ? `<a href="#${PAGES[k]}">${esc(k)}</a>` : esc(k))
     .replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\n/g, '<br>');
-  const card = c => `<div class="cb-car"><img src="${esc(thumb(c.photos[0]))}" alt="" loading="lazy" decoding="async"><div><b>${esc(fullName(c))}</b><span>${usd(priceOf(c))} + ${usd(INV.shipping)} shipping${c.mileage ? ' · ' + Number(c.mileage).toLocaleString('en-US') + ' mi' : ' · New'}</span>${c.status === 'sold' ? '<span>Sold</span>' : `<span class="cb-acts"><button type="button" data-cb-photos="${esc(c.id)}">Photos</button><button type="button" data-cb-reserve="${esc(c.id)}">Reserve</button></span>`}</div></div>`;
+  const card = c => `<div class="cb-car"><img src="${esc(thumb(c.photos[0]))}" alt="" loading="lazy" decoding="async"><div><b>${esc(fullName(c))}</b><span>${usd(priceOf(c))} + est. ${usd(INV.shipping)} shipping${c.mileage ? ' · ' + Number(c.mileage).toLocaleString('en-US') + ' mi' : ' · New'}</span>${c.status === 'sold' ? '<span>Sold</span>' : `<span class="cb-acts"><button type="button" data-cb-photos="${esc(c.id)}">Photos</button><button type="button" data-cb-reserve="${esc(c.id)}">Reserve</button></span>`}</div></div>`;
   const leadForm = () => { let s = {}; try { s = JSON.parse(localStorage.getItem('mm_contact') || '{}'); } catch (_) {} return `<form class="cb-lead"><label class="vh" for="cbN">Your name</label><input id="cbN" name="n" placeholder="Your name" value="${esc(s.name || '')}" autocomplete="name"><label class="vh" for="cbP">WhatsApp or phone number</label><input id="cbP" name="p" placeholder="WhatsApp or phone number" inputmode="tel" value="${esc(s.phone || '')}" autocomplete="tel"><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Ask the team to message me</button></form>`; };
   const CHIPS = ['Show me SUVs', 'Cars under $40,000', 'How does it work?', 'What does it cost?', 'How long does it take?', 'Talk to a person'];
   function save() { log = log.slice(-40); ss.set(LOG, log); }
@@ -1644,7 +1644,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
     if (/\b(person|human|agent|someone|staff|team|whatsapp|call me|phone|speak|talk|contact|number)\b/.test(s)) return {r: 'bot', t: `Our team is happy to help. Message us on WhatsApp (${CONFIG.whatsappLabel}), call ${CONFIG.phones[0]}, or leave your name and number below and we’ll message you.`, lead: 'open'};
     const carHit = findCars(q); if (carHit) return carHit;
     if (/how long|weeks|timeline|how soon|when will|arrive|delivery time|take\b/.test(s)) return {r: 'bot', t: FAQ[0][1] + ' We keep you updated at every step.'};
-    if (/cost|price|duty|duties|customs|fee|charge|how much|shipping|clearing|clearance|tariff/.test(s)) return {r: 'bot', t: `Each car on our [[Inventory]] page shows its price plus ${usd(INV.shipping)} shipping to Nigeria. Nigerian import duty, levies and clearance depend on the car, and we take you through the full cost before anything is bought. Fully electric cars are currently exempt from import duty and VAT.`};
+    if (/cost|price|duty|duties|customs|fee|charge|how much|shipping|clearing|clearance|tariff/.test(s)) return {r: 'bot', t: `Each car on our [[Inventory]] page shows its price and an estimated ${usd(INV.shipping)} for shipping to Nigeria. Nigerian import duty, levies and clearance depend on the car, and we take you through the full cost before anything is bought. Fully electric cars are currently exempt from import duty and VAT.`};
     if (/how (does|do|it)|process|work|steps|procedure|start|begin/.test(s)) return {r: 'bot', t: 'We handle everything from purchase to door: we find the car in the US, buy it at auction or from a dealer or private seller, ship it to Nigeria, clear customs and deliver it to your door. To begin, reserve a car on our [[Inventory]] page or tell us what you want on the [[Get started]] form.'};
     if (/(old|age|year).*(import|allowed|limit)|right[- ]hand|left[- ]hand/.test(s)) return {r: 'bot', t: FAQ[7][1]};
     if (/electric|\bevs?\b/.test(s)) return {r: 'bot', t: FAQ[8][1]};

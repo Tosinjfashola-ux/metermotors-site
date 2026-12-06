@@ -184,14 +184,67 @@ textarea{min-height:120px;resize:vertical}
 @media(max-width:560px){.rsv-want{grid-template-columns:minmax(0,1fr)}.rsv-car{grid-template-columns:96px minmax(0,1fr)}.rsv-car img{width:96px;height:72px}}
 /* inventory */
 [data-inv-link][hidden]{display:none!important}
-.inv-bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px}
-.inv-chips{display:flex;flex-wrap:wrap;gap:8px}
-.inv-chips button{min-height:42px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:500 14px Inter,system-ui,sans-serif;cursor:pointer}
-.inv-chips button[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.inv-layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:32px;align-items:start}
+.inv-filters{position:sticky;top:96px;max-height:calc(100vh - 116px);display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden}
+.if-head{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--line)}
+.if-head h2{margin:0;font:700 16px Inter,system-ui,sans-serif;letter-spacing:0;color:var(--ink);flex:1}
+.if-clear{background:none;border:0;padding:6px 0;color:var(--blue-ink);font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
+.if-close{display:none;width:40px;height:40px;border:0;background:none;color:var(--ink);cursor:pointer;margin-right:-8px}
+.if-close svg,.if-open svg,.inv-q svg,.if-x svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.if-body{overflow-y:auto;overscroll-behavior:contain}
+.if-g{border-bottom:1px solid var(--line)}.if-g:last-child{border-bottom:0}
+.if-g>summary{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;font:600 14px Inter,system-ui,sans-serif;color:var(--ink);cursor:pointer;list-style:none}
+.if-g>summary::-webkit-details-marker{display:none}
+.if-g>summary::after{content:"";width:8px;height:8px;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 4px 0 0;transition:transform .2s}
+.if-g[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+.if-g>summary small{margin-left:auto;margin-right:12px;font:600 11px Inter,system-ui,sans-serif;color:#0b1e40;background:var(--yellow);border-radius:99px;padding:2px 7px}
+.if-opts{display:grid;gap:2px;padding:0 18px 14px}
+.if-opt{display:flex;align-items:center;gap:10px;min-height:34px;font-size:14px;color:var(--ink);cursor:pointer}
+.if-opt input{width:18px;height:18px;min-height:0;margin:0;padding:0;accent-color:#182744;flex:none}
+.if-opt .n{margin-left:auto;font-size:12px;color:var(--mute)}
+.if-opt.zero{opacity:.4}
+.if-more{justify-self:start;background:none;border:0;padding:6px 0;color:var(--blue-ink);font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
+.if-hint{margin:0;font-size:13px;color:var(--mute)}
+.if-range{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 18px 16px}
+.if-range label{display:grid;gap:4px;font-size:12px;color:var(--mute)}
+.if-range select{min-height:42px;padding:8px 10px;font-size:14px;border-radius:8px}
+.if-sw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:0 18px 16px}
+.if-sw label{display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 4px;border:1px solid var(--line);border-radius:10px;font-size:12px;color:var(--ink);cursor:pointer;text-align:center}
+.if-sw label i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+.if-sw label span{color:var(--mute);font-size:11px}
+.if-sw input{position:absolute;opacity:0;pointer-events:none}
+.if-sw label:has(input:checked){border-color:#182744;box-shadow:0 0 0 1px #182744}
+.if-sw label:has(input:focus-visible){outline:2px solid var(--blue-ink);outline-offset:2px}
+.if-sw label.zero{opacity:.4}
+.if-foot{display:none;padding:12px 18px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.if-foot .btn{width:100%}
+.inv-top{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:12px}
+.inv-q{position:relative;flex:1 1 260px;display:block}
+.inv-q svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--mute);pointer-events:none}
+.inv-q input{min-height:46px;padding-left:44px;border-radius:10px}
+.if-open{display:none;align-items:center;gap:8px;min-height:46px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:600 14px Inter,system-ui,sans-serif;cursor:pointer}
+.if-n{min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:#182744;color:#fff;font-size:12px;line-height:20px;text-align:center}
 .inv-sort{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute)}
-.inv-sort select{min-height:42px;width:auto;padding:8px 12px}
-.inv-count{font-size:14px;color:var(--mute);margin:0 0 22px}
-.inv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:28px}
+.inv-sort select{min-height:46px;width:auto;padding:8px 12px;border-radius:10px}
+.inv-active{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.inv-active:empty{display:none}
+.if-x{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 8px 0 12px;border:1px solid var(--line);border-radius:99px;background:light-dark(#f3f5f8,#1b2436);color:var(--ink);font:500 13px Inter,system-ui,sans-serif;cursor:pointer}
+.if-x svg{width:14px;height:14px}
+.if-x.all{background:none;border-color:transparent;color:var(--blue-ink);font-weight:600;padding:0 6px}
+.inv-count{font-size:14px;color:var(--mute);margin:8px 0 18px}
+.inv-none{padding:48px 0;text-align:center}.inv-none h3{margin:0 0 8px}.inv-none p{color:var(--mute);margin:0 auto 20px;max-width:46ch}.inv-none .cta-btns{justify-content:center}
+@media(max-width:1000px){
+ .inv-layout{grid-template-columns:minmax(0,1fr)}
+ .inv-filters{display:none;position:fixed;inset:0;top:0;z-index:70;max-height:none;border:0;border-radius:0}
+ .inv-filters.open{display:flex}
+ .if-body{flex:1}
+ .if-close,.if-foot{display:block}
+ .if-open{display:inline-flex}
+ .inv-sort{margin-left:auto}
+}
+@media(max-width:560px){.inv-q{flex-basis:100%}.inv-sort span{display:none}}
+.inv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px}
 .car{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .car-gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:4px;background:var(--soft)}
 .car-gal button{position:relative;display:block;padding:0;border:0;background:var(--line);cursor:zoom-in;overflow:hidden;aspect-ratio:4/3;border-radius:3px}
@@ -279,16 +332,14 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 @media(max-width:1020px){header.ondark nav{background:var(--deep);border-bottom-color:rgba(255,255,255,.08)}header.ondark nav a{border-bottom-color:rgba(255,255,255,.1)}}
 .hero-band,.pagehead{isolation:isolate}
 .hero-band::before{z-index:-1}
-.pagehead{position:relative;overflow:hidden;padding-top:clamp(64px,9vw,128px);padding-bottom:clamp(56px,7vw,96px)}
-.pagehead::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 90% at 85% 25%,rgba(55,100,175,.28),transparent 70%);pointer-events:none}
-.pagehead::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.06;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .7 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.pagehead .mark{position:absolute;right:max(5vw,20px);top:50%;height:155%;width:auto;transform:translateY(-50%) skewX(-4deg);fill:#fff;opacity:.045;z-index:-1;pointer-events:none}
-.pagehead h1{color:#fff;max-width:18ch}
+.pagehead{position:relative;padding-top:clamp(36px,4.5vw,60px);padding-bottom:0}
+.pagehead h1{color:var(--ink);max-width:24ch;font-size:clamp(30px,3.6vw,46px);line-height:1.1}
+.pagehead h1::before{content:"";display:block;width:36px;height:4px;border-radius:2px;background:var(--yellow);margin-bottom:16px}
 .dark .meta{color:#9fb0cc}
 .dark .lede a{color:#fff}
 .dark .draft{border-color:rgba(255,255,255,.25);color:#b9c4d9}
 .legal h3:first-child{margin-top:0}
-.pagehead + .band{padding-top:clamp(48px,6vw,80px)}
+.pagehead + .band{padding-top:clamp(24px,3vw,40px)}
 .ticker{display:flex;align-items:center;gap:40px;padding:22px max(var(--gut),calc((100% - var(--maxw)) / 2));border-bottom:1px solid var(--line)}
 .ticker .eyebrow{margin:0;flex:none;color:var(--mute)}
 .tmask{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
@@ -593,7 +644,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
 
 <!-- HOW IT WORKS -->
 <section data-view="how-it-works">
- <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+ <div class="band pagehead"><div class="wrap">
   <h1>Five steps, one team</h1>
  </div></div>
  <div class="band"><div class="wrap split">
@@ -630,7 +681,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
 
 <!-- SHOWROOM -->
 <section data-view="showroom">
- <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+ <div class="band pagehead"><div class="wrap">
   <h1>Find the car that fits your life</h1>
  </div></div>
  <div class="band"><div class="wrap">
@@ -647,7 +698,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
 
 <!-- CONTACT -->
 <section data-view="contact">
- <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+ <div class="band pagehead"><div class="wrap">
   <h1>Speak with our team</h1>
  </div></div>
  <div class="band contact-band"><div class="wrap">
@@ -706,16 +757,28 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
 
 <!-- INVENTORY -->
 <section data-view="inventory">
- <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+ <div class="band pagehead"><div class="wrap">
   <h1>Available inventory</h1>
  </div></div>
  <div class="band"><div class="wrap">
-  <div class="inv-bar" id="invBar" hidden>
-   <div class="inv-chips" id="invChips" role="group" aria-label="Filter by make"></div>
-   <label class="inv-sort">Sort by<select id="invSort"><option value="featured">Most relevant</option><option value="new">Newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="miles">Lowest mileage</option></select></label>
+  <div class="inv-layout" id="invBar" hidden>
+  <aside class="inv-filters" id="invFilters" aria-label="Filters">
+   <div class="if-head"><h2>Filters</h2><button type="button" class="if-clear" id="ifClear" hidden>Clear all</button><button type="button" class="if-close" id="ifClose" aria-label="Close filters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+   <div class="if-body" id="ifBody"></div>
+   <div class="if-foot"><button type="button" class="btn n" id="ifApply">Show cars</button></div>
+  </aside>
+  <div class="inv-main">
+   <div class="inv-top">
+    <label class="inv-q"><span class="sr">Search</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="invQ" placeholder="Search make or model" autocomplete="off"></label>
+    <button type="button" class="if-open" id="ifOpen" aria-controls="invFilters" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filters<span class="if-n" id="ifN" hidden></span></button>
+    <label class="inv-sort">Sort by<select id="invSort"><option value="featured">Most relevant</option><option value="new">Newest first</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="miles">Lowest mileage</option></select></label>
+   </div>
+   <div class="inv-active" id="invActive"></div>
+   <p class="inv-count" id="invCount" aria-live="polite"></p>
+   <div class="inv-grid" id="invGrid"></div>
+   <div class="inv-none" id="invNone" hidden><h3>No cars match these filters</h3><p>Try removing a filter, or tell us the car you want and we’ll find it for you.</p><div class="cta-btns"><button type="button" class="btn o" id="ifReset">Clear filters</button><a class="btn n arrow" href="#get-started">Start your request</a></div></div>
   </div>
-  <p class="inv-count" id="invCount" aria-live="polite"></p>
-  <div class="inv-grid" id="invGrid"></div>
+  </div>
   <div class="inv-empty" id="invEmpty" hidden>
    <h2>New arrivals are on the way</h2>
    <p class="lede">We’re adding vehicles to our inventory. In the meantime, tell us the car you’re looking for and we’ll source it for you.</p>
@@ -727,7 +790,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
 
 <!-- GET STARTED -->
 <section data-view="get-started">
- <div class="band dark pagehead" id="formIntro"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+ <div class="band pagehead" id="formIntro"><div class="wrap">
   <h1>Tell us about your car</h1>
  </div></div>
  <div class="band"><div class="wrap">
@@ -787,7 +850,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
 
 <!-- PRIVACY -->
 <section data-view="privacy">
- <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+ <div class="band pagehead"><div class="wrap">
   <h1>Privacy policy</h1>
   <span class="draft">Draft: subject to legal review</span>
  </div></div>
@@ -803,7 +866,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
 
 <!-- TERMS -->
 <section data-view="terms">
- <div class="band dark pagehead"><svg class="mark" viewBox="0 0 93.33 100.9" aria-hidden="true"><use href="#logo"/></svg><div class="wrap">
+ <div class="band pagehead"><div class="wrap">
   <h1>Website terms</h1>
   <span class="draft">Draft: subject to legal review</span>
  </div></div>
@@ -1160,7 +1223,7 @@ document.addEventListener('click', e => {
 
 /* inventory: cars live in inventory.json; price shown = listed price + markup; shipping shown separately */
 const INV = { markup: 5000, shipping: 1700, file: 'inventory.json' };
-let invCars = [], invMake = 'All', invLoaded = false;
+let invCars = [], invLoaded = false;
 const usd = n => '$' + Math.round(n).toLocaleString('en-US');
 const thumb = src => /platform\.cstatic-images\.com\/in\//.test(src) ? src.replace('/in/v2/', '/large/in/v2/') : src;
 function carTitle(c) { return `${c.year} ${c.make} ${c.model}`; }
@@ -1188,21 +1251,89 @@ function carHTML(c, i) {
   </div>
  </article>`;
 }
+/* inventory filters */
+const F = {q: '', make: new Set(), model: new Set(), body: new Set(), fuel: new Set(), drive: new Set(), colour: new Set(), pmin: '', pmax: '', ymin: '', ymax: '', miles: ''};
+const SETS = ['make', 'model', 'body', 'fuel', 'drive', 'colour'];
+const bodyOf = c => /\b(F-150|F-250|Tundra|Tacoma|Silverado|Sierra|Ram|Ranger|Frontier|Gladiator|Cybertruck|Maverick|Ridgeline|Titan)\b/i.test(c.model) ? 'Pickup truck'
+  : /\b(Camry|Accord|Civic|Corolla|Avalon|ES|IS|LS|GS|Model 3|Model S|S-Class|E-Class|C-Class|CLA|CT4|CT5|A4|A6|A8|3 Series|5 Series|7 Series|i4|i5|i7|Taycan|Panamera|Malibu|Sonata|K5|Charger|Mustang|Corvette|911)\b/.test(c.model) ? 'Saloon' : 'SUV';
+const driveOf = c => /four|4wd|all|awd|4matic|xdrive|quattro/i.test(c.drivetrain || '') ? '4WD / AWD' : /front/i.test(c.drivetrain || '') ? 'Front-wheel drive' : /rear/i.test(c.drivetrain || '') ? 'Rear-wheel drive' : '';
+const COLOURS = {Black: '#111', White: '#fff', Grey: '#7b8190', Silver: '#c9ced6', Blue: '#2c5aa0', Red: '#b3262e', Green: '#3f6b4a', Beige: '#d8c7a6', Gold: '#c9a54a', Brown: '#6b4a32', Orange: '#e07a1f', Yellow: '#f1c40f'};
+const colourOf = c => { const x = (c.exterior || '').toLowerCase(); return Object.keys(COLOURS).find(k => x.includes(k.toLowerCase()) || (k === 'Grey' && x.includes('gray'))) || ''; };
+const sitePrice = c => (Number(c.price) || 0) + INV.markup;
+const val = {make: c => c.make, model: c => c.model, body: bodyOf, fuel: c => c.fuel || '', drive: driveOf, colour: colourOf};
+function passes(c, skip) {
+  for (const k of SETS) if (k !== skip && F[k].size && !F[k].has(val[k](c))) return false;
+  if (skip !== 'price') { if (F.pmin && sitePrice(c) < +F.pmin) return false; if (F.pmax && sitePrice(c) > +F.pmax) return false; }
+  if (skip !== 'year') { if (F.ymin && +c.year < +F.ymin) return false; if (F.ymax && +c.year > +F.ymax) return false; }
+  if (skip !== 'miles' && F.miles && (+c.mileage || 0) > +F.miles) return false;
+  if (F.q) { const hay = `${c.year} ${c.make} ${c.model} ${c.trim || ''} ${c.exterior || ''} ${c.fuel || ''}`.toLowerCase(); if (!F.q.toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w))) return false; }
+  return true;
+}
+const activeCount = () => SETS.reduce((n, k) => n + F[k].size, 0) + ['pmin', 'pmax', 'ymin', 'ymax', 'miles'].filter(k => F[k]).length;
+const PRICES = [30000, 40000, 50000, 60000, 75000, 100000, 125000, 150000, 200000];
+const MILES = [[10000, 'Under 10,000 mi'], [25000, 'Under 25,000 mi'], [40000, 'Under 40,000 mi'], [60000, 'Under 60,000 mi']];
+const openGroups = new Set(['make', 'price', 'body']);
+let showAllModels = false;
+function optList(k, values, label = v => v) {
+  const counts = {}; invCars.forEach(c => { if (passes(c, k)) { const v = val[k](c); counts[v] = (counts[v] || 0) + 1; } });
+  return values.map(v => `<label class="if-opt${counts[v] ? '' : ' zero'}"><input type="checkbox" data-f="${k}" value="${esc(v)}"${F[k].has(v) ? ' checked' : ''}><span>${esc(label(v))}</span><span class="n">${counts[v] || 0}</span></label>`).join('');
+}
+function group(k, title, inner) {
+  const n = k === 'price' ? (F.pmin || F.pmax ? 1 : 0) : k === 'year' ? (F.ymin || F.ymax ? 1 : 0) : k === 'miles' ? (F.miles ? 1 : 0) : F[k].size;
+  return `<details class="if-g" data-g="${k}"${openGroups.has(k) || n ? ' open' : ''}><summary>${title}${n ? `<small>${n}</small>` : ''}</summary>${inner}</details>`;
+}
+function sel(k, opts, any) { return `<select data-f="${k}"><option value="">${any}</option>${opts.map(([v, t]) => `<option value="${v}"${String(F[k]) === String(v) ? ' selected' : ''}>${t}</option>`).join('')}</select>`; }
+function renderFilters() {
+  const uniq = f => [...new Set(invCars.map(f).filter(Boolean))];
+  const makes = uniq(c => c.make).sort();
+  const models = uniq(c => (F.make.size && !F.make.has(c.make)) ? '' : c.model).sort();
+  const years = uniq(c => +c.year).sort((a, b) => a - b);
+  const short = !F.make.size && !showAllModels && models.length > 8;
+  const modelHTML = (short ? optList('model', models.filter(m => F.model.has(m)).concat(models.filter(m => !F.model.has(m))).slice(0, 8)) : optList('model', models))
+    + (models.length > 8 && !F.make.size ? `<button type="button" class="if-more" data-more>${showAllModels ? 'Show fewer' : `Show all ${models.length} models`}</button>` : '');
+  const colours = Object.keys(COLOURS).filter(k => invCars.some(c => colourOf(c) === k));
+  const ccount = {}; invCars.forEach(c => { if (passes(c, 'colour')) { const v = colourOf(c); ccount[v] = (ccount[v] || 0) + 1; } });
+  $('#ifBody').innerHTML =
+    group('make', 'Make', `<div class="if-opts">${optList('make', makes)}</div>`) +
+    group('model', 'Model', `<div class="if-opts">${modelHTML}</div>`) +
+    group('body', 'Body style', `<div class="if-opts">${optList('body', ['SUV', 'Saloon', 'Pickup truck'].filter(b => invCars.some(c => bodyOf(c) === b)))}</div>`) +
+    group('price', 'Price', `<div class="if-range"><label>Min${sel('pmin', PRICES.map(v => [v, usd(v)]), 'No min')}</label><label>Max${sel('pmax', PRICES.map(v => [v, usd(v)]), 'No max')}</label></div>`) +
+    group('year', 'Year', `<div class="if-range"><label>From${sel('ymin', years.map(y => [y, y]), 'Any')}</label><label>To${sel('ymax', years.map(y => [y, y]), 'Any')}</label></div>`) +
+    group('miles', 'Mileage', `<div class="if-range" style="grid-template-columns:1fr">${sel('miles', MILES, 'Any mileage')}</div>`) +
+    group('fuel', 'Fuel type', `<div class="if-opts">${optList('fuel', ['Petrol', 'Hybrid', 'Plug-in hybrid', 'Electric', 'Diesel'].filter(f => invCars.some(c => c.fuel === f)))}</div>`) +
+    group('drive', 'Drivetrain', `<div class="if-opts">${optList('drive', ['4WD / AWD', 'Front-wheel drive', 'Rear-wheel drive'].filter(d => invCars.some(c => driveOf(c) === d)))}</div>`) +
+    group('colour', 'Colour', `<div class="if-sw">${colours.map(k => `<label class="${ccount[k] ? '' : 'zero'}"><input type="checkbox" data-f="colour" value="${k}"${F.colour.has(k) ? ' checked' : ''}><i style="background:${COLOURS[k]}"></i>${k}<span>${ccount[k] || 0}</span></label>`).join('')}</div>`);
+}
+function renderActive() {
+  const chips = [];
+  SETS.forEach(k => F[k].forEach(v => chips.push([k, v, v])));
+  if (F.pmin || F.pmax) chips.push(['price', '', F.pmin && F.pmax ? `${usd(F.pmin)} to ${usd(F.pmax)}` : F.pmin ? `From ${usd(F.pmin)}` : `Up to ${usd(F.pmax)}`]);
+  if (F.ymin || F.ymax) chips.push(['year', '', F.ymin && F.ymax ? `${F.ymin} to ${F.ymax}` : F.ymin ? `${F.ymin} or newer` : `${F.ymax} or older`]);
+  if (F.miles) chips.push(['miles', '', MILES.find(m => String(m[0]) === String(F.miles))[1]]);
+  const x = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  $('#invActive').innerHTML = chips.map(([k, v, t]) => `<button type="button" class="if-x" data-rm="${k}" data-v="${esc(v)}" aria-label="Remove ${esc(t)}">${esc(t)}${x}</button>`).join('') + (chips.length > 1 ? '<button type="button" class="if-x all" data-rm="all">Clear all</button>' : '');
+  const n = activeCount();
+  $('#ifN').hidden = !n; $('#ifN').textContent = n; $('#ifClear').hidden = !n;
+}
 function renderInv() {
   const sort = $('#invSort').value;
-  let list = invCars.map((c, i) => [c, i]).filter(([c]) => invMake === 'All' || c.make === invMake);
-  const val = c => Number(c.price) || 0;
-  if (sort === 'low') list.sort((a, b) => val(a[0]) - val(b[0]));
-  else if (sort === 'high') list.sort((a, b) => val(b[0]) - val(a[0]));
+  let list = invCars.map((c, i) => [c, i]).filter(([c]) => passes(c));
+  const pv = c => Number(c.price) || 0;
+  if (sort === 'low') list.sort((a, b) => pv(a[0]) - pv(b[0]));
+  else if (sort === 'high') list.sort((a, b) => pv(b[0]) - pv(a[0]));
   else if (sort === 'miles') list.sort((a, b) => (+a[0].mileage || 0) - (+b[0].mileage || 0));
   else if (sort === 'new') list.sort((a, b) => (b[0].year - a[0].year) || (a[1] - b[1]));
   else list.sort((a, b) => a[1] - b[1]);
   const rank = c => ({available: 0, reserved: 1, sold: 2})[c.status || 'available'] ?? 0;
   list.sort((a, b) => rank(a[0]) - rank(b[0]));
   $('#invGrid').innerHTML = list.map(([c, i]) => carHTML(c, i)).join('');
-  const avail = list.filter(([c]) => (c.status || 'available') === 'available').length;
-  $('#invCount').textContent = list.length ? `${list.length} vehicle${list.length === 1 ? '' : 's'}${invMake === 'All' ? '' : ' from ' + invMake}` : '';
+  $('#invNone').hidden = list.length > 0;
+  $('#invCount').textContent = list.length ? `${list.length} of ${invCars.length} vehicles` : '';
+  $('#ifApply').textContent = list.length ? `Show ${list.length} vehicle${list.length === 1 ? '' : 's'}` : 'No matches';
+  renderActive();
 }
+function refresh() { renderFilters(); renderInv(); }
+function clearAll() { SETS.forEach(k => F[k].clear()); ['pmin', 'pmax', 'ymin', 'ymax', 'miles'].forEach(k => F[k] = ''); F.q = ''; $('#invQ').value = ''; refresh(); }
 const invValid = c => c && c.year && c.make && c.model && Number(c.price) > 0 && (c.photos || []).length;
 const invReady = fetch(INV.file, {cache: 'no-cache'}).then(r => r.ok ? r.json() : []).catch(() => [])
   .then(d => (Array.isArray(d) ? d : []).filter(invValid));
@@ -1213,13 +1344,32 @@ async function loadInv() {
   const has = invCars.length > 0;
   $('#invBar').hidden = !has; $('#invEmpty').hidden = has;
   if (!has) { $('#invCount').textContent = ''; return; }
-  const makes = ['All', ...[...new Set(invCars.map(c => c.make))].sort()];
-  $('#invChips').innerHTML = makes.map(m => `<button type="button" aria-pressed="${m === invMake}" data-make="${esc(m)}">${esc(m)}</button>`).join('');
-  renderInv();
+  refresh();
 }
 /* WhatsApp links open the chat in a new tab (or the app on phones) without leaving the site */
 document.addEventListener('click', e => { const a = e.target.closest('a[href^="https://wa.me/"]'); if (a) { a.target = '_blank'; a.rel = 'noopener'; } }, true);
-$('#invChips').addEventListener('click', e => { const b = e.target.closest('[data-make]'); if (!b) return; invMake = b.dataset.make; document.querySelectorAll('#invChips button').forEach(x => x.setAttribute('aria-pressed', x === b)); renderInv(); });
+$('#ifBody').addEventListener('change', e => {
+  const t = e.target, k = t.dataset.f; if (!k) return;
+  if (SETS.includes(k)) { t.checked ? F[k].add(t.value) : F[k].delete(t.value); if (k === 'make') [...F.model].forEach(m => { if (!invCars.some(c => c.model === m && (!F.make.size || F.make.has(c.make)))) F.model.delete(m); }); }
+  else F[k] = t.value;
+  refresh();
+});
+$('#ifBody').addEventListener('click', e => { if (e.target.closest('[data-more]')) { showAllModels = !showAllModels; renderFilters(); } });
+$('#ifBody').addEventListener('toggle', e => { const g = e.target.closest && e.target.closest('[data-g]'); if (g) g.open ? openGroups.add(g.dataset.g) : openGroups.delete(g.dataset.g); }, true);
+$('#invActive').addEventListener('click', e => {
+  const b = e.target.closest('[data-rm]'); if (!b) return; const k = b.dataset.rm;
+  if (k === 'all') return clearAll();
+  if (SETS.includes(k)) F[k].delete(b.dataset.v); else if (k === 'price') F.pmin = F.pmax = ''; else if (k === 'year') F.ymin = F.ymax = ''; else F[k] = '';
+  refresh();
+});
+$('#ifClear').addEventListener('click', clearAll); $('#ifReset').addEventListener('click', clearAll);
+let qT; $('#invQ').addEventListener('input', e => { clearTimeout(qT); qT = setTimeout(() => { F.q = e.target.value.trim(); refresh(); }, 150); });
+const fp = $('#invFilters');
+function drawer(open) { if (open) document.body.appendChild(fp); else $('#invBar').prepend(fp); fp.classList.toggle('open', open); $('#ifOpen').setAttribute('aria-expanded', open); document.documentElement.style.overflow = open ? 'hidden' : ''; if (open) $('#ifClose').focus(); else $('#ifOpen').focus(); }
+$('#ifOpen').addEventListener('click', () => drawer(true));
+$('#ifClose').addEventListener('click', () => drawer(false));
+$('#ifApply').addEventListener('click', () => { drawer(false); $('#invCount').scrollIntoView({block: 'start'}); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && fp.classList.contains('open')) drawer(false); });
 $('#invSort').addEventListener('change', renderInv);
 $('#invGrid').addEventListener('click', e => {
   const g = e.target.closest('[data-car]');

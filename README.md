@@ -40,6 +40,7 @@ Each car is one entry:
 - The order of the list is the "Most relevant" order on the page (the default), so put the cars you most want people to see first.
 - "Reserve this car" opens a short panel with the car already filled in; the customer adds their name and number and the request is emailed as "Reservation MR-… from …".
 - Put photos in the order front, rear, side, interior, then any extras. The card shows five; the rest open in the photo viewer.
+- Photos can be cars.com image URLs or files in `public/media/cars/<ref>/` (used for cars Tosin sends from other sites, with dealer details already removed).
 - `vin` and `trim` are optional. A car without a year, make, model, price or photo is not shown.
 
 ## Chat assistant

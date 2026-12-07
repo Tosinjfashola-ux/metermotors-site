@@ -22,28 +22,6 @@
   ]
  },
  {
-  "id": "MM-842611",
-  "year": 2026,
-  "make": "Lexus",
-  "model": "TX 350",
-  "trim": "Luxury",
-  "price": 61000,
-  "mileage": 13839,
-  "engine": "2.4L turbo 4-cylinder",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/9272efa4-e52f-5a1b-841a-dbc8d4bdd36c/76d0139b-7a21-414c-8124-0cb1c4256590/o5OpFHlp7ZOZTMBNRLidK-xYqYc.jpg",
-   "https://platform.cstatic-images.com/in/v2/9272efa4-e52f-5a1b-841a-dbc8d4bdd36c/76d0139b-7a21-414c-8124-0cb1c4256590/oKnSmL5Fm2x3npV4ii6zkT19Qvo.jpg",
-   "https://platform.cstatic-images.com/in/v2/9272efa4-e52f-5a1b-841a-dbc8d4bdd36c/76d0139b-7a21-414c-8124-0cb1c4256590/D8tPijzSx_AgDuM1tXBkAcoS1yc.jpg",
-   "https://platform.cstatic-images.com/in/v2/9272efa4-e52f-5a1b-841a-dbc8d4bdd36c/76d0139b-7a21-414c-8124-0cb1c4256590/N6iiIwNO9ntbAmsPMY5ajfhx38Q.jpg",
-   "https://platform.cstatic-images.com/in/v2/9272efa4-e52f-5a1b-841a-dbc8d4bdd36c/76d0139b-7a21-414c-8124-0cb1c4256590/GAuXHnPUNCdv0KoGvs85CWQOKOc.jpg"
-  ]
- },
- {
   "id": "MM-7BCE78",
   "year": 2027,
   "make": "BMW",
@@ -106,28 +84,6 @@
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/aae50174-a847-45b3-9f22-a52f8ad43940/gCim_dKHU6_Ip_kLHKCmqYJ1LVg.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/aae50174-a847-45b3-9f22-a52f8ad43940/gN9zh6yNI_05TS8cQpIiVFh8mSw.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/aae50174-a847-45b3-9f22-a52f8ad43940/cWu3tu5nOEgpshnImw6-SJie008.jpg"
-  ]
- },
- {
-  "id": "MM-29D433",
-  "year": 2022,
-  "make": "Mercedes-Benz",
-  "model": "G-Class",
-  "trim": "AMG G 63",
-  "price": 154170,
-  "mileage": 30138,
-  "engine": "4.0L twin-turbo V8",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/e6900c37-ecd0-42c1-87f3-7824c0704562/9X_5rKtDL2ymBqKv7t6MD5o1fgo.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/e6900c37-ecd0-42c1-87f3-7824c0704562/2XHlRcAUj2SYbI9VeMR7K4sPgHo.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/e6900c37-ecd0-42c1-87f3-7824c0704562/c2eomhS_8YY8woprztOgGzZnB3k.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/e6900c37-ecd0-42c1-87f3-7824c0704562/q9mjMgD_MiiNwSj1I6PLeCraXEc.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/e6900c37-ecd0-42c1-87f3-7824c0704562/GyW3DEOQmkFnnREIWlCv4Pyo1Nk.jpg"
   ]
  },
  {

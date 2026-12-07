@@ -1231,6 +1231,10 @@ const INV = { rate: 0.06, shipping: 1700, file: 'inventory.json' };
 let invCars = [], invLoaded = false;
 const usd = n => '$' + Math.round(n).toLocaleString('en-US');
 const thumb = src => /platform\.cstatic-images\.com\/in\//.test(src) ? src.replace('/in/v2/', '/large/in/v2/') : src;
+/* A car whose listing has ended comes back from cars.com as a blank 310x207 image: hide that car rather than show empty photos. */
+const hideGone = im => { const b = im.closest && im.closest('[data-car]'); if (b && b.dataset.k === '0') { const card = b.closest('article'); if (card) card.hidden = true; } };
+document.addEventListener('load', e => { const im = e.target; if (im.tagName === 'IMG' && im.naturalWidth === 310 && im.naturalHeight === 207) hideGone(im); }, true);
+document.addEventListener('error', e => { if (e.target.tagName === 'IMG') hideGone(e.target); }, true);
 function carTitle(c) { return `${c.year} ${c.make} ${c.model}`; }
 function carHTML(c, i) {
   const st = c.status || 'available', label = {available: 'Available', reserved: 'Reserved', sold: 'Sold'}[st] || 'Available';

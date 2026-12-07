@@ -315,6 +315,9 @@ footer h4{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.16em;text-tra
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}
 footer .brand{color:#fff;--lm:var(--yellow);--lt:#fff}
 footer .brand svg.lockup{height:22px;width:253px}
+footer .social{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:8px 14px 8px 10px;border:1px solid #2c3a57;border-radius:999px;font-size:14px;color:#e9edf5}
+footer .social svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+footer .social:hover{border-color:var(--yellow)}
 .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 .legalrow{max-width:var(--maxw);margin:48px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}
 @media(max-width:760px){footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap>div:first-child{grid-column:1/-1}}
@@ -953,7 +956,7 @@ const CONFIG = {
   whatsappLabel: "+234 808 528 3193",
   email: "hello@metermotors.com",
   address: "Maryland, USA", // office address
-  instagram: "",       // handle without @
+  instagram: "metermotors",       // handle without @
   formEndpoint: "/api/request"  // the site's own Worker emails each request to the inbox
 };
 
@@ -1107,14 +1110,15 @@ const contactItems = [];   // [icon, label, value, link, description, action]  (
 CONFIG.phones.forEach(p => contactItems.push(['phone', 'Call our team', p, 'tel:' + p.replace(/[^+\d]/g,''), 'Speak directly with us about sourcing, pricing and timelines.', 'Call now']));
 if (CONFIG.whatsapp) contactItems.push(['chat', 'Message us on WhatsApp', CONFIG.whatsappLabel || '+' + CONFIG.whatsapp, 'https://wa.me/' + CONFIG.whatsapp, 'Send a message, or share photos and links of cars you like.', 'Start a chat']);
 if (CONFIG.email) contactItems.push(['mail', 'Email enquiries', CONFIG.email, 'mailto:' + CONFIG.email, 'For detailed requests, documents and quotations.', 'Send an email']);
-if (CONFIG.instagram) contactItems.push(['ig', 'Follow us', '@' + CONFIG.instagram, 'https://instagram.com/' + CONFIG.instagram, 'See the latest cars we have sourced.', 'View profile']);
+if (CONFIG.instagram) contactItems.push(['ig', 'Follow us', '@' + CONFIG.instagram, 'https://www.instagram.com/' + CONFIG.instagram + '/', 'See the latest cars we have sourced.', 'View profile']);
 if (CONFIG.address) contactItems.push(['pin', 'Our US base', CONFIG.address, '', 'Where our team sources and purchases vehicles for clients.', '']);
 const direct = CONFIG.phones.length || CONFIG.whatsapp || CONFIG.email;
 $('#contactCards').innerHTML = contactItems.map(([ic, k, v, h, d, go]) => {
   const inner = `<span class="ic">${IC[ic]}</span><span class="k">${esc(k)}</span><span class="v">${esc(v)}</span>${go ? `<span class="go">${esc(go)}</span>` : ''}`;
   return h ? `<a class="ccard" href="${esc(h)}"${h.startsWith('http') ? ' rel="noopener"' : ''}>${inner}</a>` : `<div class="ccard">${inner}</div>`;
 }).join('') + (direct ? '' : '<div class="ccard"><span class="k">Phone, WhatsApp and email</span><span class="v">Coming soon</span><p class="d">In the meantime, send us your request through the online form.</p></div>');
-$('#footContact').innerHTML = contactItems.map(([, , v, h]) => `<li>${h ? `<a href="${esc(h)}">${esc(v)}</a>` : esc(v)}</li>`).join('') + (direct ? '' : '<li><a href="#get-started">Online form</a></li>');
+if (CONFIG.instagram) $('footer .wrap > div:first-child').insertAdjacentHTML('beforeend', `<a class="social" href="https://www.instagram.com/${esc(CONFIG.instagram)}/" rel="noopener" aria-label="Meter Motors on Instagram">${IC.ig}<span>@${esc(CONFIG.instagram)}</span></a>`);
+$('#footContact').innerHTML = contactItems.filter(i => i[0] !== 'ig').map(([, , v, h]) => `<li>${h ? `<a href="${esc(h)}">${esc(v)}</a>` : esc(v)}</li>`).join('') + (direct ? '' : '<li><a href="#get-started">Online form</a></li>');
 
 /* form options */
 $('#f-state').innerHTML = '<option value="">Choose a state</option>' + STATES.map(s => `<option>${s}</option>`).join('');
@@ -1347,7 +1351,7 @@ async function loadInv() {
   refresh();
 }
 /* WhatsApp links open the chat in a new tab (or the app on phones) without leaving the site */
-document.addEventListener('click', e => { const a = e.target.closest('a[href^="https://wa.me/"]'); if (a) { a.target = '_blank'; a.rel = 'noopener'; } }, true);
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="https://wa.me/"], a[href^="https://www.instagram.com/"]'); if (a) { a.target = '_blank'; a.rel = 'noopener'; } }, true);
 $('#ifBody').addEventListener('change', e => {
   const t = e.target, k = t.dataset.f; if (!k) return;
   if (SETS.includes(k)) { t.checked ? F[k].add(t.value) : F[k].delete(t.value); if (k === 'make') [...F.model].forEach(m => { if (!invCars.some(c => c.model === m && (!F.make.size || F.make.has(c.make)))) F.model.delete(m); }); }

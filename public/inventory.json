@@ -758,8 +758,8 @@
   "make": "Toyota",
   "model": "Sequoia",
   "trim": "Limited",
-  "price": 60000,
-  "mileage": 49830,
+  "price": 58000,
+  "mileage": 49900,
   "engine": "3.4L twin-turbo V6 hybrid",
   "drivetrain": "Four-wheel drive",
   "transmission": "10-speed automatic",
@@ -949,28 +949,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/1e9c24d9-a348-4e64-bea8-92c98b18e35f/ef425cb7-27cf-4f7d-94f0-dc353e0a0755.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/1e9c24d9-a348-4e64-bea8-92c98b18e35f/8737b643-794d-4afe-b4b0-d19b264e552e.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/1e9c24d9-a348-4e64-bea8-92c98b18e35f/a9d2203e-a9fc-4a4c-bb21-80d2e0957409.jpeg"
-  ]
- },
- {
-  "id": "MM-9A8A7D",
-  "year": 2024,
-  "make": "Lexus",
-  "model": "RX 500h",
-  "trim": "F SPORT Performance",
-  "price": 54500,
-  "mileage": 36000,
-  "engine": "2.4L turbo 4-cylinder hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "6-speed automatic",
-  "fuel": "Hybrid",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/d5a20ae3-ae4a-446a-a9d3-03037b4e59c8/985e78d6-2034-4e01-a750-1f175b5ad2b4.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/d5a20ae3-ae4a-446a-a9d3-03037b4e59c8/b110809e-7b20-419a-9e49-deaa14e808f5.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/d5a20ae3-ae4a-446a-a9d3-03037b4e59c8/d13dc85e-4bd6-462f-8ff2-018cc623ffff.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/d5a20ae3-ae4a-446a-a9d3-03037b4e59c8/f4d7ece8-d462-4c54-a9bf-3ed2bf0b1527.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/d5a20ae3-ae4a-446a-a9d3-03037b4e59c8/f5064cee-fb37-47af-8066-32956edd726d.jpeg"
   ]
  },
  {

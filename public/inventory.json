@@ -593,24 +593,26 @@
   ]
  },
  {
-  "id": "MM-8F5072",
-  "year": 2026,
+  "id": "MM-303982",
+  "year": 2019,
   "make": "Mercedes-Benz",
-  "model": "GLE 350",
-  "price": 58816,
-  "mileage": 5773,
-  "engine": "2.0L turbo 4-cylinder mild hybrid",
-  "drivetrain": "Rear-wheel drive",
+  "model": "G-Class",
+  "trim": "AMG G 63",
+  "price": 88999,
+  "mileage": 53618,
+  "engine": "4.0L twin-turbo V8",
+  "drivetrain": "Four-wheel drive",
   "transmission": "9-speed automatic",
   "fuel": "Petrol",
-  "exterior": "Silver",
+  "exterior": "Black",
+  "interior": "Black",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/58c2ad0c-0187-44c9-9027-d99a5800f400/RBOgwKy_p856IasMRK5JvSfpZYY.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/58c2ad0c-0187-44c9-9027-d99a5800f400/wspcxx4LkcwKXeERm5MoV2f-6bc.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/58c2ad0c-0187-44c9-9027-d99a5800f400/lyItsZR0sSgtKx9hRWrJOidxkKU.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/58c2ad0c-0187-44c9-9027-d99a5800f400/WVkNQ9vGqiv_37sHPVPiOhffgVg.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/58c2ad0c-0187-44c9-9027-d99a5800f400/mPPrSnHAG1mC24PZIexqntsbg9k.jpg"
+   "media/cars/mm-303982/1.jpg",
+   "media/cars/mm-303982/2.jpg",
+   "media/cars/mm-303982/3.jpg",
+   "media/cars/mm-303982/4.jpg",
+   "media/cars/mm-303982/5.jpg"
   ]
  },
  {

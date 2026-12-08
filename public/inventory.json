@@ -842,6 +842,28 @@
   ]
  },
  {
+  "id": "MM-D8E59C",
+  "year": 2022,
+  "make": "Land Rover",
+  "model": "Defender",
+  "trim": "110 X-Dynamic HSE",
+  "price": 43999,
+  "mileage": 46571,
+  "engine": "3.0L turbo 6-cylinder mild hybrid",
+  "drivetrain": "All-wheel drive",
+  "transmission": "8-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "media/cars/mm-d8e59c/1.jpg",
+   "media/cars/mm-d8e59c/2.jpg",
+   "media/cars/mm-d8e59c/3.jpg",
+   "media/cars/mm-d8e59c/4.jpg",
+   "media/cars/mm-d8e59c/5.jpg"
+  ]
+ },
+ {
   "id": "MM-570B1F",
   "year": 2024,
   "make": "Land Rover",

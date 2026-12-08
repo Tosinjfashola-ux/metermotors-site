@@ -666,11 +666,6 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
   <ol class="steps" id="stepsHome"></ol>
  </div></div>
 
- <div class="band"><div class="wrap">
-  <div class="head"><div><h2>Start with a style</h2></div><a class="more" href="#showroom">See all styles</a></div>
-  <div class="grid four" id="tilesHome"></div>
- </div></div>
-
  <div class="band dark"><div class="wrap cta">
   <div><h2>Still planning your next car?</h2></div>
   <div class="cta-btns"><a class="btn y arrow" href="#get-started">Fill in the form</a><a class="btn o" href="#schedule-a-call">Schedule a call</a></div>
@@ -1117,13 +1112,6 @@ const picOf = (s, usePhoto = true) => usePhoto && s.video ? `<video class="lv" d
 $('#gauge').innerHTML = drawGauge();
 $('#stepsHome').innerHTML = STEPS.map(x => `<li><span class="ln"></span><h3>${x.t}</h3><p>${x.s}</p></li>`).join('');
 $('#timeline').innerHTML = STEPS.map(x => `<li><div><h3>${x.t}</h3><p>${x.l}</p></div></li>`).join('');
-const HOME_TILES = [
-  {name:'SUVs', img:'media/gallery/gle-coupe-sm.jpg', pos:'50% 52%', alt:'Mercedes-AMG GLE Coupé', models:'Range Rover · GLE · Highlander'},
-  {name:'Sedans', img:'media/gallery/bmw-7-sm.jpg', pos:'50% 55%', alt:'BMW 7 Series', models:'7 Series · E-Class · Camry'},
-  {name:'Electric vehicles', img:'media/gallery/cybertruck-front-tile.jpg', pos:'50% 50%', alt:'Tesla Cybertruck', models:'Cybertruck · Model Y · EQS'},
-  {name:'Trucks', img:'media/gallery/ram-1500-sm.jpg', pos:'50% 65%', alt:'Ram 1500', models:'Ram 1500 · F-150 · Tundra'}
-];
-$('#tilesHome').innerHTML = HOME_TILES.map(x => `<a class="tile ph" href="#showroom"><div class="pic"><img src="${esc(x.img)}" alt="${esc(x.alt)}" style="object-position:${x.pos}" loading="lazy" decoding="async"></div><div class="ttxt"><h3>${esc(x.name)}</h3><p>${esc(x.models)}</p></div></a>`).join('');
 $('#rows').innerHTML = STYLES.map(x => `<article class="srow drw"><div class="pic">${picOf(x)}</div><div><h2>${x.name}</h2>
   <ul class="mlist">${x.models.map((m, j) => `<li><a href="#get-started" data-pick="${x.id}:${j}" aria-label="Ask about the ${esc(m.make)} ${esc(m.model)}"><span class="mn"><small>${esc(m.make)}</small>${esc(m.model)}</span><span class="go"><span class="gt">Ask about it</span></span></a></li>`).join('')}</ul></div></article>`).join('');
 const srcOf = n => `Source: ${n.src.map(([t, u]) => `<a href="${u}" rel="noopener">${t}</a>`).join(', ')}`;

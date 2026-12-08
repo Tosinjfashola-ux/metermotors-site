@@ -1130,7 +1130,7 @@ $('#yr').textContent = new Date().getFullYear();
 /* brand strip */
 /* Logo files live in the brands folder; h is the display height in pixels, tuned so each logo looks the same size */
 /* [name, file, display height, file width] (every logo file is 120px tall) */
-const BRANDS = [['Toyota','toyota',40,175], ['Lexus','lexus',38,283], ['Land Rover','landrover',36,229], ['Mercedes-Benz','mercedes',48,120], ['BMW','bmw',46,120], ['Porsche','porsche',54,92],
+const BRANDS = [['Toyota','toyota',40,175], ['Lexus','lexus',38,283], ['Land Rover','landrover',36,229], ['Mercedes-Benz','mercedes',48,120], ['BMW','bmw',46,120], ['Porsche','porsche',54,92], ['Rolls-Royce','rollsroyce',54,71], ['Lamborghini','lamborghini',50,108], ['Ferrari','ferrari',52,75], ['McLaren','mclaren',19,838],
   ['Audi','audi',42,194], ['Honda','honda',44,184], ['Tesla','tesla',50,98], ['Hyundai','hyundai',34,239], ['Kia','kia',22,507]];
 const logoSet = hide => BRANDS.map(([name, file, h, w]) => `<span class="logo"${hide ? ' aria-hidden="true"' : ''}><img src="brands/${file}.png" alt="${hide ? '' : name}" width="${Math.round(w * h / 120)}" height="${h}" decoding="async"></span>`).join('');
 /* Repeat the logos until one half of the strip is wider than the screen, so the loop never shows a gap on any screen size */

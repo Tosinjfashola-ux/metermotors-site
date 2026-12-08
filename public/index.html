@@ -458,7 +458,8 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .sh figcaption{position:absolute;left:0;right:0;bottom:0;padding:56px 22px 18px;background:linear-gradient(transparent,rgba(5,13,31,.75));color:#fff;font:600 12px/1.4 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;pointer-events:none}
 .sh-a{grid-column:span 4;aspect-ratio:16/10}
 .sh-b{grid-column:span 2}
-.sh-c{grid-column:span 3;aspect-ratio:16/10;align-self:stretch}
+.sh-c{grid-column:span 3;aspect-ratio:16/10}
+@media(min-width:861px){.sh-c{aspect-ratio:auto;min-height:clamp(300px,26vw,440px)}}
 .sh-d{grid-column:span 3;background:var(--deep);color:#fff;padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
 .sh-d .eyebrow{color:var(--yellow);margin:0}
 .sh-d h3{font:400 clamp(23px,2.4vw,32px)/1.22 Inter,system-ui,sans-serif;letter-spacing:-.022em;color:#fff;max-width:20ch}

@@ -1247,7 +1247,9 @@ document.addEventListener('click', e => {
 
 /* inventory: cars live in inventory.json; price shown = listed price + 6%; estimated shipping shown separately */
 const INV = { rate: 0.06, shipping: 1700, shippingExotic: 3000, exotic: ['Lamborghini', 'Ferrari', 'McLaren', 'Rolls-Royce'], file: 'inventory.json' };
-const shipOf = c => INV.exotic.includes(c && c.make) ? INV.shippingExotic : INV.shipping;
+/* matched loosely, so 'Rolls Royce', 'ROLLS-ROYCE' or 'Mclaren' in a new listing still get the higher estimate */
+const makeKey = m => String(m || '').toLowerCase().replace(/[^a-z]/g, '');
+const shipOf = c => INV.exotic.map(makeKey).includes(makeKey(c && c.make)) ? INV.shippingExotic : INV.shipping;
 let invCars = [], invLoaded = false;
 const usd = n => '$' + Math.round(n).toLocaleString('en-US');
 const thumb = src => /platform\.cstatic-images\.com\/in\//.test(src) ? src.replace('/in/v2/', '/large/in/v2/') : src;

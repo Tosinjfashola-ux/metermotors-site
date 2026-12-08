@@ -6,7 +6,8 @@
 const RATE = 0.06;          // site price = listed price + 6% (same as INV.rate in index.html)
 // estimated shipping to Nigeria (same as INV in index.html): $3,000 for these makes, $1,700 for the rest
 const EXOTIC = ["Lamborghini", "Ferrari", "McLaren", "Rolls-Royce"];
-const shipOf = c => (EXOTIC.includes(c.make) ? 3000 : 1700);
+const makeKey = m => String(m || "").toLowerCase().replace(/[^a-z]/g, "");
+const shipOf = c => (EXOTIC.map(makeKey).includes(makeKey(c.make)) ? 3000 : 1700);
 const WHATSAPP = "2348085283193";
 const WHATSAPP_LABEL = "+234 808 528 3193";
 const PHONE = "+1 434 310 4039";

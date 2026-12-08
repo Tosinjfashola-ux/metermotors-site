@@ -1246,7 +1246,8 @@ document.addEventListener('click', e => {
 });
 
 /* inventory: cars live in inventory.json; price shown = listed price + 6%; estimated shipping shown separately */
-const INV = { rate: 0.06, shipping: 1700, file: 'inventory.json' };
+const INV = { rate: 0.06, shipping: 1700, shippingExotic: 3000, exotic: ['Lamborghini', 'Ferrari', 'McLaren', 'Rolls-Royce'], file: 'inventory.json' };
+const shipOf = c => INV.exotic.includes(c && c.make) ? INV.shippingExotic : INV.shipping;
 let invCars = [], invLoaded = false;
 const usd = n => '$' + Math.round(n).toLocaleString('en-US');
 const thumb = src => /platform\.cstatic-images\.com\/in\//.test(src) ? src.replace('/in/v2/', '/large/in/v2/') : src;
@@ -1272,7 +1273,7 @@ function carHTML(c, i) {
    <dl class="specs">${specs}</dl>
    <div class="price">
     <div class="main"><span>Price</span><b>${usd(price)}</b></div>
-    <div class="row2"><span>Estimated shipping to Nigeria</span><strong>${usd(INV.shipping)}</strong></div>
+    <div class="row2"><span>Estimated shipping to Nigeria</span><strong>${usd(shipOf(c))}</strong></div>
    </div>
    <div class="car-act">${st === 'sold' ? `<button type="button" class="btn o" data-reserve="${i}" data-want="similar">Find me one like this</button>` : `<button type="button" class="btn n" data-reserve="${i}">Reserve this car</button>`}${wa ? `<a class="btn o" href="${wa}" rel="noopener" aria-label="Ask about this car on WhatsApp">WhatsApp</a>` : ''}</div>
   </div>
@@ -1447,7 +1448,7 @@ function rsvMode() { const sim = rf.elements.want.value === 'similar'; $('#rsvSi
 function openReserve(c, want) {
   rsvCar = c;
   const price = sitePrice(c);
-  $('#rsvCar').innerHTML = `<img src="${esc(thumb(c.photos[0]))}" alt=""><div><b>${esc(fullName(c))}</b><span>${c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' miles' : ''}${c.exterior ? ' · ' + esc(c.exterior) : ''}${c.fuel ? ' · ' + esc(c.fuel) : ''}</span><span class="p"><strong>${usd(price)}</strong> · estimated shipping ${usd(INV.shipping)}</span></div>`;
+  $('#rsvCar').innerHTML = `<img src="${esc(thumb(c.photos[0]))}" alt=""><div><b>${esc(fullName(c))}</b><span>${c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' miles' : ''}${c.exterior ? ' · ' + esc(c.exterior) : ''}${c.fuel ? ' · ' + esc(c.fuel) : ''}</span><span class="p"><strong>${usd(price)}</strong> · estimated shipping ${usd(shipOf(c))}</span></div>`;
   rf.reset();
   try { const saved = JSON.parse(localStorage.getItem(RSV_KEY) || '{}'); ['name', 'phone', 'email', 'city'].forEach(k => { if (saved[k]) rf.elements[k].value = saved[k]; }); } catch (_) {}
   rf.elements.want.value = want === 'similar' ? 'similar' : 'exact';
@@ -1476,7 +1477,7 @@ rf.addEventListener('submit', async e => {
   const lines = [
     sim ? 'REQUEST: this car, or similar options' : 'REQUEST: reserve this exact car',
     `Car: ${fullName(c)} (inventory ref ${c.id})`,
-    `Price on site: ${usd(price)}, estimated shipping ${usd(INV.shipping)}`,
+    `Price on site: ${usd(price)}, estimated shipping ${usd(shipOf(c))}`,
     c.mileage ? `Mileage: ${Number(c.mileage).toLocaleString('en-US')} mi` : null,
     sim && flex.length ? `Flexible on: ${flex.join(', ')}` : null,
     sim && f.budget.value.trim() ? `Budget up to: $${f.budget.value.trim().replace(/^\$/, '')}` : null,
@@ -1659,7 +1660,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
   const PAGES = {'Get started': 'get-started', 'Inventory': 'inventory', 'Schedule a call': 'schedule-a-call', 'Contact': 'contact', 'Our process': 'our-process', 'How it works': 'our-process', 'FAQ': 'faq'};
   const fmt = t => esc(t).replace(/\[\[([^\]]+)\]\]/g, (m, k) => PAGES[k] ? `<a href="#${PAGES[k]}">${esc(k)}</a>` : esc(k))
     .replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\n/g, '<br>');
-  const card = c => `<div class="cb-car"><img src="${esc(thumb(c.photos[0]))}" alt="" loading="lazy" decoding="async"><div><b>${esc(fullName(c))}</b><span>${usd(priceOf(c))} + est. ${usd(INV.shipping)} shipping${c.mileage ? ' · ' + Number(c.mileage).toLocaleString('en-US') + ' mi' : ' · New'}</span>${c.status === 'sold' ? '<span>Sold</span>' : `<span class="cb-acts"><button type="button" data-cb-photos="${esc(c.id)}">Photos</button><button type="button" data-cb-reserve="${esc(c.id)}">Reserve</button></span>`}</div></div>`;
+  const card = c => `<div class="cb-car"><img src="${esc(thumb(c.photos[0]))}" alt="" loading="lazy" decoding="async"><div><b>${esc(fullName(c))}</b><span>${usd(priceOf(c))} + est. ${usd(shipOf(c))} shipping${c.mileage ? ' · ' + Number(c.mileage).toLocaleString('en-US') + ' mi' : ' · New'}</span>${c.status === 'sold' ? '<span>Sold</span>' : `<span class="cb-acts"><button type="button" data-cb-photos="${esc(c.id)}">Photos</button><button type="button" data-cb-reserve="${esc(c.id)}">Reserve</button></span>`}</div></div>`;
   const leadForm = () => { let s = {}; try { s = JSON.parse(localStorage.getItem('mm_contact') || '{}'); } catch (_) {} return `<form class="cb-lead"><label class="vh" for="cbN">Your name</label><input id="cbN" name="n" placeholder="Your name" value="${esc(s.name || '')}" autocomplete="name"><label class="vh" for="cbP">WhatsApp or phone number</label><input id="cbP" name="p" placeholder="WhatsApp or phone number" inputmode="tel" value="${esc(s.phone || '')}" autocomplete="tel"><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Ask the team to message me</button></form>`; };
   const CHIPS = ['Show me SUVs', 'Cars under $40,000', 'How does it work?', 'What does it cost?', 'How long does it take?', 'Talk to a person'];
   function save() { log = log.slice(-40); ss.set(LOG, log); }
@@ -1704,7 +1705,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
     if (/\b(person|human|agent|someone|staff|team|whatsapp|call me|phone|speak|talk|contact|number)\b/.test(s)) return {r: 'bot', t: `Our team is happy to help. Message us on WhatsApp (${CONFIG.whatsappLabel}), call ${CONFIG.phones[0]}, or leave your name and number below and we’ll message you.`, lead: 'open'};
     const carHit = findCars(q); if (carHit) return carHit;
     if (/how long|weeks|timeline|how soon|when will|arrive|delivery time|take\b/.test(s)) return {r: 'bot', t: FAQ[0][1] + ' We keep you updated at every step.'};
-    if (/cost|price|duty|duties|customs|fee|charge|how much|shipping|clearing|clearance|tariff/.test(s)) return {r: 'bot', t: `Each car on our [[Inventory]] page shows its price and an estimated ${usd(INV.shipping)} for shipping to Nigeria. Nigerian import duty, levies and clearance depend on the car, and we take you through the full cost before anything is bought. Fully electric cars are currently exempt from import duty and VAT.`};
+    if (/cost|price|duty|duties|customs|fee|charge|how much|shipping|clearing|clearance|tariff/.test(s)) return {r: 'bot', t: `Each car on our [[Inventory]] page shows its price and an estimated cost of shipping to Nigeria: ${usd(INV.shipping)} for most cars and ${usd(INV.shippingExotic)} for Lamborghini, Ferrari, McLaren and Rolls-Royce. Nigerian import duty, levies and clearance depend on the car, and we take you through the full cost before anything is bought. Fully electric cars are currently exempt from import duty and VAT.`};
     if (/how (does|do|it)|process|work|steps|procedure|start|begin/.test(s)) return {r: 'bot', t: 'We handle everything from purchase to door: we find the car in the US, buy it at auction or from a dealer or private seller, ship it to Nigeria, clear customs and deliver it to your door. To begin, reserve a car on our [[Inventory]] page or tell us what you want on the [[Get started]] form.'};
     if (/(old|age|year).*(import|allowed|limit)|right[- ]hand|left[- ]hand/.test(s)) return {r: 'bot', t: FAQ[7][1]};
     if (/electric|\bevs?\b/.test(s)) return {r: 'bot', t: FAQ[8][1]};

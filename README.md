@@ -35,7 +35,7 @@ Each car is one entry:
 }
 ```
 
-- `price` is the seller's listed price in US dollars. The site shows the listed price plus 6% (rounded to the dollar) and an estimated $1,700 for shipping to Nigeria (both set in `INV` in `index.html`).
+- `price` is the seller's listed price in US dollars. The site shows the listed price plus 6% (rounded to the dollar) and an estimated cost of shipping to Nigeria: $1,700 for most cars and $3,000 for Lamborghini, Ferrari, McLaren and Rolls-Royce (set in `INV` in `index.html`, and in `src/car.js` for the car pages).
 - `status` is `available`, `reserved` or `sold`. Sold cars show "Find me one like this" instead of "Reserve this car".
 - The order of the list is the "Most relevant" order on the page (the default), so put the cars you most want people to see first.
 - "Reserve this car" opens a short panel with the car already filled in; the customer adds their name and number and the request is emailed as "Reservation MR-… from …".

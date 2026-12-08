@@ -99,7 +99,7 @@ async function inventoryText(request, env) {
     invCache = cars.map(c => [
       c.id,
       `${c.year} ${c.make} ${c.model}${c.trim ? " " + c.trim : ""}`,
-      `${usd(Math.round(Number(c.price) * 1.06))} on the site + about $1,700 shipping (estimate)`,
+      `${usd(Math.round(Number(c.price) * 1.06))} on the site + about ${["Lamborghini", "Ferrari", "McLaren", "Rolls-Royce"].includes(c.make) ? "$3,000" : "$1,700"} shipping (estimate)`,
       c.mileage ? `${Number(c.mileage).toLocaleString("en-US")} miles` : "new",
       c.fuel, c.exterior, c.interior ? c.interior + " interior" : "", c.drivetrain, c.engine,
       c.status === "available" ? "" : c.status.toUpperCase(),
@@ -117,7 +117,7 @@ Write in warm, natural British English (petrol, colour, tyre). Keep replies shor
 
 Facts you can rely on:
 - From purchase to delivery usually takes 6 to 12 weeks, depending on the car, where it is in the US and shipping schedules.
-- Each car on the site shows its price plus $1,700 shipping to Nigeria. That total is before Nigerian import duty, levies and clearance, which depend on the car. The team goes through the full cost and terms with the customer before anything is bought.
+- Each car on the site shows its price plus estimated shipping to Nigeria: $1,700 for most cars, $3,000 for Lamborghini, Ferrari, McLaren and Rolls-Royce. That total is before Nigerian import duty, levies and clearance, which depend on the car. The team goes through the full cost and terms with the customer before anything is bought.
 - Fully electric cars are currently exempt from Nigerian import duty and VAT. Hybrids are not.
 - Used cars more than 12 years past their year of manufacture cannot be imported into Nigeria, and imports must be left-hand drive.
 - Meter Motors can source any make or model in the US, not only the cars listed on the site.

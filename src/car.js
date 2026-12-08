@@ -4,7 +4,9 @@
 // iMessage, Instagram, X) read the title, price and first photo from the tags in <head>.
 
 const RATE = 0.06;          // site price = listed price + 6% (same as INV.rate in index.html)
-const SHIPPING = 1700;      // estimated shipping to Nigeria (same as INV.shipping)
+// estimated shipping to Nigeria (same as INV in index.html): $3,000 for these makes, $1,700 for the rest
+const EXOTIC = ["Lamborghini", "Ferrari", "McLaren", "Rolls-Royce"];
+const shipOf = c => (EXOTIC.includes(c.make) ? 3000 : 1700);
 const WHATSAPP = "2348085283193";
 const WHATSAPP_LABEL = "+234 808 528 3193";
 const PHONE = "+1 434 310 4039";
@@ -114,8 +116,8 @@ ${LOCKUP_DEFS}
   <p class="quick">${[milesText, c.fuel, c.drivetrain, c.exterior].filter(Boolean).map(esc).join('<i aria-hidden="true">·</i>')}</p>
   <div class="price">
    <div class="main"><span>Price</span><b>${usd(price)}</b></div>
-   <div class="row"><span>Estimated shipping to Nigeria</span><strong>${usd(SHIPPING)}</strong></div>
-   <div class="row total"><span>Price with shipping</span><strong>${usd(price + SHIPPING)}</strong></div>
+   <div class="row"><span>Estimated shipping to Nigeria</span><strong>${usd(shipOf(c))}</strong></div>
+   <div class="row total"><span>Price with shipping</span><strong>${usd(price + shipOf(c))}</strong></div>
   </div>
   <div class="acts">
    ${st === "sold"

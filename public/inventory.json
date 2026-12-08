@@ -67,6 +67,29 @@
   ]
  },
  {
+  "id": "MM-7FDEDD",
+  "year": 2024,
+  "make": "Rolls-Royce",
+  "model": "Spectre",
+  "trim": "Coup\u00e9",
+  "price": 339900,
+  "mileage": 5202,
+  "engine": "Dual electric motors",
+  "drivetrain": "All-wheel drive",
+  "transmission": "Single-speed automatic",
+  "fuel": "Electric",
+  "exterior": "Black",
+  "interior": "Black and orange",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/4ee047ac-bddd-5fcf-b3ef-09e6fa642457/f2785e6d-9160-4cbf-acc3-3d17d20136d8/yosER_YdjdZ-3P6zWF2Z9lV_2Ho.jpg",
+   "media/cars/mm-7fdedd/2.jpg",
+   "https://platform.cstatic-images.com/in/v2/4ee047ac-bddd-5fcf-b3ef-09e6fa642457/f2785e6d-9160-4cbf-acc3-3d17d20136d8/lg7KtX_7Oe2RTGJse9MAJ7KO1_E.jpg",
+   "https://platform.cstatic-images.com/in/v2/4ee047ac-bddd-5fcf-b3ef-09e6fa642457/f2785e6d-9160-4cbf-acc3-3d17d20136d8/y0dRiM9VlPdG1q9Fh-mBInL_UgQ.jpg",
+   "https://platform.cstatic-images.com/in/v2/4ee047ac-bddd-5fcf-b3ef-09e6fa642457/f2785e6d-9160-4cbf-acc3-3d17d20136d8/kcNuWkqCbm1Ii6ZbR3l_kdOwBE0.jpg"
+  ]
+ },
+ {
   "id": "MM-C6B204",
   "year": 2025,
   "make": "Toyota",

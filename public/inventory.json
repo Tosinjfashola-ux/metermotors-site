@@ -112,6 +112,29 @@
   ]
  },
  {
+  "id": "MM-7CDD7F",
+  "year": 2025,
+  "make": "McLaren",
+  "model": "GTS",
+  "trim": "TechLux",
+  "price": 190171,
+  "mileage": 3465,
+  "engine": "4.0L twin-turbo V8",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "7-speed dual-clutch automatic",
+  "fuel": "Petrol",
+  "exterior": "Grey",
+  "interior": "Black and orange",
+  "status": "available",
+  "photos": [
+   "media/cars/mm-7cdd7f/1.jpg",
+   "media/cars/mm-7cdd7f/2.jpg",
+   "media/cars/mm-7cdd7f/3.jpg",
+   "https://platform.cstatic-images.com/in/v2/90fc4ed0-775e-4433-bb7e-b579c5e9a7c6/dc768812-2309-475d-bb58-ca991dc7b6f8/hi722TPLnxjMNRIfEc1COWf78pk.jpg",
+   "https://platform.cstatic-images.com/in/v2/90fc4ed0-775e-4433-bb7e-b579c5e9a7c6/dc768812-2309-475d-bb58-ca991dc7b6f8/lVMQGcG2yyGbxYlyJCTREA0t8ZQ.jpg"
+  ]
+ },
+ {
   "id": "MM-C6B204",
   "year": 2025,
   "make": "Toyota",

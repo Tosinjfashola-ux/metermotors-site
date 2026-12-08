@@ -258,6 +258,10 @@ textarea{min-height:120px;resize:vertical}
 .status.reserved{color:light-dark(#b45309,#fbbf24)}.status.reserved i{background:#f59e0b;box-shadow:0 0 0 3px rgba(245,158,11,.18),0 0 10px 2px rgba(245,158,11,.6)}
 .status.sold{color:var(--mute)}.status.sold i{background:#9aa3b2;box-shadow:none}
 .car h3{font-size:22px;line-height:1.25;letter-spacing:-.018em}
+.car h3 a{color:inherit;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s}
+.car h3 a:hover{background-size:100% 1px}
+.car h3 svg{display:inline-block;width:15px;height:15px;margin-left:7px;vertical-align:1px;fill:none;stroke:var(--mute);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s,transform .2s}
+.car h3 a:hover svg{stroke:var(--ink);transform:translate(2px,-2px)}
 .car .trim{margin:-8px 0 0;color:var(--mute);font-size:15px}
 .specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin:4px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
 .specs div{display:flex;flex-direction:column;gap:2px;min-width:0}
@@ -458,7 +462,28 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .sh-d{grid-column:span 3;background:var(--deep);color:#fff;padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;justify-content:flex-end;gap:18px}
 .sh-d .eyebrow{color:var(--yellow);margin:0}
 .sh-d h3{font:400 clamp(23px,2.4vw,32px)/1.22 Inter,system-ui,sans-serif;letter-spacing:-.022em;color:#fff;max-width:20ch}
-.sh-d .btn{align-self:flex-start}
+.sh-d{justify-content:space-between}
+.sd-top{display:flex;flex-direction:column;gap:14px}
+.sd-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.sd-all{color:var(--yellow);font:600 12px/1.4 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.sd-all::after{content:" →"}.sd-all:hover{text-decoration:underline}
+.sd-cars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sd-car:nth-child(n+4){display:none}
+.sd-car{display:flex;flex-direction:column;min-width:0;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:4px;overflow:hidden;text-decoration:none;color:#fff;transition:border-color .2s,background .2s}
+.sd-car:hover{border-color:var(--yellow);background:rgba(255,255,255,.1)}
+.sd-car .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:rgba(255,255,255,.08)}
+.sh-d:hover img{transform:none}.sd-car:hover img{transform:scale(1.05)}
+.sd-car .tx{display:flex;flex-direction:column;gap:3px;padding:9px 11px 11px}
+.sd-car b{font:500 13px/1.3 Inter,system-ui,sans-serif;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sd-car i{font:600 14px/1.2 Inter,system-ui,sans-serif;font-style:normal;color:var(--yellow)}
+.sd-bot{display:flex;flex-direction:column;gap:10px}
+.sd-bot p{margin:0;color:#c3cde0}
+.sd-form{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.sd-form input{flex:1 1 200px;min-width:0;min-height:52px;padding:0 16px;border-radius:2px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font:400 16px Inter,system-ui,sans-serif}
+.sd-form input::placeholder{color:rgba(255,255,255,.55)}
+.sd-form input:focus{border-color:var(--yellow);outline:0}
+.sd-form .btn{flex:none}
+@media(max-width:560px){.sd-cars{grid-template-columns:repeat(2,minmax(0,1fr))}.sd-car:nth-child(n+3){display:none}}
 .vbtn{position:absolute;top:14px;right:14px;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(5,13,31,.45);color:#fff;font-size:12px;letter-spacing:-1px;cursor:pointer;backdrop-filter:blur(6px)}
 .vbtn:hover{background:rgba(5,13,31,.7)}
 @media(max-width:860px){.showroom{grid-template-columns:minmax(0,1fr)}.sh-a,.sh-b,.sh-c,.sh-d{grid-column:auto}.sh-b{aspect-ratio:4/5}.sh-c{aspect-ratio:4/3}}
@@ -624,8 +649,15 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
    <figure class="sh sh-b"><video class="lv" data-hd="media/video/rolls.mp4" poster="media/video/rolls-poster.jpg" muted loop playsinline preload="none" aria-label="Video of a white Rolls-Royce Spectre"></video><button class="vbtn" type="button" aria-label="Pause video"><span aria-hidden="true">❚❚</span></button><figcaption>Rolls-Royce Spectre</figcaption></figure>
    <figure class="sh sh-c"><img src="media/gallery/amg-e-side.jpg" alt="Grey Mercedes-AMG E-Class saloon in a car park" loading="lazy"><figcaption>Mercedes-AMG E-Class</figcaption></figure>
    <div class="sh sh-d">
-    <h3>Any make, any model.</h3>
-    <a class="btn y arrow" href="#get-started">Start your request</a>
+    <div class="sd-top" id="sdStock" hidden>
+     <div class="sd-head"><span class="eyebrow">In stock now</span><a class="sd-all" href="#inventory">See all <span id="sdCount"></span> cars</a></div>
+     <div class="sd-cars" id="sdCars"></div>
+    </div>
+    <div class="sd-bot">
+     <h3>Any make, any model.</h3>
+     <p>Not in stock? Tell us the car and we’ll find it in the US.</p>
+     <form class="sd-form" id="sdForm"><label class="sr" for="sdQ">The car you want</label><input id="sdQ" placeholder="e.g. 2024 Lexus GX 550" autocomplete="off" enterkeyhint="go"><button class="btn y arrow" type="submit">Find my car</button></form>
+    </div>
    </div>
   </div>
  </div></div>
@@ -1249,7 +1281,7 @@ function carHTML(c, i) {
   <div class="car-gal">${gal}</div>
   <div class="car-body">
    <span class="status ${st}"><i aria-hidden="true"></i>${label}</span>
-   <h3>${esc(carTitle(c))}</h3>${c.trim ? `<p class="trim">${esc(c.trim)}</p>` : ''}
+   <h3><a href="/car/${encodeURIComponent(c.id)}" target="_blank" rel="noopener" title="Open this car's page to view or share">${esc(carTitle(c))}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></h3>${c.trim ? `<p class="trim">${esc(c.trim)}</p>` : ''}
    <dl class="specs">${specs}</dl>
    <div class="price">
     <div class="main"><span>Price</span><b>${usd(price)}</b></div>
@@ -1346,6 +1378,39 @@ const invValid = c => c && c.year && c.make && c.model && Number(c.price) > 0 &&
 const invReady = fetch(INV.file, {cache: 'no-cache'}).then(r => r.ok ? r.json() : []).catch(() => [])
   .then(d => (Array.isArray(d) ? d : []).filter(invValid));
 invReady.then(d => { if (d.length) document.querySelectorAll('[data-inv-link]').forEach(el => el.hidden = false); });
+/* showroom tile: three cars in stock now (different makes, picked at random), each opening its own page */
+invReady.then(d => {
+  const av = d.filter(c => (c.status || 'available') === 'available');
+  if (!av.length) return;
+  const pool = av.slice().sort(() => Math.random() - .5), pick = [], seen = new Set();
+  for (const c of pool) { if (!seen.has(c.make)) { seen.add(c.make); pick.push(c); } if (pick.length === 6) break; }
+  $('#sdCars').innerHTML = pick.map(c => `<a class="sd-car" href="/car/${encodeURIComponent(c.id)}" target="_blank" rel="noopener"><span class="ph"><img src="${esc(thumb(c.photos[0]))}" alt="" decoding="async"></span><span class="tx"><b>${esc(carTitle(c))}</b><i>${usd(sitePrice(c))}</i></span></a>`).join('');
+  /* six are picked and the first three shown; a car whose photo fails (listing ended) drops out and the next one moves up */
+  $('#sdCars').querySelectorAll('img').forEach(im => { const gone = () => { im.closest('.sd-car').remove(); if (!$('#sdCars').children.length) $('#sdStock').hidden = true; }; im.addEventListener('error', gone); im.addEventListener('load', () => { if (im.naturalWidth === 310 && im.naturalHeight === 207) gone(); }); });
+  $('#sdCount').textContent = av.length;
+  $('#sdStock').hidden = false;
+});
+$('#sdForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const q = $('#sdQ').value.trim().replace(/\s+/g, ' ');
+  const makes = ['Land Rover', 'Range Rover', 'Mercedes-Benz', 'Mercedes', 'Rolls-Royce', 'Aston Martin', 'Alfa Romeo', ...new Set(invCars.concat([]).map(c => c.make)), 'Toyota', 'Lexus', 'Honda', 'Acura', 'BMW', 'Audi', 'Porsche', 'Tesla', 'Ford', 'Chevrolet', 'GMC', 'Cadillac', 'Jeep', 'Dodge', 'Ram', 'Nissan', 'Infiniti', 'Hyundai', 'Kia', 'Genesis', 'Volvo', 'Volkswagen', 'Mazda', 'Subaru', 'Lincoln', 'Bentley', 'Ferrari', 'Lamborghini', 'McLaren', 'Maserati', 'Mini', 'Jaguar'];
+  const yr = (q.match(/\b(19|20)\d\d\b/) || [''])[0], rest = q.replace(/\b(19|20)\d\d\b/, '').replace(/\s+/g, ' ').trim();
+  const mk = makes.find(m => rest.toLowerCase() === m.toLowerCase() || rest.toLowerCase().startsWith(m.toLowerCase() + ' '));
+  let make = '', model = rest;
+  if (mk) { make = mk === 'Range Rover' ? 'Land Rover' : mk === 'Mercedes' ? 'Mercedes-Benz' : mk; model = mk === 'Range Rover' ? rest : rest.slice(mk.length).trim(); }
+  if (yr) model = (model ? model + ', ' : '') + yr;
+  const f = $('#req');
+  if (f) { f.elements.make.value = make; f.elements.model.value = model; }
+  location.hash = '#get-started';
+});
+/* links from a car page: /?reserve=MM-XXXXXX#inventory opens that car's reservation panel */
+(() => {
+  const p = new URLSearchParams(location.search), id = (p.get('reserve') || '').toUpperCase();
+  if (!id) return;
+  history.replaceState(null, '', location.pathname + '#inventory');
+  if (location.hash !== '#inventory') location.hash = '#inventory';
+  invReady.then(d => { const c = d.find(x => String(x.id).toUpperCase() === id); if (c) setTimeout(() => openReserve(c, p.get('want') === 'similar' ? 'similar' : 'exact'), 350); });
+})();
 async function loadInv() {
   if (invLoaded) return; invLoaded = true;
   invCars = await invReady;

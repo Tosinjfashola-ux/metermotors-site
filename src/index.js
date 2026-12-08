@@ -1,8 +1,10 @@
 // Meter Motors website Worker.
 // Serves the static site from /public, handles POST /api/request (emails each form submission
 // to the inbox set in wrangler.jsonc, send_email binding) and POST /api/chat (the website chat
-// assistant, answered by Workers AI and grounded on the cars in /inventory.json).
+// assistant, answered by Workers AI and grounded on the cars in /inventory.json) and GET /car/<ref>
+// (a shareable page for one car, built from its entry in /inventory.json; see src/car.js).
 import { EmailMessage } from "cloudflare:email";
+import { carPage } from "./car.js";
 
 const FROM = "website@metermotors.com";
 const FROM_NAME = "Meter Motors website";
@@ -165,6 +167,8 @@ export default {
     const url = new URL(request.url);
     if (url.pathname === "/api/request") return handleRequest(request, env);
     if (url.pathname === "/api/chat") return handleChat(request, env);
+    const car = url.pathname.match(/^\/car\/([A-Za-z0-9-]{3,24})\/?$/);
+    if (car && (request.method === "GET" || request.method === "HEAD")) return carPage(car[1], request, env);
     return env.ASSETS.fetch(request);
   },
 };

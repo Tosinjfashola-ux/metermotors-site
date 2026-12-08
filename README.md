@@ -43,6 +43,17 @@ Each car is one entry:
 - Photos can be cars.com image URLs or files in `public/media/cars/<ref>/` (used for cars Tosin sends from other sites, with dealer details already removed).
 - `vin` and `trim` are optional. A car without a year, make, model, price or photo is not shown.
 
+## Car pages
+
+Every car on the Inventory page has its own page at `metermotors.com/car/<ref>` (for example `/car/MM-395FFE`). Clicking the car's name on its card opens the page in a new tab.
+
+- The page is built by the Worker (`src/car.js`) from the car's entry in `inventory.json`, so it always shows the same photos, details and price as the card: listed price plus 6%, estimated shipping and the two added together.
+- It has Reserve, WhatsApp and share buttons (WhatsApp, Copy link, and the phone's own share sheet). Reserve goes back to the site with the reservation panel open for that car.
+- Links shared on WhatsApp, iMessage or social media show the car's name, price and first photo.
+- When a car is removed from `inventory.json`, its link shows "This car is no longer listed" with links to the cars we have now.
+
+The showroom tile on the home page shows three cars in stock (picked at random, different makes) linking to their pages, and a quick "Find my car" box that fills in the make and model on the request form.
+
 ## Chat assistant
 
 A small "Chat with us" button sits in the bottom-right corner of every page. The panel opens only when a visitor clicks it, and the arrow button (or Esc) minimises it again; on phones it opens as a sheet from the bottom and the button shrinks to an icon.

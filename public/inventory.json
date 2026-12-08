@@ -135,6 +135,140 @@
   ]
  },
  {
+  "id": "MM-D8BBF6",
+  "year": 2025,
+  "make": "Lamborghini",
+  "model": "Revuelto",
+  "trim": "Coup\u00e9",
+  "price": 689999,
+  "mileage": 1577,
+  "engine": "6.5L V12 plug-in hybrid",
+  "drivetrain": "All-wheel drive",
+  "transmission": "8-speed dual-clutch automatic",
+  "fuel": "Plug-in hybrid",
+  "exterior": "Yellow",
+  "interior": "Black and yellow",
+  "status": "available",
+  "photos": [
+   "media/cars/mm-d8bbf6/1.jpg",
+   "media/cars/mm-d8bbf6/2.jpg",
+   "media/cars/mm-d8bbf6/3.jpg",
+   "media/cars/mm-d8bbf6/4.jpg",
+   "media/cars/mm-d8bbf6/5.jpg"
+  ]
+ },
+ {
+  "id": "MM-1ECF2E",
+  "year": 2024,
+  "make": "Ferrari",
+  "model": "SF90 Spider",
+  "trim": "Convertible",
+  "price": 620000,
+  "mileage": 1873,
+  "engine": "4.0L twin-turbo V8 plug-in hybrid",
+  "drivetrain": "All-wheel drive",
+  "transmission": "8-speed dual-clutch automatic",
+  "fuel": "Plug-in hybrid",
+  "exterior": "Matte grey",
+  "interior": "Black",
+  "status": "available",
+  "photos": [
+   "media/cars/mm-1ecf2e/1.jpg",
+   "media/cars/mm-1ecf2e/2.jpg",
+   "media/cars/mm-1ecf2e/3.jpg",
+   "media/cars/mm-1ecf2e/4.jpg",
+   "media/cars/mm-1ecf2e/5.jpg"
+  ]
+ },
+ {
+  "id": "MM-723DE0",
+  "year": 2025,
+  "make": "Lamborghini",
+  "model": "Urus",
+  "trim": "SE",
+  "price": 269995,
+  "mileage": 6619,
+  "engine": "4.0L twin-turbo V8 plug-in hybrid",
+  "drivetrain": "All-wheel drive",
+  "transmission": "8-speed automatic",
+  "fuel": "Plug-in hybrid",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "media/cars/mm-723de0/1.jpg",
+   "media/cars/mm-723de0/2.jpg",
+   "media/cars/mm-723de0/3.jpg",
+   "media/cars/mm-723de0/4.jpg",
+   "media/cars/mm-723de0/5.jpg"
+  ]
+ },
+ {
+  "id": "MM-664EE3",
+  "year": 2027,
+  "make": "Mercedes-Benz",
+  "model": "AMG GLE 53",
+  "trim": "4MATIC+ Coup\u00e9",
+  "price": 112618,
+  "mileage": 0,
+  "engine": "3.0L turbo 6-cylinder mild hybrid",
+  "drivetrain": "All-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/82c9907d-69b8-50c7-932e-7d6dc6f3d646/1cd302f5-2fce-4fdc-af5f-2208fde31b2b/wDdDiTtiqoMC9k7l9_O4fUgmcg4.jpg",
+   "https://platform.cstatic-images.com/in/v2/82c9907d-69b8-50c7-932e-7d6dc6f3d646/1cd302f5-2fce-4fdc-af5f-2208fde31b2b/j0Jggbxp1P2iqZw7x45hK-ia0S0.jpg",
+   "https://platform.cstatic-images.com/in/v2/82c9907d-69b8-50c7-932e-7d6dc6f3d646/1cd302f5-2fce-4fdc-af5f-2208fde31b2b/yPfZVSmx9y383AO-ur7_Gfdlx_4.jpg",
+   "https://platform.cstatic-images.com/in/v2/82c9907d-69b8-50c7-932e-7d6dc6f3d646/1cd302f5-2fce-4fdc-af5f-2208fde31b2b/9aGT8YmdwrlDIm7WB66Bl8GsMkE.jpg",
+   "https://platform.cstatic-images.com/in/v2/82c9907d-69b8-50c7-932e-7d6dc6f3d646/1cd302f5-2fce-4fdc-af5f-2208fde31b2b/Wqqg-2EnDBfYxen7FPMmgXvK2Gw.jpg"
+  ]
+ },
+ {
+  "id": "MM-6496D7",
+  "year": 2027,
+  "make": "Mercedes-Benz",
+  "model": "AMG GLE 53",
+  "trim": "4MATIC+ Coup\u00e9",
+  "price": 101785,
+  "mileage": 0,
+  "engine": "3.0L turbo 6-cylinder mild hybrid",
+  "drivetrain": "All-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "media/cars/mm-6496d7/1.jpg",
+   "https://platform.cstatic-images.com/in/v2/31e7086b-649c-425a-b055-259ae5743624/1b845cd2-e896-477a-a8a7-2b8c3f7c36bb/dPUj1cdCxXBQIvfenoKmRat_cEA.jpg",
+   "https://platform.cstatic-images.com/in/v2/31e7086b-649c-425a-b055-259ae5743624/1b845cd2-e896-477a-a8a7-2b8c3f7c36bb/CDUKZ5bDqm_hKohSGyqyTScPIQ8.jpg",
+   "media/cars/mm-6496d7/4.jpg",
+   "media/cars/mm-6496d7/5.jpg"
+  ]
+ },
+ {
+  "id": "MM-1C44CC",
+  "year": 2024,
+  "make": "Mercedes-Benz",
+  "model": "E-Class",
+  "trim": "E 350 4MATIC",
+  "price": 50976,
+  "mileage": 10432,
+  "engine": "2.0L turbo 4-cylinder mild hybrid",
+  "drivetrain": "All-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "media/cars/mm-1c44cc/1.jpg",
+   "media/cars/mm-1c44cc/2.jpg",
+   "media/cars/mm-1c44cc/3.jpg",
+   "media/cars/mm-1c44cc/4.jpg",
+   "media/cars/mm-1c44cc/5.jpg"
+  ]
+ },
+ {
   "id": "MM-C6B204",
   "year": 2025,
   "make": "Toyota",
@@ -730,28 +864,6 @@
   ]
  },
  {
-  "id": "MM-EDA8B5",
-  "year": 2022,
-  "make": "Land Rover",
-  "model": "Defender 90",
-  "trim": "X-Dynamic SE",
-  "price": 49995,
-  "mileage": 23589,
-  "engine": "3.0L turbo 6-cylinder mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/d0c02a06-1058-46c9-bd85-3a5e5b97303a/6c67e3ab-b980-4699-b60e-a330082affc9.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/d0c02a06-1058-46c9-bd85-3a5e5b97303a/d207e2a0-81c3-4ab0-9970-6745835609b1.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/d0c02a06-1058-46c9-bd85-3a5e5b97303a/385eaebc-c7da-4a87-8a54-d03298e0f9e5.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/d0c02a06-1058-46c9-bd85-3a5e5b97303a/e718d52b-1627-46e5-b840-3143409b04fd.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/d0c02a06-1058-46c9-bd85-3a5e5b97303a/38a4ffae-770b-4f45-a97a-5bfd687dd3c3.jpg"
-  ]
- },
- {
   "id": "MM-9A3C8B",
   "year": 2023,
   "make": "Land Rover",
@@ -926,25 +1038,25 @@
   ]
  },
  {
-  "id": "MM-20E508",
-  "year": 2025,
-  "make": "Ford",
-  "model": "Explorer",
-  "trim": "Platinum",
-  "price": 46500,
-  "mileage": 22000,
-  "engine": "2.3L turbo 4-cylinder",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "10-speed automatic",
+  "id": "MM-71C8FD",
+  "year": 2022,
+  "make": "Land Rover",
+  "model": "Range Rover Velar",
+  "trim": "P250 S R-Dynamic",
+  "price": 32667,
+  "mileage": 26831,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "transmission": "8-speed automatic",
   "fuel": "Petrol",
   "exterior": "Black",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/0e3cd78b-47ab-471a-8876-52992b0191ca/913355e6-cb85-4dc0-ac34-4cc7b2dc9c14.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/0e3cd78b-47ab-471a-8876-52992b0191ca/c17b65b4-20d1-43bf-9294-ff50b22ecc23.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/0e3cd78b-47ab-471a-8876-52992b0191ca/3311aabf-065d-426a-814e-b0de44813abf.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/0e3cd78b-47ab-471a-8876-52992b0191ca/74607fdf-a371-4ae9-987a-fa5155d3bcf2.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/0e3cd78b-47ab-471a-8876-52992b0191ca/08fcd146-0cde-4d18-af68-28ae15153802.jpeg"
+   "media/cars/mm-71c8fd/1.jpg",
+   "media/cars/mm-71c8fd/2.jpg",
+   "media/cars/mm-71c8fd/3.jpg",
+   "media/cars/mm-71c8fd/4.jpg",
+   "media/cars/mm-71c8fd/5.jpg"
   ]
  },
  {

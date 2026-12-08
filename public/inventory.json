@@ -44,6 +44,29 @@
   ]
  },
  {
+  "id": "MM-6324B4",
+  "year": 2027,
+  "make": "Mercedes-Benz",
+  "model": "AMG GLE 53",
+  "trim": "4MATIC+ Coup\u00e9",
+  "price": 114648,
+  "mileage": 0,
+  "engine": "3.0L turbo 6-cylinder mild hybrid",
+  "drivetrain": "All-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Green",
+  "interior": "Tan",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/5f57a5aa-a68d-5cf4-8b46-83544ba1ff56/b8bdbac9-65f3-4d27-ab59-5c69542bd504/2Yi0H-LqmGaDPofp-JczWWGL_LI.jpg",
+   "media/cars/mm-6324b4/2.jpg",
+   "https://platform.cstatic-images.com/in/v2/5f57a5aa-a68d-5cf4-8b46-83544ba1ff56/b8bdbac9-65f3-4d27-ab59-5c69542bd504/4rTJ9QNIXhC883S5G4ptfZMNTlw.jpg",
+   "https://platform.cstatic-images.com/in/v2/5f57a5aa-a68d-5cf4-8b46-83544ba1ff56/b8bdbac9-65f3-4d27-ab59-5c69542bd504/w14Z_l1zD9aycSDzmL95m9fU48s.jpg",
+   "https://platform.cstatic-images.com/in/v2/5f57a5aa-a68d-5cf4-8b46-83544ba1ff56/b8bdbac9-65f3-4d27-ab59-5c69542bd504/cRy-Kk4vu85xDCZOOqn7j_8XtGA.jpg"
+  ]
+ },
+ {
   "id": "MM-C6B204",
   "year": 2025,
   "make": "Toyota",

@@ -1128,28 +1128,6 @@
   ]
  },
  {
-  "id": "MM-563DCA",
-  "year": 2024,
-  "make": "Toyota",
-  "model": "Tacoma",
-  "trim": "TRD Sport",
-  "price": 32950,
-  "mileage": 29000,
-  "engine": "2.4L turbo 4-cylinder",
-  "drivetrain": "Four-wheel drive",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "interior": "Red",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/ed923190-3ee5-4dce-b713-68eac7dd1fbe/14ed174e-fa48-4f5b-85f6-43f883f2b551",
-   "https://platform.cstatic-images.com/in/v2/p2p/ed923190-3ee5-4dce-b713-68eac7dd1fbe/508cefa0-38eb-48ac-a73c-e1e5a06527fc",
-   "https://platform.cstatic-images.com/in/v2/p2p/ed923190-3ee5-4dce-b713-68eac7dd1fbe/c2935153-1e37-421c-895f-e07fb70010ac",
-   "https://platform.cstatic-images.com/in/v2/p2p/ed923190-3ee5-4dce-b713-68eac7dd1fbe/ef739433-0341-4afb-b49c-1337b95131dc",
-   "https://platform.cstatic-images.com/in/v2/p2p/ed923190-3ee5-4dce-b713-68eac7dd1fbe/fb696867-b3bb-4fd6-b12b-cc677527b6b5"
-  ]
- },
- {
   "id": "MM-A04CDE",
   "year": 2022,
   "make": "Mercedes-Benz",

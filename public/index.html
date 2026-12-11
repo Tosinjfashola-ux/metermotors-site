@@ -1578,6 +1578,17 @@ function show() {
 }
 addEventListener('hashchange', () => { if (!lb.hidden) lbClose(); show(); }); show();
 $('#menuBtn').addEventListener('click', () => { const o = $('#nav').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); });
+/* clicking the link for the page you're already on takes you back to the top */
+document.querySelector('header').addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]'); if (!a) return;
+  const href = a.getAttribute('href');
+  const here = location.hash || '#home';
+  if (href !== here && !(href === '#home' && here === '#')) return;
+  e.preventDefault();
+  $('#nav').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded','false');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({top: 0, behavior: still ? 'auto' : 'smooth'});
+});
 document.addEventListener('click', e => {
   const p = e.target.closest('[data-pick]'); if (!p) return;
   const [sid, j] = p.dataset.pick.split(':'), st = styleOf(sid), m = st && st.models[+j]; if (!m) return;

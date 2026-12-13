@@ -532,6 +532,28 @@
   ]
  },
  {
+  "id": "MM-BC01E4",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "GLE 350",
+  "trim": "4MATIC",
+  "price": 63821,
+  "mileage": 3031,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/315e4bf6-4e9e-44ee-98d0-079bbd90f047/sYB2ZBOJ1k95vea8JUETRTZBfKY.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/315e4bf6-4e9e-44ee-98d0-079bbd90f047/o7OCBLau0RZG7b1p31klaZmXmvY.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/315e4bf6-4e9e-44ee-98d0-079bbd90f047/6zACzsjs_P89eF50dyLKIcj4EjQ.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/315e4bf6-4e9e-44ee-98d0-079bbd90f047/201f8Oh3Sl1JbOsH19keaJ8rHns.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/315e4bf6-4e9e-44ee-98d0-079bbd90f047/8iDVbWAjE81y5RUC-0FCYMnUK5g.jpg"
+  ]
+ },
+ {
   "id": "MM-7C46C0",
   "year": 2025,
   "make": "BMW",
@@ -640,6 +662,27 @@
    "media/cars/mm-140540/3.jpg",
    "media/cars/mm-140540/4.jpg",
    "media/cars/mm-140540/5.jpg"
+  ]
+ },
+ {
+  "id": "MM-D6B982",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "GLC 300",
+  "price": 49039,
+  "mileage": 4187,
+  "engine": "Turbo 4-cylinder",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Silver",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/214f6844-ad73-44be-a002-ab0692b60fe4/tw3Fwla6wG4UZ41j53BHelqw5G8.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/214f6844-ad73-44be-a002-ab0692b60fe4/s7RHgiPNpwvLgzB8gbmOyaSrQMw.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/214f6844-ad73-44be-a002-ab0692b60fe4/cIpHESCNFvZtnzy5LQs04dJiBus.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/214f6844-ad73-44be-a002-ab0692b60fe4/O0NOfUNJosBdRoM6NWUQ_ib49Yc.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/214f6844-ad73-44be-a002-ab0692b60fe4/c8NZ-CIJeCJl5qbSW7esLd0z-cA.jpg"
   ]
  },
  {
@@ -1147,26 +1190,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/1ebaa536-c1d2-4dc1-b934-55f38c584929/be873030-8fbb-4b6a-bb22-f47f5179b26a.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/1ebaa536-c1d2-4dc1-b934-55f38c584929/87e372ed-1897-4e41-ac91-fd54a24618a6.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/1ebaa536-c1d2-4dc1-b934-55f38c584929/f1d29952-0ffe-469a-82ec-6d6441d0c731.jpg"
-  ]
- },
- {
-  "id": "MM-690D8D",
-  "year": 2023,
-  "make": "Tesla",
-  "model": "Model X",
-  "price": 65000,
-  "mileage": 18000,
-  "engine": "Dual electric motors",
-  "drivetrain": "All-wheel drive",
-  "fuel": "Electric",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/3ab9fa03-c35f-43a5-8e2f-2ee33446fbc1/cc014de7-c148-4ebf-b3a7-06b0627b5c54.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/3ab9fa03-c35f-43a5-8e2f-2ee33446fbc1/ad8975ee-4185-454e-a7cf-0ddc76424260.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/3ab9fa03-c35f-43a5-8e2f-2ee33446fbc1/dfd299de-6564-408b-a4d7-e79cc7c28a17.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/3ab9fa03-c35f-43a5-8e2f-2ee33446fbc1/65624055-ddd4-4b25-b8cc-0b3eeb74745f.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/3ab9fa03-c35f-43a5-8e2f-2ee33446fbc1/25488139-915e-46d9-a578-c9870730bf9a.jpeg"
   ]
  },
  {

@@ -112,29 +112,6 @@
   ]
  },
  {
-  "id": "MM-7CDD7F",
-  "year": 2025,
-  "make": "McLaren",
-  "model": "GTS",
-  "trim": "TechLux",
-  "price": 190171,
-  "mileage": 3465,
-  "engine": "4.0L twin-turbo V8",
-  "drivetrain": "Rear-wheel drive",
-  "transmission": "7-speed dual-clutch automatic",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "interior": "Black and orange",
-  "status": "available",
-  "photos": [
-   "media/cars/mm-7cdd7f/1.jpg",
-   "media/cars/mm-7cdd7f/2.jpg",
-   "media/cars/mm-7cdd7f/3.jpg",
-   "https://platform.cstatic-images.com/in/v2/90fc4ed0-775e-4433-bb7e-b579c5e9a7c6/dc768812-2309-475d-bb58-ca991dc7b6f8/hi722TPLnxjMNRIfEc1COWf78pk.jpg",
-   "https://platform.cstatic-images.com/in/v2/90fc4ed0-775e-4433-bb7e-b579c5e9a7c6/dc768812-2309-475d-bb58-ca991dc7b6f8/lVMQGcG2yyGbxYlyJCTREA0t8ZQ.jpg"
-  ]
- },
- {
   "id": "MM-D8BBF6",
   "year": 2025,
   "make": "Lamborghini",
@@ -290,50 +267,6 @@
   ]
  },
  {
-  "id": "MM-51C4A2",
-  "year": 2025,
-  "make": "Mercedes-Benz",
-  "model": "G-Class",
-  "trim": "AMG G 63",
-  "price": 187150,
-  "mileage": 24368,
-  "engine": "4.0L twin-turbo V8 mild hybrid",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/aae50174-a847-45b3-9f22-a52f8ad43940/tCY7n10v07XX_Adqaxruq8QQtxc.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/aae50174-a847-45b3-9f22-a52f8ad43940/1GLTfCM9utZx111YspBekJ-7D3o.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/aae50174-a847-45b3-9f22-a52f8ad43940/gCim_dKHU6_Ip_kLHKCmqYJ1LVg.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/aae50174-a847-45b3-9f22-a52f8ad43940/gN9zh6yNI_05TS8cQpIiVFh8mSw.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/aae50174-a847-45b3-9f22-a52f8ad43940/cWu3tu5nOEgpshnImw6-SJie008.jpg"
-  ]
- },
- {
-  "id": "MM-035AB5",
-  "year": 2021,
-  "make": "Mercedes-Benz",
-  "model": "G-Class",
-  "trim": "AMG G 63",
-  "price": 141976,
-  "mileage": 22642,
-  "engine": "4.0L twin-turbo V8",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/b468c6a9-c4bc-4e52-82af-21f9cab1aa92/361ad5ae-3d94-4362-b8ba-d8337e8b35fa/OI-ed9D49va6cY34OJtIit1Xw2A.jpg",
-   "https://platform.cstatic-images.com/in/v2/b468c6a9-c4bc-4e52-82af-21f9cab1aa92/361ad5ae-3d94-4362-b8ba-d8337e8b35fa/Y1tRO5z_VICogWm_EXoNsSWoCo4.jpg",
-   "https://platform.cstatic-images.com/in/v2/b468c6a9-c4bc-4e52-82af-21f9cab1aa92/361ad5ae-3d94-4362-b8ba-d8337e8b35fa/tyXLgqICnp-8x7VVA1c_2_VcyZI.jpg",
-   "https://platform.cstatic-images.com/in/v2/b468c6a9-c4bc-4e52-82af-21f9cab1aa92/361ad5ae-3d94-4362-b8ba-d8337e8b35fa/pBSISJULfgRgKJlB3V0XlwMCIRo.jpg",
-   "https://platform.cstatic-images.com/in/v2/b468c6a9-c4bc-4e52-82af-21f9cab1aa92/361ad5ae-3d94-4362-b8ba-d8337e8b35fa/hqYLz60DYkNQw2IfJEJLj8_9lsM.jpg"
-  ]
- },
- {
   "id": "MM-035321",
   "year": 2023,
   "make": "Lexus",
@@ -380,24 +313,25 @@
   ]
  },
  {
-  "id": "MM-5B1BBF",
-  "year": 2022,
-  "make": "BMW",
-  "model": "X5 M",
-  "price": 72500,
-  "mileage": 17700,
-  "engine": "4.4L twin-turbo V8",
+  "id": "MM-9B1435",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "GLE 450",
+  "trim": "4MATIC",
+  "price": 72162,
+  "mileage": 1712,
+  "engine": "Turbo 6-cylinder",
   "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
+  "transmission": "9-speed automatic",
   "fuel": "Petrol",
-  "exterior": "Black",
+  "exterior": "White",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/3d305476-e927-4651-8de5-6ab380d1995d/87c1d08e-2414-4944-87e2-2c919a9a472a.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/3d305476-e927-4651-8de5-6ab380d1995d/37cd60c2-dc81-49df-866d-1b7b3df5b0a4.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/3d305476-e927-4651-8de5-6ab380d1995d/f59e7396-56a6-489e-9dfb-d2d5d327784a.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/3d305476-e927-4651-8de5-6ab380d1995d/cf05d648-7040-4a41-ba89-8f758988c75a.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/3d305476-e927-4651-8de5-6ab380d1995d/5f763592-f670-4bd5-b9a2-423e4f1821fb.jpeg"
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1acba354-da7f-436c-bfe8-f52b6d6469f3/VFmGPnSbLRTLfLs8e1aqeG2A1T8.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1acba354-da7f-436c-bfe8-f52b6d6469f3/HaVN5LSEWGWIghbheyvlJO2lnq4.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1acba354-da7f-436c-bfe8-f52b6d6469f3/po3-lXlGPE2LF5_4_GRQxDqPmNw.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1acba354-da7f-436c-bfe8-f52b6d6469f3/XQXNDjn29mt5jTt5Mxk8rOm620Y.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1acba354-da7f-436c-bfe8-f52b6d6469f3/YYKV9PzKyOHlFQRMj2R24rz9eL8.jpg"
   ]
  },
  {
@@ -599,25 +533,25 @@
   ]
  },
  {
-  "id": "MM-44F55B",
-  "year": 2024,
+  "id": "MM-E9B798",
+  "year": 2026,
   "make": "Land Rover",
-  "model": "Range Rover Sport",
-  "trim": "P360 SE",
-  "price": 65000,
-  "mileage": 9900,
-  "engine": "3.0L turbo 6-cylinder mild hybrid",
+  "model": "Defender 110",
+  "trim": "P300 S",
+  "price": 64530,
+  "mileage": 9174,
+  "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "All-wheel drive",
   "transmission": "8-speed automatic",
   "fuel": "Petrol",
-  "exterior": "White",
+  "exterior": "Grey",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/8ffd6923-1603-4d23-ad10-202772038942/4627a4cb-6af4-4821-b5f0-57964df26dea.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/8ffd6923-1603-4d23-ad10-202772038942/2e13af70-1e70-440d-84ad-d91089a192a4.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/8ffd6923-1603-4d23-ad10-202772038942/a981ce4e-ab0c-4a4c-a94d-7a19162b052c.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/8ffd6923-1603-4d23-ad10-202772038942/e5c98177-e399-4588-bd05-f83a048c0a5f.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/8ffd6923-1603-4d23-ad10-202772038942/43818134-cd35-4949-986e-e17edf2e1def.jpeg"
+   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/b41cba01-a831-4130-a3ab-cb865661fa14/rDkAcBycanudocBs7Y1Du5fGhBo.jpg",
+   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/b41cba01-a831-4130-a3ab-cb865661fa14/D6gWcWbk1gHv16oLif6sPyctHt8.jpg",
+   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/b41cba01-a831-4130-a3ab-cb865661fa14/24AxcdJT3Du5Rf2mngZorCbwSXU.jpg",
+   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/b41cba01-a831-4130-a3ab-cb865661fa14/YoVg-cpB1iOMjerLNOV48M9vR8c.jpg",
+   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/b41cba01-a831-4130-a3ab-cb865661fa14/fHIUU2m_VUklJ4Yjrb8oqlc6EZ0.jpg"
   ]
  },
  {
@@ -709,25 +643,25 @@
   ]
  },
  {
-  "id": "MM-F63FDC",
-  "year": 2025,
-  "make": "Toyota",
-  "model": "Sequoia",
-  "trim": "Capstone",
-  "price": 67500,
-  "mileage": 31820,
-  "engine": "3.4L twin-turbo V6 hybrid",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "10-speed automatic",
-  "fuel": "Hybrid",
-  "exterior": "Black",
+  "id": "MM-F93D27",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "E-Class",
+  "trim": "E 350 4MATIC",
+  "price": 59969,
+  "mileage": 1927,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/00ac8bb2-eff8-40d1-a7db-7fbea62138d4/b9cebbce-66fa-48fa-9718-d6d5ba2b0888",
-   "https://platform.cstatic-images.com/in/v2/p2p/00ac8bb2-eff8-40d1-a7db-7fbea62138d4/b8e34bb3-8288-44e9-9805-1d1114aec243",
-   "https://platform.cstatic-images.com/in/v2/p2p/00ac8bb2-eff8-40d1-a7db-7fbea62138d4/6f44b34d-3734-40c0-a346-4f22fb939789",
-   "https://platform.cstatic-images.com/in/v2/p2p/00ac8bb2-eff8-40d1-a7db-7fbea62138d4/b191aafe-88bb-4285-891e-c584153ca887",
-   "https://platform.cstatic-images.com/in/v2/p2p/00ac8bb2-eff8-40d1-a7db-7fbea62138d4/327ef711-313f-4198-baac-7a23a1541745"
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/887a7a78-2bac-4850-a413-cf7dcd78c2a2/A2x3RvbK5lG7aJLYeXf21sBosqM.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/887a7a78-2bac-4850-a413-cf7dcd78c2a2/nH8JXJ-FVMpbcrDgT1jJafqeTYA.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/887a7a78-2bac-4850-a413-cf7dcd78c2a2/MQ2nGztpEDkmKsmfv_lxM9su-Ww.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/887a7a78-2bac-4850-a413-cf7dcd78c2a2/hEm39L1JgZlcagHjpS0EMxP9r8s.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/887a7a78-2bac-4850-a413-cf7dcd78c2a2/BoxqDq5ESF6lWL5u5zUQXGoKP9s.jpg"
   ]
  },
  {
@@ -750,28 +684,6 @@
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/8982dcd1-e45c-4da6-ac94-891f8bbfbdd3/FkRgbpJVCPntNHbp8usoShDui0A.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/8982dcd1-e45c-4da6-ac94-891f8bbfbdd3/349O1t2i2kXjm1AWmK4aUtgtT30.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/8982dcd1-e45c-4da6-ac94-891f8bbfbdd3/H_K8XVkhLzagnlHVDEpXjkRMduk.jpg"
-  ]
- },
- {
-  "id": "MM-68160D",
-  "year": 2023,
-  "make": "Toyota",
-  "model": "Sequoia",
-  "trim": "Limited",
-  "price": 58000,
-  "mileage": 49900,
-  "engine": "3.4L twin-turbo V6 hybrid",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "10-speed automatic",
-  "fuel": "Hybrid",
-  "exterior": "Green",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/904379ca-f660-4f9c-9219-304e7236b9e9/2f7ae4cf-784a-4e26-895d-37073521165b.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/904379ca-f660-4f9c-9219-304e7236b9e9/66d807c2-d04c-4cf0-87df-659ece2f4d2b.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/904379ca-f660-4f9c-9219-304e7236b9e9/5d5831d4-8d3e-4556-9796-4f886d549d40.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/904379ca-f660-4f9c-9219-304e7236b9e9/273bd2b9-3316-4761-8727-04295555b937.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/904379ca-f660-4f9c-9219-304e7236b9e9/abe16762-2945-4b91-9a71-8018a682d47a.jpeg"
   ]
  },
  {
@@ -864,25 +776,25 @@
   ]
  },
  {
-  "id": "MM-570B1F",
+  "id": "MM-9FECCB",
   "year": 2024,
   "make": "Land Rover",
   "model": "Defender 110",
-  "trim": "P300 S",
-  "price": 55900,
-  "mileage": 23000,
+  "trim": "P300",
+  "price": 44983,
+  "mileage": 36540,
   "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "All-wheel drive",
   "transmission": "8-speed automatic",
   "fuel": "Petrol",
-  "exterior": "White",
+  "exterior": "Grey",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/8b6da2a9-0377-4bdd-b6c9-98fb17576f65/197ed422-2943-4571-a96e-22115d389c2b.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/8b6da2a9-0377-4bdd-b6c9-98fb17576f65/591defbb-f3fb-448b-8716-600ff3e5a572.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/8b6da2a9-0377-4bdd-b6c9-98fb17576f65/977c06c6-9dc0-4c30-b262-99e45929b93e.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/8b6da2a9-0377-4bdd-b6c9-98fb17576f65/0ae7498c-5b27-43a0-9952-7f07bfb92ac1.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/8b6da2a9-0377-4bdd-b6c9-98fb17576f65/152c71e7-3b17-4364-ace0-594094393d2c.jpeg"
+   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/2412d4a7-149c-4d07-be53-ce32bd765107/GBuDlpJtRToz3wz3U-2RbqHoHrI.jpg",
+   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/2412d4a7-149c-4d07-be53-ce32bd765107/pO3T95zC7JBO7uU-4eUPfLe_z9Y.jpg",
+   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/2412d4a7-149c-4d07-be53-ce32bd765107/YqQHNrDbsq3ftkbV37ud_yZXQnk.jpg",
+   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/2412d4a7-149c-4d07-be53-ce32bd765107/L0vvAujLMw5UASI2WupOJlJPAUc.jpg",
+   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/2412d4a7-149c-4d07-be53-ce32bd765107/CpyH2xf5Rx56pgw5mSPuoILNRmg.jpg"
   ]
  },
  {
@@ -891,7 +803,7 @@
   "make": "Land Rover",
   "model": "Range Rover",
   "trim": "P530 SE",
-  "price": 82500,
+  "price": 81500,
   "mileage": 40900,
   "engine": "4.4L twin-turbo V8",
   "drivetrain": "All-wheel drive",
@@ -996,45 +908,47 @@
   ]
  },
  {
-  "id": "MM-3EE898",
-  "year": 2024,
-  "make": "Lexus",
-  "model": "IS 350",
-  "trim": "F SPORT Design",
-  "price": 41500,
-  "mileage": 8000,
-  "engine": "3.5L V6",
+  "id": "MM-BABDDF",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "C-Class",
+  "trim": "C 300",
+  "price": 50595,
+  "mileage": 3367,
+  "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "Rear-wheel drive",
-  "fuel": "Petrol",
-  "exterior": "Silver",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/ba4f8c6f-6b7f-4e90-a6b7-3a2b07e9a3f8/92d0f9ae-0c3b-4881-98a1-a16860fceea0.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/ba4f8c6f-6b7f-4e90-a6b7-3a2b07e9a3f8/19cae427-9f51-46a9-b14f-dbfd11b587b3.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/ba4f8c6f-6b7f-4e90-a6b7-3a2b07e9a3f8/8e083dea-698b-49dd-93e7-db307ad44677.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/ba4f8c6f-6b7f-4e90-a6b7-3a2b07e9a3f8/e87a5b7c-b159-4d5c-83bf-ca7c83a2277f.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/ba4f8c6f-6b7f-4e90-a6b7-3a2b07e9a3f8/6ff70d14-1468-47ce-828c-35a58875dab1.jpeg"
-  ]
- },
- {
-  "id": "MM-F34013",
-  "year": 2024,
-  "make": "Lexus",
-  "model": "NX 250",
-  "price": 37113,
-  "mileage": 29694,
-  "engine": "2.5L 4-cylinder",
-  "drivetrain": "Front-wheel drive",
-  "transmission": "8-speed automatic",
+  "transmission": "9-speed automatic",
   "fuel": "Petrol",
   "exterior": "Grey",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/d36434af-4341-453d-b776-1200374eac7e/d75b6245-7765-46ac-b972-23bb5a9e741c",
-   "https://platform.cstatic-images.com/in/v2/p2p/d36434af-4341-453d-b776-1200374eac7e/92f046a5-41da-4a41-b6a6-c761fa4e86bb",
-   "https://platform.cstatic-images.com/in/v2/p2p/d36434af-4341-453d-b776-1200374eac7e/ad7d4bf8-9b44-46e1-aef1-e7b4932cb63e",
-   "https://platform.cstatic-images.com/in/v2/p2p/d36434af-4341-453d-b776-1200374eac7e/ae11e377-4e55-4214-9f3a-14bdc5a200f2",
-   "https://platform.cstatic-images.com/in/v2/p2p/d36434af-4341-453d-b776-1200374eac7e/cbab744e-f5c7-4e34-b418-0da86233ce8c"
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/de325cd8-c6c8-482b-8556-dfcab8c9655b/s9DRHB8xwkOLtiiUNwDFvyJuBJM.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/de325cd8-c6c8-482b-8556-dfcab8c9655b/ZEWs-7W83-E8K3xpxluw9PCbqDA.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/de325cd8-c6c8-482b-8556-dfcab8c9655b/IU-f1G8KxgRRHvvpGsL6u4bmkWI.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/de325cd8-c6c8-482b-8556-dfcab8c9655b/qhdODcbAMZKoZ7JebuAPZCCikws.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/de325cd8-c6c8-482b-8556-dfcab8c9655b/7ZR0fJX1ihs54AqDSte_RY3fI-g.jpg"
+  ]
+ },
+ {
+  "id": "MM-DD754C",
+  "year": 2025,
+  "make": "Mercedes-Benz",
+  "model": "GLA 250",
+  "trim": "4MATIC",
+  "price": 32381,
+  "mileage": 29472,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "transmission": "8-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c1c0a890-8131-4df9-8eff-2a938c945bbc/vSGF5z-753BRlWC8Zg0TqhTCCUQ.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c1c0a890-8131-4df9-8eff-2a938c945bbc/WCA-DeQ6GKHRkGQLeWXX8kzUuzM.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c1c0a890-8131-4df9-8eff-2a938c945bbc/VZe12vc27rEHkFCN5a-5bbhcpHA.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c1c0a890-8131-4df9-8eff-2a938c945bbc/ohcYnIuurkfEN0txgxAgHJg86k8.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c1c0a890-8131-4df9-8eff-2a938c945bbc/g5k1QQLzjEe1_iIvgwViwwtl-3I.jpg"
   ]
  },
  {
@@ -1169,27 +1083,6 @@
    "https://platform.cstatic-images.com/in/v2/745ddc88-b788-51b3-9b4c-5ae180ffbef4/64fe1005-6789-4161-bb54-2e2859d1e886/WAwk7KkBA-29v3zAwBSRWTOUL-Y.jpg",
    "https://platform.cstatic-images.com/in/v2/745ddc88-b788-51b3-9b4c-5ae180ffbef4/64fe1005-6789-4161-bb54-2e2859d1e886/Y0L5NwblwGDmQOTUTHgweMN4V80.jpg",
    "https://platform.cstatic-images.com/in/v2/745ddc88-b788-51b3-9b4c-5ae180ffbef4/64fe1005-6789-4161-bb54-2e2859d1e886/YEjRY1EjADcqINXTeFSLcUI2tNE.jpg"
-  ]
- },
- {
-  "id": "MM-8648AD",
-  "year": 2023,
-  "make": "Tesla",
-  "model": "Model Y",
-  "trim": "Long Range",
-  "price": 32495,
-  "mileage": 39973,
-  "engine": "Dual electric motors",
-  "drivetrain": "All-wheel drive",
-  "fuel": "Electric",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/1ebaa536-c1d2-4dc1-b934-55f38c584929/c95ead24-8c6f-4f2b-8925-1481d9c41b92.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1ebaa536-c1d2-4dc1-b934-55f38c584929/dd4f7fee-caf8-43ba-9dab-6ef324a97666.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1ebaa536-c1d2-4dc1-b934-55f38c584929/be873030-8fbb-4b6a-bb22-f47f5179b26a.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1ebaa536-c1d2-4dc1-b934-55f38c584929/87e372ed-1897-4e41-ac91-fd54a24618a6.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1ebaa536-c1d2-4dc1-b934-55f38c584929/f1d29952-0ffe-469a-82ec-6d6441d0c731.jpg"
   ]
  },
  {

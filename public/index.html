@@ -814,7 +814,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
    <p class="lede">We’re adding vehicles to our inventory. In the meantime, tell us the car you’re looking for and we’ll source it for you.</p>
    <div class="cta-btns"><a class="btn n arrow" href="#get-started">Start your request</a><a class="btn o" href="#schedule-a-call">Schedule a call</a></div>
   </div>
-  <p class="inv-note">Prices are in US dollars and include sourcing and purchase. Shipping to Nigeria is shown separately. Nigerian customs duty and clearing are not included and are confirmed with you before purchase. These vehicles are offered by US dealers and can sell quickly, so we confirm availability, condition and history with you before anything is paid. Photos are supplied by the seller.</p>
+  <p class="inv-note">Prices are in US dollars and include sourcing and purchase. Shipping to Nigeria is shown separately. Nigerian customs duty and clearing are not included and are confirmed with you before purchase. Cars can sell quickly, so we confirm availability, condition and history with you before anything is paid.</p>
  </div></div>
 </section>
 
@@ -851,7 +851,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
      <div class="opts" style="margin-top:8px"><label><input type="radio" name="fuel" value="Petrol">Petrol</label><label><input type="radio" name="fuel" value="Hybrid">Hybrid</label><label><input type="radio" name="fuel" value="Electric">Electric</label><label><input type="radio" name="fuel" value="Not sure" checked>Not sure</label></div>
     </div>
     <div><span style="font-weight:500;font-size:15px">Where would you like us to buy?</span>
-     <div class="opts" style="margin-top:8px"><label><input type="radio" name="route" value="Open to either" checked>Open to either</label><label><input type="radio" name="route" value="Auction">Auction</label><label><input type="radio" name="route" value="Dealer or private seller">Dealer or private seller</label></div>
+     <div class="opts" style="margin-top:8px"><label><input type="radio" name="route" value="Open to either" checked>Open to either</label><label><input type="radio" name="route" value="Auction">Auction</label><label><input type="radio" name="route" value="Direct purchase">Direct purchase</label></div>
     </div>
    </fieldset>
    <fieldset>
@@ -987,8 +987,8 @@ const CONFIG = {
 };
 
 const STEPS = [
-  {t:'Sourcing', s:'Complete our short form and we find the right car in the US.', l:'Complete our short form and we’ll be in touch. We then search US auctions, dealers and private sellers, checking each car’s condition, history and eligibility for import into Nigeria.'},
-  {t:'Auction and purchase', s:'We bid at auction or buy directly on your behalf.', l:'Once you have approved the car and agreed the terms, we bid at auction or buy directly from the dealer or seller on your behalf.'},
+  {t:'Sourcing', s:'Complete our short form and we find the right car in the US.', l:'Complete our short form and we’ll be in touch. We then search across the US, checking each car’s condition, history and eligibility for import into Nigeria.'},
+  {t:'Auction and purchase', s:'We bid at auction or buy directly on your behalf.', l:'Once you have approved the car and agreed the terms, we bid at auction or buy the car directly on your behalf.'},
   {t:'Shipping', s:'Transport to a US port, then sea freight to Nigeria.', l:'We arrange inland transport to a US port, followed by sea freight to Nigeria.'},
   {t:'Customs clearance', s:'We handle clearance when your car arrives.', l:'When your car arrives, we manage customs clearance so it passes through the port without the stress.'},
   {t:'Home delivery', s:'Your car, delivered to your door.', l:'We deliver your car from the port straight to your door.'}
@@ -1057,11 +1057,11 @@ function drawGauge() {
 const FAQ = [
   ['How long does the process take?','Typically 6 to 12 weeks from purchase to delivery, depending on the vehicle, its location in the US and shipping schedules.'],
   ['How do I get started?','Complete the short form on our Get started page. We’ll then contact you to talk through options, costs and terms before anything is bought.'],
-  ['Do you only buy at auction?','No. We buy at US auctions and directly from dealers and private sellers. If you are open to either, we consider both.'],
+  ['Do you only buy at auction?','No. We buy at US auctions and directly, wherever the right car is. If you are open to either, we consider both.'],
   ['Which cars can you import?','Every make, from everyday cars to high-end models, in petrol, hybrid and fully electric versions.'],
   ['Do you handle customs clearance?','Yes. Clearance is part of our purchase-to-door service.'],
   ['Can you deliver to my home?','Yes. We deliver your car to your door in Nigeria.'],
-  ['How much will it cost?','That depends on the car, the auction or seller, shipping, and Nigerian duties and levies. We take you through the full costs and terms before you commit.'],
+  ['How much will it cost?','That depends on the car, shipping, and Nigerian duties and levies. We take you through the full costs and terms before you commit.'],
   ['Are there cars that can’t be imported?','Yes. Used vehicles more than 12 years past their year of manufacture cannot be imported, and all imports must be left-hand drive. We keep your search within these rules.'],
   ['Are electric cars cheaper to import?','Fully electric vehicles are currently exempt from import duty and VAT. Hybrids remain subject to both.'],
   ['Still planning your next car?','We’re always happy to discuss options and terms, even if you are only exploring.']
@@ -1719,7 +1719,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
     const carHit = findCars(q); if (carHit) return carHit;
     if (/how long|weeks|timeline|how soon|when will|arrive|delivery time|take\b/.test(s)) return {r: 'bot', t: FAQ[0][1] + ' We keep you updated at every step.'};
     if (/cost|price|duty|duties|customs|fee|charge|how much|shipping|clearing|clearance|tariff/.test(s)) return {r: 'bot', t: `Each car on our [[Inventory]] page shows its price and an estimated cost of shipping to Nigeria: ${usd(INV.shipping)} for most cars and ${usd(INV.shippingExotic)} for Lamborghini, Ferrari, McLaren and Rolls-Royce. Nigerian import duty, levies and clearance depend on the car, and we take you through the full cost before anything is bought. Fully electric cars are currently exempt from import duty and VAT.`};
-    if (/how (does|do|it)|process|work|steps|procedure|start|begin/.test(s)) return {r: 'bot', t: 'We handle everything from purchase to door: we find the car in the US, buy it at auction or from a dealer or private seller, ship it to Nigeria, clear customs and deliver it to your door. To begin, reserve a car on our [[Inventory]] page or tell us what you want on the [[Get started]] form.'};
+    if (/how (does|do|it)|process|work|steps|procedure|start|begin/.test(s)) return {r: 'bot', t: 'We handle everything from purchase to door: we find the car in the US, buy it at auction or directly, ship it to Nigeria, clear customs and deliver it to your door. To begin, reserve a car on our [[Inventory]] page or tell us what you want on the [[Get started]] form.'};
     if (/(old|age|year).*(import|allowed|limit)|right[- ]hand|left[- ]hand/.test(s)) return {r: 'bot', t: FAQ[7][1]};
     if (/electric|\bevs?\b/.test(s)) return {r: 'bot', t: FAQ[8][1]};
     if (/reserve|book|deposit|buy this|order/.test(s)) return {r: 'bot', t: 'To reserve a car, press “Reserve” on any car here or on our [[Inventory]] page. We only need your name and a number, and we’ll take it from there.'};

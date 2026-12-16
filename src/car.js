@@ -138,7 +138,7 @@ ${LOCKUP_DEFS}
  <section class="details">
   <h2>Details</h2>
   <dl class="specs">${specs}</dl>
-  <p class="note">Prices are in US dollars and include sourcing and purchase. Shipping to Nigeria is an estimate. Nigerian customs duty and clearing are not included and are confirmed with you before purchase. This vehicle is offered by a US seller and can sell quickly, so we confirm availability, condition and history with you before anything is paid. Photos are supplied by the seller.</p>
+  <p class="note">Prices are in US dollars and include sourcing and purchase. Shipping to Nigeria is an estimate. Nigerian customs duty and clearing are not included and are confirmed with you before purchase. Cars can sell quickly, so we confirm availability, condition and history with you before anything is paid.</p>
  </section>
 </main>
 ${FOOTER}

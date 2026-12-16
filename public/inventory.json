@@ -229,7 +229,7 @@
   "make": "Toyota",
   "model": "Camry",
   "trim": "XSE",
-  "price": 33891,
+  "price": 32901,
   "mileage": 9477,
   "engine": "2.5L 4-cylinder hybrid",
   "drivetrain": "Front-wheel drive",
@@ -466,6 +466,28 @@
   ]
  },
  {
+  "id": "MM-82D020",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "GLE 350",
+  "trim": "4MATIC",
+  "price": 63942,
+  "mileage": 1684,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/2e75182d-0b72-4d8a-ac5a-ad0e9c74c5df/mZoWLbmKCseH20SHxiOsIRTvtV4.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/2e75182d-0b72-4d8a-ac5a-ad0e9c74c5df/H-uGwQu5my3Kj6Of5IRi3kQdpWo.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/2e75182d-0b72-4d8a-ac5a-ad0e9c74c5df/My0haqiZN1n2VZzkl3QpbueaF0s.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/2e75182d-0b72-4d8a-ac5a-ad0e9c74c5df/3Mn0GIGJZ06Qs8fJrew3ySljAFE.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/2e75182d-0b72-4d8a-ac5a-ad0e9c74c5df/y9LpOLBEU2Juee5ad2jhoKgpR9Y.jpg"
+  ]
+ },
+ {
   "id": "MM-7C46C0",
   "year": 2025,
   "make": "BMW",
@@ -598,6 +620,48 @@
   ]
  },
  {
+  "id": "MM-8B380A",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "GLC 300",
+  "price": 47868,
+  "mileage": 4531,
+  "engine": "Turbo 4-cylinder",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Silver",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/caf6d810-371a-4db7-a616-55bae5308d5b/DmG5fRvCExl6P4ZfMfSANYv0W6E.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/caf6d810-371a-4db7-a616-55bae5308d5b/sGrufoIcpV042cK-6zY1h41b_Vw.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/caf6d810-371a-4db7-a616-55bae5308d5b/d7vNMoU6Dm8Z8pk1Ili-MOXyVpk.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/caf6d810-371a-4db7-a616-55bae5308d5b/7iaznth_J2zwgLoLovv3EzDfS0I.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/caf6d810-371a-4db7-a616-55bae5308d5b/KsdVwhuYGfNfo5BjZzbonS4WHGQ.jpg"
+  ]
+ },
+ {
+  "id": "MM-4BD01E",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "GLC 300",
+  "price": 51992,
+  "mileage": 2384,
+  "engine": "Turbo 4-cylinder",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1de69e83-5f09-4f7d-bfb3-7002bf9cef08/JZnEcdhrXujiBjmS33-WxZelTwY.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1de69e83-5f09-4f7d-bfb3-7002bf9cef08/qmTyX00-othnnewhw5sQIpNTAUE.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1de69e83-5f09-4f7d-bfb3-7002bf9cef08/QbrP7wIT0gnq-a9fA18WWRKjQZE.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1de69e83-5f09-4f7d-bfb3-7002bf9cef08/RS_3WrOQnT_cjgIf2BaL58imrnI.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1de69e83-5f09-4f7d-bfb3-7002bf9cef08/YnQMdOci87T01m5ku4IIXv403Yk.jpg"
+  ]
+ },
+ {
   "id": "MM-1BC249",
   "year": 2024,
   "make": "Lexus",
@@ -640,6 +704,72 @@
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/887a7a78-2bac-4850-a413-cf7dcd78c2a2/MQ2nGztpEDkmKsmfv_lxM9su-Ww.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/887a7a78-2bac-4850-a413-cf7dcd78c2a2/hEm39L1JgZlcagHjpS0EMxP9r8s.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/887a7a78-2bac-4850-a413-cf7dcd78c2a2/BoxqDq5ESF6lWL5u5zUQXGoKP9s.jpg"
+  ]
+ },
+ {
+  "id": "MM-4F128F",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "E-Class",
+  "trim": "E 350",
+  "price": 62831,
+  "mileage": 1806,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/43ee7dc7-eabc-4dda-9bb7-99482eac597d/jKYjjdOG7UAnw0h4iIcWP36ap8k.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/43ee7dc7-eabc-4dda-9bb7-99482eac597d/y31hxHxAMzOAVcVZr_VZ78mYEK4.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/43ee7dc7-eabc-4dda-9bb7-99482eac597d/-2LKSJT2WN-i_a3oMT4AYDzzGZk.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/43ee7dc7-eabc-4dda-9bb7-99482eac597d/uyBNDim5oi3w8CIuylXNHycRAk8.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/43ee7dc7-eabc-4dda-9bb7-99482eac597d/7Ec8VgBR93epfg_kdZCfbXjSHvg.jpg"
+  ]
+ },
+ {
+  "id": "MM-5A04CE",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "E-Class",
+  "trim": "E 350",
+  "price": 65620,
+  "mileage": 2752,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Silver",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/10dba1dd-6581-4c7d-af1f-b9bd7117f4ae/ZLu1FjRK_6sxKOprCVcHouWUudw.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/10dba1dd-6581-4c7d-af1f-b9bd7117f4ae/AhWvFifp6WujrXM7meuOwz8ZGH8.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/10dba1dd-6581-4c7d-af1f-b9bd7117f4ae/fmSy3SEKHpKGh0BCSK2TQTMKH4U.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/10dba1dd-6581-4c7d-af1f-b9bd7117f4ae/U28pqXmXBWPHaTuX4OKHQJN-_yM.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/10dba1dd-6581-4c7d-af1f-b9bd7117f4ae/Y0WqSBoR-c75pCSNOJa6poVhyes.jpg"
+  ]
+ },
+ {
+  "id": "MM-282470",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "E-Class",
+  "trim": "E 350 4MATIC",
+  "price": 66636,
+  "mileage": 3491,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Grey",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/6543ac5f-7c68-447c-9c2f-a39c4e3790bc/m9imedbEVgqtlcLr7vUbh1f7lmU.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/6543ac5f-7c68-447c-9c2f-a39c4e3790bc/-ceZHpLSBzJv8MI77tUKXOkukdA.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/6543ac5f-7c68-447c-9c2f-a39c4e3790bc/VxOAvwRR9294saDCyv1ObGueRYU.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/6543ac5f-7c68-447c-9c2f-a39c4e3790bc/9Ap8gyp8Jsyw-XZM2ViZ4jB7-_o.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/6543ac5f-7c68-447c-9c2f-a39c4e3790bc/XzLTHWOMi19zRrncZq7BO4QPGqU.jpg"
   ]
  },
  {
@@ -704,51 +834,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/ea002c84-8a72-4716-872a-10c109dbbbf5/aa409d25-917b-4ac5-94a8-3e0e64c625b1.JPEG",
    "https://platform.cstatic-images.com/in/v2/p2p/ea002c84-8a72-4716-872a-10c109dbbbf5/f353ab70-5320-4e6b-866f-6dcd7830bcf1.JPG",
    "https://platform.cstatic-images.com/in/v2/p2p/ea002c84-8a72-4716-872a-10c109dbbbf5/58945fe7-2400-47c4-bbd3-5e2c7b591853.JPEG"
-  ]
- },
- {
-  "id": "MM-50344B",
-  "year": 2024,
-  "make": "Toyota",
-  "model": "Grand Highlander",
-  "trim": "XLE",
-  "price": 46000,
-  "mileage": 26480,
-  "engine": "2.4L turbo 4-cylinder",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Beige",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/89a8a025-3032-4178-973c-58b0e1ca796f/86b1587e-e17a-42cc-93aa-5de927897f09",
-   "https://platform.cstatic-images.com/in/v2/p2p/89a8a025-3032-4178-973c-58b0e1ca796f/02129040-0147-4acb-8417-1a3d92641ee0",
-   "https://platform.cstatic-images.com/in/v2/p2p/89a8a025-3032-4178-973c-58b0e1ca796f/7fb3a8b3-06b5-40f1-ba94-745e8fc1b18e",
-   "https://platform.cstatic-images.com/in/v2/p2p/89a8a025-3032-4178-973c-58b0e1ca796f/7e722d9c-9a39-4db3-8670-c5e127ee264c",
-   "https://platform.cstatic-images.com/in/v2/p2p/89a8a025-3032-4178-973c-58b0e1ca796f/6544d29f-86b4-4903-a6ab-8f044ffbafd0"
-  ]
- },
- {
-  "id": "MM-303982",
-  "year": 2019,
-  "make": "Mercedes-Benz",
-  "model": "G-Class",
-  "trim": "AMG G 63",
-  "price": 88999,
-  "mileage": 56219,
-  "engine": "4.0L twin-turbo V8",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "interior": "Black",
-  "status": "available",
-  "photos": [
-   "media/cars/mm-303982/1.jpg",
-   "media/cars/mm-303982/2.jpg",
-   "media/cars/mm-303982/3.jpg",
-   "media/cars/mm-303982/4.jpg",
-   "media/cars/mm-303982/5.jpg"
   ]
  },
  {
@@ -928,6 +1013,50 @@
   ]
  },
  {
+  "id": "MM-D7E9B8",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "C-Class",
+  "trim": "C 300",
+  "price": 51377,
+  "mileage": 4790,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Blue",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/b179b2ad-803c-4be2-94c4-5e0bf77f3acc/UYKCJZ4riMR2a2hGHn2mAPI4aqg.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/b179b2ad-803c-4be2-94c4-5e0bf77f3acc/iRl5WyRw3B-dWM0myGOEoAeY6e0.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/b179b2ad-803c-4be2-94c4-5e0bf77f3acc/dF4eJWCYyYQeJRWngPFK4rxMcIQ.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/b179b2ad-803c-4be2-94c4-5e0bf77f3acc/7UIM8V6EJltASLkVLFF6Oj1HoPY.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/b179b2ad-803c-4be2-94c4-5e0bf77f3acc/BgJ6wR6M_FDKHkW0OQhdYaFrFAM.jpg"
+  ]
+ },
+ {
+  "id": "MM-D610D7",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "C-Class",
+  "trim": "C 300",
+  "price": 51810,
+  "mileage": 2500,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Silver",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c2553bbc-5a9f-4db1-9fd6-92a61ecfcb3c/hKAy0-PfhY8spoZQJPD93h2cg04.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c2553bbc-5a9f-4db1-9fd6-92a61ecfcb3c/2dzLjsLMcTjAfc6DjDAg_PenoqI.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c2553bbc-5a9f-4db1-9fd6-92a61ecfcb3c/afmpA4jlmsi0MbXU-Fzs0KjqQ_0.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c2553bbc-5a9f-4db1-9fd6-92a61ecfcb3c/tiGSOUDulx427WxJ4PKxzJsioS4.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c2553bbc-5a9f-4db1-9fd6-92a61ecfcb3c/LhSIP7sv0L_b6WoFhMIImAOc164.jpg"
+  ]
+ },
+ {
   "id": "MM-DD754C",
   "year": 2025,
   "make": "Mercedes-Benz",
@@ -947,6 +1076,27 @@
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c1c0a890-8131-4df9-8eff-2a938c945bbc/VZe12vc27rEHkFCN5a-5bbhcpHA.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c1c0a890-8131-4df9-8eff-2a938c945bbc/ohcYnIuurkfEN0txgxAgHJg86k8.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/c1c0a890-8131-4df9-8eff-2a938c945bbc/g5k1QQLzjEe1_iIvgwViwwtl-3I.jpg"
+  ]
+ },
+ {
+  "id": "MM-E4861C",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "GLA 250",
+  "price": 43290,
+  "mileage": 3096,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "Front-wheel drive",
+  "transmission": "8-speed dual-clutch automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/8cdc4eb3-61a2-4e60-9ca8-a0f57e4af077/4p-N-MUPg3VEsWpjulU_JE-Zhw0.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/8cdc4eb3-61a2-4e60-9ca8-a0f57e4af077/1HvnMrm2vuaBTm6_uIVCjLsMFKg.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/8cdc4eb3-61a2-4e60-9ca8-a0f57e4af077/Zzt0i97384qwrIizSTE6bBKHQe8.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/8cdc4eb3-61a2-4e60-9ca8-a0f57e4af077/s4NyF7YWWA9OuBBuD5_36jvKq44.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/8cdc4eb3-61a2-4e60-9ca8-a0f57e4af077/BIB3G4XtrIs56oDgSXLdr4EtjKA.jpg"
   ]
  },
  {

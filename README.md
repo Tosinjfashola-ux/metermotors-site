@@ -42,6 +42,7 @@ Each car is one entry:
 - Put photos in the order front, rear, side, interior, then any extras. The card shows five; the rest open in the photo viewer.
 - Photos can be cars.com image URLs or files in `public/media/cars/<ref>/` (used for cars Tosin sends from other sites, with dealer details already removed).
 - `vin` and `trim` are optional. A car without a year, make, model, price or photo is not shown.
+- `"request_price": true` (with no `price`) shows "Request price" instead of a price and estimated shipping, on the card, the car page and in the chat; the main button becomes "Request price" and the request arrives as a reservation email asking for the price. Add `"origin": "China"` for cars that are not in the USA (the car page's link preview then says "From China to your door in Nigeria"). Used for the two Jetour T2s (MM-T2SDWG and MM-T2CPRO), whose photos are files in `public/media/cars/`.
 
 ## Car pages
 

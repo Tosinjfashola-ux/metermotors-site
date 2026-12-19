@@ -99,7 +99,7 @@ async function inventoryText(request, env) {
     invCache = cars.map(c => [
       c.id,
       `${c.year} ${c.make} ${c.model}${c.trim ? " " + c.trim : ""}`,
-      `${usd(Math.round(Number(c.price) * 1.06))} on the site + about ${["lamborghini", "ferrari", "mclaren", "rollsroyce"].includes(String(c.make || "").toLowerCase().replace(/[^a-z]/g, "")) ? "$3,000" : "$1,700"} shipping (estimate)`,
+      c.request_price ? "Request price (the team sends the price on request)" : `${usd(Math.round(Number(c.price) * 1.06))} on the site + about ${["lamborghini", "ferrari", "mclaren", "rollsroyce"].includes(String(c.make || "").toLowerCase().replace(/[^a-z]/g, "")) ? "$3,000" : "$1,700"} shipping (estimate)`,
       c.mileage ? `${Number(c.mileage).toLocaleString("en-US")} miles` : "new",
       c.fuel, c.exterior, c.interior ? c.interior + " interior" : "", c.drivetrain, c.engine,
       c.status === "available" ? "" : c.status.toUpperCase(),

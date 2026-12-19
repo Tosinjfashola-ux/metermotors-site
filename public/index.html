@@ -269,6 +269,7 @@ textarea{min-height:120px;resize:vertical}
 .price .main{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .price .main span{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 .price .main b{font:500 30px/1 Inter,system-ui,sans-serif;letter-spacing:-.03em;color:var(--ink)}
+.price .main b.req{font-size:22px;letter-spacing:-.01em}
 .price .row2{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mute)}
 .price .row2 strong{color:var(--ink);font-weight:500}
 .car-act{display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:6px}
@@ -1252,6 +1253,8 @@ const makeKey = m => String(m || '').toLowerCase().replace(/[^a-z]/g, '');
 const shipOf = c => INV.exotic.map(makeKey).includes(makeKey(c && c.make)) ? INV.shippingExotic : INV.shipping;
 let invCars = [], invLoaded = false;
 const usd = n => '$' + Math.round(n).toLocaleString('en-US');
+/* "request_price": true in inventory.json shows Request price instead of a price (for example cars from China) */
+const onReq = c => !!(c && c.request_price);
 const thumb = src => /platform\.cstatic-images\.com\/in\//.test(src) ? src.replace('/in/v2/', '/large/in/v2/') : src;
 /* A car whose listing has ended comes back from cars.com as a blank 310x207 image: hide that car rather than show empty photos. */
 const hideGone = im => { const b = im.closest && im.closest('[data-car]'); if (b && b.dataset.k === '0') { const card = b.closest('article'); if (card) card.hidden = true; } };
@@ -1265,8 +1268,8 @@ function carHTML(c, i) {
   const gal = ph.map((src, k) => `<button type="button" data-car="${i}" data-k="${k}" aria-label="View ${esc(carTitle(c))}, photo ${k + 1}"><img src="${esc(k ? thumb(src) : src)}" alt="${esc(carTitle(c))}, photo ${k + 1}" loading="lazy" decoding="async">${k === 4 && extra > 0 ? `<span class="more-n">+${extra} PHOTOS</span>` : ''}</button>`).join('');
   const specs = [['Mileage', c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' mi' : ''], ['Engine', c.engine], ['Drivetrain', c.drivetrain], ['Transmission', c.transmission], ['Fuel', c.fuel], ['Exterior', c.exterior], ['Interior', c.interior], ['VIN', c.vin]]
     .filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(String(v))}</dd></div>`).join('');
-  const price = sitePrice(c);
-  const wa = CONFIG.whatsapp ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(`Hello Meter Motors, I'm interested in the ${carTitle(c)}${c.trim ? ' ' + c.trim : ''} (ref ${c.id}) listed at ${usd(price)}.`)}` : '';
+  const price = sitePrice(c), req = onReq(c);
+  const wa = CONFIG.whatsapp ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(req ? `Hello Meter Motors, please send me the price of the ${carTitle(c)}${c.trim ? ' ' + c.trim : ''} (ref ${c.id}).` : `Hello Meter Motors, I'm interested in the ${carTitle(c)}${c.trim ? ' ' + c.trim : ''} (ref ${c.id}) listed at ${usd(price)}.`)}` : '';
   return `<article class="car" id="car-${esc(c.id)}">
   <div class="car-gal">${gal}</div>
   <div class="car-body">
@@ -1274,10 +1277,10 @@ function carHTML(c, i) {
    <h3><a href="/car/${encodeURIComponent(c.id)}" target="_blank" rel="noopener" title="Open this car's page to view or share">${esc(carTitle(c))}</a></h3>${c.trim ? `<p class="trim">${esc(c.trim)}</p>` : ''}
    <dl class="specs">${specs}</dl>
    <div class="price">
-    <div class="main"><span>Price</span><b>${usd(price)}</b></div>
-    <div class="row2"><span>Estimated shipping to Nigeria</span><strong>${usd(shipOf(c))}</strong></div>
+    ${req ? `<div class="main"><span>Price</span><b class="req">Request price</b></div>` : `<div class="main"><span>Price</span><b>${usd(price)}</b></div>
+    <div class="row2"><span>Estimated shipping to Nigeria</span><strong>${usd(shipOf(c))}</strong></div>`}
    </div>
-   <div class="car-act">${st === 'sold' ? `<button type="button" class="btn o" data-reserve="${i}" data-want="similar">Find me one like this</button>` : `<button type="button" class="btn n" data-reserve="${i}">Reserve this car</button>`}${wa ? `<a class="btn o" href="${wa}" rel="noopener" aria-label="Ask about this car on WhatsApp">WhatsApp</a>` : ''}</div>
+   <div class="car-act">${st === 'sold' ? `<button type="button" class="btn o" data-reserve="${i}" data-want="similar">Find me one like this</button>` : `<button type="button" class="btn n" data-reserve="${i}">${req ? 'Request price' : 'Reserve this car'}</button>`}${wa ? `<a class="btn o" href="${wa}" rel="noopener" aria-label="Ask about this car on WhatsApp">WhatsApp</a>` : ''}</div>
   </div>
  </article>`;
 }
@@ -1285,7 +1288,9 @@ function carHTML(c, i) {
 const F = {q: '', make: new Set(), model: new Set(), body: new Set(), fuel: new Set(), drive: new Set(), colour: new Set(), pmin: '', pmax: '', ymin: '', ymax: '', miles: ''};
 const SETS = ['make', 'model', 'body', 'fuel', 'drive', 'colour'];
 const bodyOf = c => /\b(F-150|F-250|Tundra|Tacoma|Silverado|Sierra|Ram|Ranger|Frontier|Gladiator|Cybertruck|Maverick|Ridgeline|Titan)\b/i.test(c.model) ? 'Pickup truck'
-  : /\b(Camry|Accord|Civic|Corolla|Avalon|ES|IS|LS|GS|Model 3|Model S|S-Class|E-Class|C-Class|CLA|CT4|CT5|A4|A6|A8|3 Series|5 Series|7 Series|i4|i5|i7|Taycan|Panamera|Malibu|Sonata|K5|Charger|Mustang|Corvette|911)\b/.test(c.model) ? 'Saloon' : 'SUV';
+  : /\b(Sienna|Odyssey|Pacifica|Carnival)\b/.test(c.model) ? 'Minivan'
+  : /Corolla Cross/.test(c.model) ? 'SUV'
+  : /\b(Camry|Accord|Civic|Corolla|Avalon|Prius|Crown|ES|IS|LS|GS|Model 3|Model S|S-Class|E-Class|C-Class|CLA|CT4|CT5|A4|A6|A8|3 Series|5 Series|7 Series|i4|i5|i7|Taycan|Panamera|Malibu|Sonata|K5|Altima|Maxima|Charger|Mustang|Corvette|911)\b/.test(c.model) ? 'Saloon' : 'SUV';
 const driveOf = c => /four|4wd|all|awd|4matic|xdrive|quattro/i.test(c.drivetrain || '') ? '4WD / AWD' : /front/i.test(c.drivetrain || '') ? 'Front-wheel drive' : /rear/i.test(c.drivetrain || '') ? 'Rear-wheel drive' : '';
 const COLOURS = {Black: '#111', White: '#fff', Grey: '#7b8190', Silver: '#c9ced6', Blue: '#2c5aa0', Red: '#b3262e', Green: '#3f6b4a', Beige: '#d8c7a6', Gold: '#c9a54a', Brown: '#6b4a32', Orange: '#e07a1f', Yellow: '#f1c40f'};
 const colourOf = c => { const x = (c.exterior || '').toLowerCase(); return Object.keys(COLOURS).find(k => x.includes(k.toLowerCase()) || (k === 'Grey' && x.includes('gray'))) || ''; };
@@ -1293,7 +1298,7 @@ const sitePrice = c => Math.round((Number(c.price) || 0) * (1 + INV.rate));
 const val = {make: c => c.make, model: c => c.model, body: bodyOf, fuel: c => c.fuel || '', drive: driveOf, colour: colourOf};
 function passes(c, skip) {
   for (const k of SETS) if (k !== skip && F[k].size && !F[k].has(val[k](c))) return false;
-  if (skip !== 'price') { if (F.pmin && sitePrice(c) < +F.pmin) return false; if (F.pmax && sitePrice(c) > +F.pmax) return false; }
+  if (skip !== 'price' && (F.pmin || F.pmax)) { if (onReq(c)) return false; if (F.pmin && sitePrice(c) < +F.pmin) return false; if (F.pmax && sitePrice(c) > +F.pmax) return false; }
   if (skip !== 'year') { if (F.ymin && +c.year < +F.ymin) return false; if (F.ymax && +c.year > +F.ymax) return false; }
   if (skip !== 'miles' && F.miles && (+c.mileage || 0) > +F.miles) return false;
   if (F.q) { const hay = `${c.year} ${c.make} ${c.model} ${c.trim || ''} ${c.exterior || ''} ${c.fuel || ''}`.toLowerCase(); if (!F.q.toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w))) return false; }
@@ -1326,7 +1331,7 @@ function renderFilters() {
   $('#ifBody').innerHTML =
     group('make', 'Make', `<div class="if-opts">${optList('make', makes)}</div>`) +
     group('model', 'Model', `<div class="if-opts">${modelHTML}</div>`) +
-    group('body', 'Body style', `<div class="if-opts">${optList('body', ['SUV', 'Saloon', 'Pickup truck'].filter(b => invCars.some(c => bodyOf(c) === b)))}</div>`) +
+    group('body', 'Body style', `<div class="if-opts">${optList('body', ['SUV', 'Saloon', 'Minivan', 'Pickup truck'].filter(b => invCars.some(c => bodyOf(c) === b)))}</div>`) +
     group('price', 'Price', `<div class="if-range"><label>Min${sel('pmin', PRICES.map(v => [v, usd(v)]), 'No min')}</label><label>Max${sel('pmax', PRICES.map(v => [v, usd(v)]), 'No max')}</label></div>`) +
     group('year', 'Year', `<div class="if-range"><label>From${sel('ymin', years.map(y => [y, y]), 'Any')}</label><label>To${sel('ymax', years.map(y => [y, y]), 'Any')}</label></div>`) +
     group('miles', 'Mileage', `<div class="if-range" style="grid-template-columns:1fr">${sel('miles', MILES, 'Any mileage')}</div>`) +
@@ -1349,8 +1354,8 @@ function renderInv() {
   const sort = $('#invSort').value;
   let list = invCars.map((c, i) => [c, i]).filter(([c]) => passes(c));
   const pv = c => Number(c.price) || 0;
-  if (sort === 'low') list.sort((a, b) => pv(a[0]) - pv(b[0]));
-  else if (sort === 'high') list.sort((a, b) => pv(b[0]) - pv(a[0]));
+  if (sort === 'low') list.sort((a, b) => (onReq(a[0]) - onReq(b[0])) || pv(a[0]) - pv(b[0]));
+  else if (sort === 'high') list.sort((a, b) => (onReq(a[0]) - onReq(b[0])) || pv(b[0]) - pv(a[0]));
   else if (sort === 'miles') list.sort((a, b) => (+a[0].mileage || 0) - (+b[0].mileage || 0));
   else if (sort === 'new') list.sort((a, b) => (b[0].year - a[0].year) || (a[1] - b[1]));
   else list.sort((a, b) => a[1] - b[1]);
@@ -1364,7 +1369,7 @@ function renderInv() {
 }
 function refresh() { renderFilters(); renderInv(); }
 function clearAll() { SETS.forEach(k => F[k].clear()); ['pmin', 'pmax', 'ymin', 'ymax', 'miles'].forEach(k => F[k] = ''); F.q = ''; $('#invQ').value = ''; refresh(); }
-const invValid = c => c && c.year && c.make && c.model && Number(c.price) > 0 && (c.photos || []).length;
+const invValid = c => c && c.year && c.make && c.model && (Number(c.price) > 0 || onReq(c)) && (c.photos || []).length;
 const invReady = fetch(INV.file, {cache: 'no-cache'}).then(r => r.ok ? r.json() : []).catch(() => [])
   .then(d => (Array.isArray(d) ? d : []).filter(invValid));
 invReady.then(d => { if (d.length) document.querySelectorAll('[data-inv-link]').forEach(el => el.hidden = false); });
@@ -1374,7 +1379,7 @@ invReady.then(d => {
   if (!av.length) return;
   const pool = av.slice().sort(() => Math.random() - .5), pick = [], seen = new Set();
   for (const c of pool) { if (!seen.has(c.make)) { seen.add(c.make); pick.push(c); } if (pick.length === 6) break; }
-  $('#sdCars').innerHTML = pick.map(c => `<a class="sd-car" href="/car/${encodeURIComponent(c.id)}" target="_blank" rel="noopener"><span class="ph"><img src="${esc(thumb(c.photos[0]))}" alt="" decoding="async"></span><span class="tx"><b>${esc(carTitle(c))}</b><i>${usd(sitePrice(c))}</i></span></a>`).join('');
+  $('#sdCars').innerHTML = pick.map(c => `<a class="sd-car" href="/car/${encodeURIComponent(c.id)}" target="_blank" rel="noopener"><span class="ph"><img src="${esc(thumb(c.photos[0]))}" alt="" decoding="async"></span><span class="tx"><b>${esc(carTitle(c))}</b><i>${onReq(c) ? 'Request price' : usd(sitePrice(c))}</i></span></a>`).join('');
   /* six are picked and the first three shown; a car whose photo fails (listing ended) drops out and the next one moves up */
   $('#sdCars').querySelectorAll('img').forEach(im => { const gone = () => { im.closest('.sd-car').remove(); if (!$('#sdCars').children.length) $('#sdStock').hidden = true; }; im.addEventListener('error', gone); im.addEventListener('load', () => { if (im.naturalWidth === 310 && im.naturalHeight === 207) gone(); }); });
   $('#sdCount').textContent = av.length;
@@ -1446,11 +1451,11 @@ const rsv = $('#rsv'), rf = $('#rsvForm');
 let rsvCar = null;
 const RSV_KEY = 'mm_contact';
 const fullName = c => `${carTitle(c)}${c.trim ? ' ' + c.trim : ''}`;
-function rsvMode() { const sim = rf.elements.want.value === 'similar'; $('#rsvSimilar').hidden = !sim; $('#rsvSubmit').textContent = sim ? 'Send my request' : 'Reserve this car'; $('#rsvTitle').textContent = sim ? 'This car, or similar ones' : 'Reserve this car'; }
+function rsvMode() { const sim = rf.elements.want.value === 'similar', req = onReq(rsvCar) && !sim; $('#rsvSimilar').hidden = !sim; $('#rsvSubmit').textContent = sim ? 'Send my request' : req ? 'Request price' : 'Reserve this car'; $('#rsvTitle').textContent = sim ? 'This car, or similar ones' : req ? 'Request price' : 'Reserve this car'; }
 function openReserve(c, want) {
   rsvCar = c;
   const price = sitePrice(c);
-  $('#rsvCar').innerHTML = `<img src="${esc(thumb(c.photos[0]))}" alt=""><div><b>${esc(fullName(c))}</b><span>${c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' miles' : ''}${c.exterior ? ' · ' + esc(c.exterior) : ''}${c.fuel ? ' · ' + esc(c.fuel) : ''}</span><span class="p"><strong>${usd(price)}</strong> · estimated shipping ${usd(shipOf(c))}</span></div>`;
+  $('#rsvCar').innerHTML = `<img src="${esc(thumb(c.photos[0]))}" alt=""><div><b>${esc(fullName(c))}</b><span>${c.mileage ? Number(c.mileage).toLocaleString('en-US') + ' miles' : ''}${c.exterior ? ' · ' + esc(c.exterior) : ''}${c.fuel ? ' · ' + esc(c.fuel) : ''}</span><span class="p">${onReq(c) ? '<strong>Request price</strong>' : `<strong>${usd(price)}</strong> · estimated shipping ${usd(shipOf(c))}`}</span></div>`;
   rf.reset();
   try { const saved = JSON.parse(localStorage.getItem(RSV_KEY) || '{}'); ['name', 'phone', 'email', 'city'].forEach(k => { if (saved[k]) rf.elements[k].value = saved[k]; }); } catch (_) {}
   rf.elements.want.value = want === 'similar' ? 'similar' : 'exact';
@@ -1477,9 +1482,9 @@ rf.addEventListener('submit', async e => {
   const price = sitePrice(c);
   const ref = 'MR-' + Date.now().toString(36).slice(-6).toUpperCase();
   const lines = [
-    sim ? 'REQUEST: this car, or similar options' : 'REQUEST: reserve this exact car',
+    sim ? 'REQUEST: this car, or similar options' : onReq(c) ? 'REQUEST: price for this car' : 'REQUEST: reserve this exact car',
     `Car: ${fullName(c)} (inventory ref ${c.id})`,
-    `Price on site: ${usd(price)}, estimated shipping ${usd(shipOf(c))}`,
+    onReq(c) ? 'Price on site: Request price' : `Price on site: ${usd(price)}, estimated shipping ${usd(shipOf(c))}`,
     c.mileage ? `Mileage: ${Number(c.mileage).toLocaleString('en-US')} mi` : null,
     sim && flex.length ? `Flexible on: ${flex.join(', ')}` : null,
     sim && f.budget.value.trim() ? `Budget up to: $${f.budget.value.trim().replace(/^\$/, '')}` : null,
@@ -1496,12 +1501,12 @@ rf.addEventListener('submit', async e => {
     ok = res.ok && (await res.json()).ok;
   } catch (_) {}
   btn.disabled = false; rsvMode();
-  const waText = `Hello Meter Motors, I've just ${sim ? 'asked about' : 'reserved'} the ${fullName(c)} (ref ${c.id}) on your website. My request number is ${ref}.`;
+  const waText = `Hello Meter Motors, I've just ${sim ? 'asked about' : onReq(c) ? 'asked for the price of' : 'reserved'} the ${fullName(c)} (ref ${c.id}) on your website. My request number is ${ref}.`;
   const waBtn = CONFIG.whatsapp ? `<a class="btn y" href="https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(ok ? waText : lines)}" rel="noopener">${ok ? 'Continue on WhatsApp' : 'Send it on WhatsApp'}</a>` : '';
   $('#rsvStep').hidden = true; $('#rsvDone').hidden = false;
   if (ok) {
-    $('#rsvDoneTitle').textContent = sim ? 'Thank you, we have your request' : 'Thank you, we have your reservation';
-    $('#rsvDoneText').innerHTML = `Your request number is <b>${ref}</b>. We'll confirm the ${esc(fullName(c))} is still available and get back to you by ${esc({'WhatsApp': 'WhatsApp', 'Phone call': 'phone', 'Email': 'email'}[f.via.value] || 'WhatsApp')}, usually within a few hours. If you'd like to speed things up, message us on WhatsApp.`;
+    $('#rsvDoneTitle').textContent = sim || onReq(c) ? 'Thank you, we have your request' : 'Thank you, we have your reservation';
+    $('#rsvDoneText').innerHTML = `Your request number is <b>${ref}</b>. We'll ${onReq(c) && !sim ? `send you today's price for the ${esc(fullName(c))}` : `confirm the ${esc(fullName(c))} is still available`} and get back to you by ${esc({'WhatsApp': 'WhatsApp', 'Phone call': 'phone', 'Email': 'email'}[f.via.value] || 'WhatsApp')}, usually within a few hours. If you'd like to speed things up, message us on WhatsApp.`;
   } else {
     $('#rsvDoneTitle').textContent = 'Almost there';
     $('#rsvDoneText').innerHTML = `We couldn't send your request from this page. Please send it to us on WhatsApp${CONFIG.email ? ` or email <a href="mailto:${CONFIG.email}">${CONFIG.email}</a>` : ''}, quoting <b>${ref}</b>, and we'll take it from there.`;
@@ -1673,7 +1678,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
   const PAGES = {'Get started': 'get-started', 'Inventory': 'inventory', 'Schedule a call': 'schedule-a-call', 'Contact': 'contact', 'Our process': 'our-process', 'How it works': 'our-process', 'FAQ': 'faq'};
   const fmt = t => esc(t).replace(/\[\[([^\]]+)\]\]/g, (m, k) => PAGES[k] ? `<a href="#${PAGES[k]}">${esc(k)}</a>` : esc(k))
     .replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\n/g, '<br>');
-  const card = c => `<div class="cb-car"><img src="${esc(thumb(c.photos[0]))}" alt="" loading="lazy" decoding="async"><div><b>${esc(fullName(c))}</b><span>${usd(priceOf(c))} + est. ${usd(shipOf(c))} shipping${c.mileage ? ' · ' + Number(c.mileage).toLocaleString('en-US') + ' mi' : ' · New'}</span>${c.status === 'sold' ? '<span>Sold</span>' : `<span class="cb-acts"><button type="button" data-cb-photos="${esc(c.id)}">Photos</button><button type="button" data-cb-reserve="${esc(c.id)}">Reserve</button></span>`}</div></div>`;
+  const card = c => `<div class="cb-car"><img src="${esc(thumb(c.photos[0]))}" alt="" loading="lazy" decoding="async"><div><b>${esc(fullName(c))}</b><span>${onReq(c) ? 'Request price' : `${usd(priceOf(c))} + est. ${usd(shipOf(c))} shipping`}${c.mileage ? ' · ' + Number(c.mileage).toLocaleString('en-US') + ' mi' : ' · New'}</span>${c.status === 'sold' ? '<span>Sold</span>' : `<span class="cb-acts"><button type="button" data-cb-photos="${esc(c.id)}">Photos</button><button type="button" data-cb-reserve="${esc(c.id)}">Reserve</button></span>`}</div></div>`;
   const leadForm = () => { let s = {}; try { s = JSON.parse(localStorage.getItem('mm_contact') || '{}'); } catch (_) {} return `<form class="cb-lead"><label class="vh" for="cbN">Your name</label><input id="cbN" name="n" placeholder="Your name" value="${esc(s.name || '')}" autocomplete="name"><label class="vh" for="cbP">WhatsApp or phone number</label><input id="cbP" name="p" placeholder="WhatsApp or phone number" inputmode="tel" value="${esc(s.phone || '')}" autocomplete="tel"><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Ask the team to message me</button></form>`; };
   const CHIPS = ['Show me SUVs', 'Cars under $40,000', 'How does it work?', 'What does it cost?', 'How long does it take?', 'Talk to a person'];
   function save() { log = log.slice(-40); ss.set(LOG, log); }
@@ -1695,7 +1700,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
   function findCars(q) {
     const s = q.toLowerCase(); let list = cars.filter(c => c.status !== 'sold'), crit = 0, budget = 0, wanted = '';
     const b = s.match(/(?:under|below|less than|max(?:imum)?|up to|within|budget(?: of| is)?|around|about|for)\s*\$?\s*([\d][\d.,]*)\s*(k|thousand|m|million)?\b/);
-    if (b && !/naira|₦|ngn|\bn\d/.test(s)) { let n = parseFloat(b[1].replace(/,/g, '')); if (/^(k|thousand)$/.test(b[2] || '')) n *= 1e3; else if (/^(m|million)$/.test(b[2] || '')) n *= 1e6; else if (n < 1000) n *= 1e3; if (n >= 5000) { budget = n * (/around|about/.test(b[0]) ? 1.1 : 1); list = list.filter(c => priceOf(c) <= budget); crit++; } }
+    if (b && !/naira|₦|ngn|\bn\d/.test(s)) { let n = parseFloat(b[1].replace(/,/g, '')); if (/^(k|thousand)$/.test(b[2] || '')) n *= 1e3; else if (/^(m|million)$/.test(b[2] || '')) n *= 1e6; else if (n < 1000) n *= 1e3; if (n >= 5000) { budget = n * (/around|about/.test(b[0]) ? 1.1 : 1); list = list.filter(c => !onReq(c) && priceOf(c) <= budget); crit++; } }
     const body = /\bsuvs?\b|4x4/.test(s) ? 'suv' : /\b(trucks?|pick-?ups?)\b/.test(s) ? 'truck' : /\b(sedans?|saloons?)\b/.test(s) ? 'sedan' : '';
     if (body) { list = list.filter(c => bodyOf(c) === body); crit++; }
     if (/\b(electric|evs?)\b/.test(s)) { list = list.filter(c => c.fuel === 'Electric'); crit++; } else if (/\bhybrid\b/.test(s)) { list = list.filter(c => /hybrid/i.test(c.fuel || '') || /hybrid/i.test(c.engine || '')); crit++; }

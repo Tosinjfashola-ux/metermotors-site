@@ -16,7 +16,9 @@ const EMAIL = "hello@metermotors.com";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const usd = n => "$" + Math.round(n).toLocaleString("en-US");
 const num = n => Math.round(n).toLocaleString("en-US");
-const valid = c => c && c.year && c.make && c.model && Number(c.price) > 0 && (c.photos || []).length;
+// "request_price": true shows Request price instead of a price (for example cars from China)
+const onReq = c => !!(c && c.request_price);
+const valid = c => c && c.year && c.make && c.model && (Number(c.price) > 0 || onReq(c)) && (c.photos || []).length;
 const title = c => `${c.year} ${c.make} ${c.model}`;
 const fullName = c => `${title(c)}${c.trim ? " " + c.trim : ""}`;
 const sitePrice = c => Math.round((Number(c.price) || 0) * (1 + RATE));
@@ -43,7 +45,9 @@ export async function carPage(ref, request, env) {
 
 function render(c, origin) {
   const page = `${origin}/car/${encodeURIComponent(c.id)}`;
-  const price = sitePrice(c);
+  const price = sitePrice(c), req = onReq(c);
+  const priceText = req ? "Request price" : usd(price);
+  const from = c.origin || "the USA";
   const name = fullName(c);
   const photos = (c.photos || []).map(src => abs(src, origin));
   const st = ["available", "reserved", "sold"].includes(c.status) ? c.status : "available";
@@ -57,15 +61,15 @@ function render(c, origin) {
     ["Exterior", c.exterior], ["Interior", c.interior], ["Reference", c.id],
   ].filter(([, v]) => v !== undefined && v !== null && v !== "")
     .map(([k, v, raw]) => `<div><dt>${k}</dt><dd>${raw ? v : esc(v)}</dd></div>`).join("");
-  const summary = [usd(price), milesText, c.engine, c.exterior].filter(Boolean).join(" · ");
-  const desc = `${summary}. From the USA to your door in Nigeria with Meter Motors.`;
-  const ask = `Hello Meter Motors, I'm interested in the ${name} (ref ${c.id}) listed at ${usd(price)}. ${page}`;
-  const shareText = `${name} · ${usd(price)}`;
+  const summary = [priceText, milesText, c.engine, c.exterior].filter(Boolean).join(" · ");
+  const desc = `${summary}. From ${from} to your door in Nigeria with Meter Motors.`;
+  const ask = req ? `Hello Meter Motors, please send me the price of the ${name} (ref ${c.id}). ${page}` : `Hello Meter Motors, I'm interested in the ${name} (ref ${c.id}) listed at ${usd(price)}. ${page}`;
+  const shareText = `${name} · ${priceText}`;
   const ld = {
     "@context": "https://schema.org", "@type": "Car", name, brand: { "@type": "Brand", name: c.make }, model: c.model,
     vehicleModelDate: String(c.year), color: c.exterior || undefined, sku: c.id, image: photos.slice(0, 5), url: page,
     mileageFromOdometer: miles ? { "@type": "QuantitativeValue", value: miles, unitCode: "SMI" } : undefined,
-    offers: { "@type": "Offer", price, priceCurrency: "USD", url: page, availability: st === "sold" ? "https://schema.org/SoldOut" : "https://schema.org/InStock", seller: { "@type": "Organization", name: "Meter Motors" } },
+    offers: { "@type": "Offer", ...(req ? {} : { price, priceCurrency: "USD" }), url: page, availability: st === "sold" ? "https://schema.org/SoldOut" : "https://schema.org/InStock", seller: { "@type": "Organization", name: "Meter Motors" } },
   };
   const gal = photos.map((src, k) => `<img src="${esc(k ? large(src) : src)}" data-full="${esc(src)}" alt="${esc(title(c))}, photo ${k + 1} of ${photos.length}"${k ? ' loading="lazy" hidden' : ' fetchpriority="high"'} decoding="async">`).join("");
   const thumbs = photos.length > 1 ? `<div class="thumbs" role="tablist" aria-label="Photos">${photos.map((src, k) => `<button type="button" role="tab" data-k="${k}" aria-label="Photo ${k + 1}"${k ? "" : ' aria-selected="true"'}><img src="${esc(large(src))}" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>` : "";
@@ -75,18 +79,18 @@ function render(c, origin) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(name)} · ${esc(usd(price))} · Meter Motors</title>
+<title>${esc(name)} · ${esc(priceText)} · Meter Motors</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(page)}">
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="Meter Motors">
-<meta property="og:title" content="${esc(name)} · ${esc(usd(price))}">
+<meta property="og:title" content="${esc(name)} · ${esc(priceText)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${esc(page)}">
 <meta property="og:image" content="${esc(large(photos[0]))}">
 <meta property="og:image:alt" content="${esc(title(c))}">
-<meta property="product:price:amount" content="${price}">
-<meta property="product:price:currency" content="USD">
+${req ? "" : `<meta property="product:price:amount" content="${price}">
+<meta property="product:price:currency" content="USD">`}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#182744">
 ${FAVICON}
@@ -116,14 +120,14 @@ ${LOCKUP_DEFS}
   ${c.trim ? `<p class="trim">${esc(c.trim)}</p>` : ""}
   <p class="quick">${[milesText, c.fuel, c.drivetrain, c.exterior].filter(Boolean).map(esc).join('<i aria-hidden="true">·</i>')}</p>
   <div class="price">
-   <div class="main"><span>Price</span><b>${usd(price)}</b></div>
+   ${req ? `<div class="main"><span>Price</span><b class="req">Request price</b></div>` : `<div class="main"><span>Price</span><b>${usd(price)}</b></div>
    <div class="row"><span>Estimated shipping to Nigeria</span><strong>${usd(shipOf(c))}</strong></div>
-   <div class="row total"><span>Price with shipping</span><strong>${usd(price + shipOf(c))}</strong></div>
+   <div class="row total"><span>Price with shipping</span><strong>${usd(price + shipOf(c))}</strong></div>`}
   </div>
   <div class="acts">
    ${st === "sold"
      ? `<a class="btn n" href="/?reserve=${encodeURIComponent(c.id)}&want=similar#inventory">Find me one like this</a>`
-     : `<a class="btn n" href="/?reserve=${encodeURIComponent(c.id)}#inventory">Reserve this car</a>`}
+     : `<a class="btn n" href="/?reserve=${encodeURIComponent(c.id)}#inventory">${req ? "Request price" : "Reserve this car"}</a>`}
    <a class="btn wa" href="https://wa.me/${WHATSAPP}?text=${encodeURIComponent(ask)}" target="_blank" rel="noopener">${WA_ICON}WhatsApp us</a>
   </div>
   <div class="share">
@@ -143,7 +147,7 @@ ${LOCKUP_DEFS}
 </main>
 ${FOOTER}
 <div class="lb" id="lb" hidden><button type="button" class="x" aria-label="Close">×</button><img alt=""><button type="button" class="nav prev" aria-label="Previous photo">‹</button><button type="button" class="nav next" aria-label="Next photo">›</button></div>
-<script>${JS.replace("__SHARE__", JSON.stringify({ title: shareText, text: `${name} · ${usd(price)} from Meter Motors`, url: page }).replace(/</g, "\\u003c"))}</script>
+<script>${JS.replace("__SHARE__", JSON.stringify({ title: shareText, text: `${name} · ${priceText} from Meter Motors`, url: page }).replace(/</g, "\\u003c"))}</script>
 </body>
 </html>`;
 }
@@ -240,6 +244,7 @@ h1{font-size:clamp(30px,3.4vw,42px);line-height:1.1;letter-spacing:-.025em}
 .price span{font-size:15px;color:var(--mute)}
 .price .main span{font:600 11px Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
 .price .main b{font:500 38px/1 Inter,system-ui,sans-serif;letter-spacing:-.03em}
+.price .main b.req{font-size:28px;letter-spacing:-.01em}
 .price .row{display:flex;justify-content:space-between;gap:12px}
 .price .row strong{font-weight:500}
 .price .total{padding-top:8px;border-top:1px dashed var(--line)}

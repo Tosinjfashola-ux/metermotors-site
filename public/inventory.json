@@ -185,7 +185,7 @@
   "make": "Mercedes-Benz",
   "model": "AMG GLE 53",
   "trim": "4MATIC+ Coup\u00e9",
-  "price": 101785,
+  "price": 102233,
   "mileage": 0,
   "engine": "3.0L turbo 6-cylinder mild hybrid",
   "drivetrain": "All-wheel drive",
@@ -268,35 +268,12 @@
   ]
  },
  {
-  "id": "MM-044855",
-  "year": 2024,
-  "make": "Lexus",
-  "model": "LX 600",
-  "trim": "Luxury",
-  "price": 79998,
-  "mileage": 52436,
-  "engine": "3.4L twin-turbo V6",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "10-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Silver",
-  "interior": "Black",
-  "status": "available",
-  "photos": [
-   "media/cars/mm-044855/1.jpg",
-   "media/cars/mm-044855/2.jpg",
-   "media/cars/mm-044855/3.jpg",
-   "media/cars/mm-044855/4.jpg",
-   "media/cars/mm-044855/5.jpg"
-  ]
- },
- {
   "id": "MM-9B1435",
   "year": 2026,
   "make": "Mercedes-Benz",
   "model": "GLE 450",
   "trim": "4MATIC",
-  "price": 72162,
+  "price": 70942,
   "mileage": 1712,
   "engine": "Turbo 6-cylinder",
   "drivetrain": "All-wheel drive",
@@ -419,6 +396,28 @@
    "https://platform.cstatic-images.com/in/v2/p2p/1ef6b7c2-1035-4255-aeb3-b1d8f46093b9/24256024-bff2-49c3-8b73-0e25611026f9.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/1ef6b7c2-1035-4255-aeb3-b1d8f46093b9/d1108059-3c20-49a4-aaaa-fe9f0c74ae36.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/1ef6b7c2-1035-4255-aeb3-b1d8f46093b9/9d47766a-6e96-4f96-af76-601155bbcad9.jpg"
+  ]
+ },
+ {
+  "id": "MM-C71C95",
+  "year": 2025,
+  "make": "Mercedes-Benz",
+  "model": "GLE 350",
+  "trim": "4MATIC",
+  "price": 48081,
+  "mileage": 20284,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Silver",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/a6c87dce-724b-4264-9af5-771733c766b7/RyNm-8u_6mAEY2jhL6-liIs-LZ0.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/a6c87dce-724b-4264-9af5-771733c766b7/QNgV2bBr22hGJgweg8R7bbHD2do.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/a6c87dce-724b-4264-9af5-771733c766b7/NBQB_kf1-vTJ5swtqmcZDYQQ9eQ.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/a6c87dce-724b-4264-9af5-771733c766b7/biwu-S8SKxDoXynnZ6BDsNQyC5s.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/a6c87dce-724b-4264-9af5-771733c766b7/oOJW8Dqr6ioLyMZ8W8l1skBeRbw.jpg"
   ]
  },
  {
@@ -1062,7 +1061,7 @@
   "make": "Mercedes-Benz",
   "model": "GLA 250",
   "trim": "4MATIC",
-  "price": 32381,
+  "price": 31337,
   "mileage": 29472,
   "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "All-wheel drive",
@@ -1105,7 +1104,7 @@
   "make": "Land Rover",
   "model": "Range Rover Velar",
   "trim": "P250 S R-Dynamic",
-  "price": 31887,
+  "price": 31667,
   "mileage": 26831,
   "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "All-wheel drive",

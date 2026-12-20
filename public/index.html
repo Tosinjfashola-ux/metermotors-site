@@ -982,7 +982,8 @@ const CONFIG = {
   whatsapp: "2348085283193",  // digits only, with country code
   whatsappLabel: "+234 808 528 3193",
   email: "hello@metermotors.com",
-  address: "Maryland, USA", // office address
+  address: "8850 Stanford Blvd, Columbia, MD 21045", // office address
+  addressMap: "https://www.google.com/maps/search/?api=1&query=8850+Stanford+Blvd%2C+Columbia%2C+MD+21045",
   instagram: "metermotors",       // handle without @
   formEndpoint: "/api/request"  // the site's own Worker emails each request to the inbox
 };
@@ -1131,7 +1132,7 @@ CONFIG.phones.forEach(p => contactItems.push(['phone', 'Call our team', p, 'tel:
 if (CONFIG.whatsapp) contactItems.push(['chat', 'Message us on WhatsApp', CONFIG.whatsappLabel || '+' + CONFIG.whatsapp, 'https://wa.me/' + CONFIG.whatsapp, 'Send a message, or share photos and links of cars you like.', 'Start a chat']);
 if (CONFIG.email) contactItems.push(['mail', 'Email enquiries', CONFIG.email, 'mailto:' + CONFIG.email, 'For detailed requests, documents and quotations.', 'Send an email']);
 if (CONFIG.instagram) contactItems.push(['ig', 'Follow us', '@' + CONFIG.instagram, 'https://www.instagram.com/' + CONFIG.instagram + '/', 'See the latest cars we have sourced.', 'View profile']);
-if (CONFIG.address) contactItems.push(['pin', 'Our US base', CONFIG.address, '', 'Where our team sources and purchases vehicles for clients.', '']);
+if (CONFIG.address) contactItems.push(['pin', 'Our office', CONFIG.address, CONFIG.addressMap || '', 'Where our team sources and purchases vehicles for clients.', CONFIG.addressMap ? 'Get directions' : '']);
 const direct = CONFIG.phones.length || CONFIG.whatsapp || CONFIG.email;
 $('#contactCards').innerHTML = contactItems.map(([ic, k, v, h, d, go]) => {
   const inner = `<span class="ic">${IC[ic]}</span><span class="k">${esc(k)}</span><span class="v">${esc(v)}</span>${go ? `<span class="go">${esc(go)}</span>` : ''}`;

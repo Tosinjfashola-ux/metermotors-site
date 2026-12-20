@@ -929,28 +929,6 @@
   ]
  },
  {
-  "id": "MM-7C46C0",
-  "year": 2025,
-  "make": "BMW",
-  "model": "X5",
-  "trim": "xDrive40i",
-  "price": 55650,
-  "mileage": 22000,
-  "engine": "3.0L turbo 6-cylinder mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/41ee15a0-b0f0-43b4-8ac9-a9deb831727d/8ed922a5-b49b-49da-953b-226fa690a71a.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/41ee15a0-b0f0-43b4-8ac9-a9deb831727d/6cf533a7-110f-493a-92b0-bf79d5c15850.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/41ee15a0-b0f0-43b4-8ac9-a9deb831727d/b91c6a90-f439-4865-aa48-e79237eb2a42.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/41ee15a0-b0f0-43b4-8ac9-a9deb831727d/d3324fd4-201f-4fb0-9952-cceb7cd0fadc.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/41ee15a0-b0f0-43b4-8ac9-a9deb831727d/291de2b1-3031-4476-b650-9e254f0a0887.jpeg"
-  ]
- },
- {
   "id": "MM-D81D4A",
   "year": 2021,
   "make": "Toyota",
@@ -1014,93 +992,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/2793f1a2-071f-4243-9a74-20ea686bb858/cb9245d2-35b5-47ce-b5ae-c8c498c17c9c.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/2793f1a2-071f-4243-9a74-20ea686bb858/2006f039-f0b4-449a-8a2a-c84ea067d86e.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/2793f1a2-071f-4243-9a74-20ea686bb858/648672cc-912d-4c8b-928b-b758ef9b09f0.jpg"
-  ]
- },
- {
-  "id": "MM-E9B798",
-  "year": 2026,
-  "make": "Land Rover",
-  "model": "Defender 110",
-  "trim": "P300 S",
-  "price": 64530,
-  "mileage": 9174,
-  "engine": "2.0L turbo 4-cylinder",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/b41cba01-a831-4130-a3ab-cb865661fa14/rDkAcBycanudocBs7Y1Du5fGhBo.jpg",
-   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/b41cba01-a831-4130-a3ab-cb865661fa14/D6gWcWbk1gHv16oLif6sPyctHt8.jpg",
-   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/b41cba01-a831-4130-a3ab-cb865661fa14/24AxcdJT3Du5Rf2mngZorCbwSXU.jpg",
-   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/b41cba01-a831-4130-a3ab-cb865661fa14/YoVg-cpB1iOMjerLNOV48M9vR8c.jpg",
-   "https://platform.cstatic-images.com/in/v2/aa6b91a2-7891-45fe-8543-718654794a5b/b41cba01-a831-4130-a3ab-cb865661fa14/fHIUU2m_VUklJ4Yjrb8oqlc6EZ0.jpg"
-  ]
- },
- {
-  "id": "MM-6C06AD",
-  "year": 2023,
-  "make": "Porsche",
-  "model": "Cayenne",
-  "trim": "Platinum Edition",
-  "price": 50950,
-  "mileage": 26500,
-  "engine": "3.0L turbo V6",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Blue",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/f3e05dc7-93a4-4c87-85c6-434e41bbeb5f/579e86ae-95fd-448d-be10-308ad182f8e3.JPG",
-   "https://platform.cstatic-images.com/in/v2/p2p/f3e05dc7-93a4-4c87-85c6-434e41bbeb5f/d442a9c4-aa5e-45ed-82cc-0108a05261d5.JPG",
-   "https://platform.cstatic-images.com/in/v2/p2p/f3e05dc7-93a4-4c87-85c6-434e41bbeb5f/083e59bb-d150-4140-b97b-2cd967eeb1b0.JPG",
-   "https://platform.cstatic-images.com/in/v2/p2p/f3e05dc7-93a4-4c87-85c6-434e41bbeb5f/67a2ae92-242a-4721-923b-1bf5a13a58b4.JPG",
-   "https://platform.cstatic-images.com/in/v2/p2p/f3e05dc7-93a4-4c87-85c6-434e41bbeb5f/c761faef-d7a4-4ee2-b154-9b9b40be1755.JPG"
-  ]
- },
- {
-  "id": "MM-140540",
-  "year": 2025,
-  "make": "Cadillac",
-  "model": "Escalade",
-  "trim": "Premium Luxury",
-  "price": 90987,
-  "mileage": 18252,
-  "engine": "6.2L V8",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "10-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "status": "available",
-  "photos": [
-   "media/cars/mm-140540/1.jpg",
-   "media/cars/mm-140540/2.jpg",
-   "media/cars/mm-140540/3.jpg",
-   "media/cars/mm-140540/4.jpg",
-   "media/cars/mm-140540/5.jpg"
-  ]
- },
- {
-  "id": "MM-D6B982",
-  "year": 2026,
-  "make": "Mercedes-Benz",
-  "model": "GLC 300",
-  "price": 49039,
-  "mileage": 4187,
-  "engine": "Turbo 4-cylinder",
-  "drivetrain": "Rear-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Silver",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/214f6844-ad73-44be-a002-ab0692b60fe4/tw3Fwla6wG4UZ41j53BHelqw5G8.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/214f6844-ad73-44be-a002-ab0692b60fe4/s7RHgiPNpwvLgzB8gbmOyaSrQMw.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/214f6844-ad73-44be-a002-ab0692b60fe4/cIpHESCNFvZtnzy5LQs04dJiBus.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/214f6844-ad73-44be-a002-ab0692b60fe4/O0NOfUNJosBdRoM6NWUQ_ib49Yc.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/214f6844-ad73-44be-a002-ab0692b60fe4/c8NZ-CIJeCJl5qbSW7esLd0z-cA.jpg"
   ]
  },
  {
@@ -1210,28 +1101,6 @@
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/43ee7dc7-eabc-4dda-9bb7-99482eac597d/-2LKSJT2WN-i_a3oMT4AYDzzGZk.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/43ee7dc7-eabc-4dda-9bb7-99482eac597d/uyBNDim5oi3w8CIuylXNHycRAk8.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/43ee7dc7-eabc-4dda-9bb7-99482eac597d/7Ec8VgBR93epfg_kdZCfbXjSHvg.jpg"
-  ]
- },
- {
-  "id": "MM-5A04CE",
-  "year": 2026,
-  "make": "Mercedes-Benz",
-  "model": "E-Class",
-  "trim": "E 350",
-  "price": 65620,
-  "mileage": 2752,
-  "engine": "2.0L turbo 4-cylinder",
-  "drivetrain": "Rear-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Silver",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/10dba1dd-6581-4c7d-af1f-b9bd7117f4ae/ZLu1FjRK_6sxKOprCVcHouWUudw.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/10dba1dd-6581-4c7d-af1f-b9bd7117f4ae/AhWvFifp6WujrXM7meuOwz8ZGH8.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/10dba1dd-6581-4c7d-af1f-b9bd7117f4ae/fmSy3SEKHpKGh0BCSK2TQTMKH4U.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/10dba1dd-6581-4c7d-af1f-b9bd7117f4ae/U28pqXmXBWPHaTuX4OKHQJN-_yM.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/10dba1dd-6581-4c7d-af1f-b9bd7117f4ae/Y0WqSBoR-c75pCSNOJa6poVhyes.jpg"
   ]
  },
  {
@@ -1409,28 +1278,6 @@
   ]
  },
  {
-  "id": "MM-327BE0",
-  "year": 2023,
-  "make": "Mercedes-Benz",
-  "model": "AMG GLE 53",
-  "trim": "4MATIC+ Coup\u00e9",
-  "price": 59995,
-  "mileage": 34500,
-  "engine": "3.0L turbo 6-cylinder mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/1e9c24d9-a348-4e64-bea8-92c98b18e35f/9cafe3a3-627c-4025-b29a-9cb37d89d10d.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1e9c24d9-a348-4e64-bea8-92c98b18e35f/dfd7f4c7-4b9f-42cf-9710-a80623e404d7.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1e9c24d9-a348-4e64-bea8-92c98b18e35f/ef425cb7-27cf-4f7d-94f0-dc353e0a0755.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1e9c24d9-a348-4e64-bea8-92c98b18e35f/8737b643-794d-4afe-b4b0-d19b264e552e.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1e9c24d9-a348-4e64-bea8-92c98b18e35f/a9d2203e-a9fc-4a4c-bb21-80d2e0957409.jpeg"
-  ]
- },
- {
   "id": "MM-032871",
   "year": 2025,
   "make": "Lexus",
@@ -1472,28 +1319,6 @@
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/9ac718fd-2279-462f-96ed-f3ca6e43db9c/bmVE1GG9i4_UpfZFtvaed8eNa1k.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/9ac718fd-2279-462f-96ed-f3ca6e43db9c/IpivXygXaeybuw_TaKaOOyIemtQ.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/9ac718fd-2279-462f-96ed-f3ca6e43db9c/2K90xERmCn7ysiBPhEpdX-Uc180.jpg"
-  ]
- },
- {
-  "id": "MM-BABDDF",
-  "year": 2026,
-  "make": "Mercedes-Benz",
-  "model": "C-Class",
-  "trim": "C 300",
-  "price": 50595,
-  "mileage": 3367,
-  "engine": "2.0L turbo 4-cylinder",
-  "drivetrain": "Rear-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/de325cd8-c6c8-482b-8556-dfcab8c9655b/s9DRHB8xwkOLtiiUNwDFvyJuBJM.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/de325cd8-c6c8-482b-8556-dfcab8c9655b/ZEWs-7W83-E8K3xpxluw9PCbqDA.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/de325cd8-c6c8-482b-8556-dfcab8c9655b/IU-f1G8KxgRRHvvpGsL6u4bmkWI.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/de325cd8-c6c8-482b-8556-dfcab8c9655b/qhdODcbAMZKoZ7JebuAPZCCikws.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/de325cd8-c6c8-482b-8556-dfcab8c9655b/7ZR0fJX1ihs54AqDSte_RY3fI-g.jpg"
   ]
  },
  {
@@ -1603,29 +1428,6 @@
    "media/cars/mm-71c8fd/3.jpg",
    "media/cars/mm-71c8fd/4.jpg",
    "media/cars/mm-71c8fd/5.jpg"
-  ]
- },
- {
-  "id": "MM-395FFE",
-  "year": 2024,
-  "make": "Lexus",
-  "model": "GX 550",
-  "trim": "Overtrail",
-  "price": 69060,
-  "mileage": 36124,
-  "engine": "3.4L twin-turbo V6",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "10-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "interior": "Black",
-  "status": "available",
-  "photos": [
-   "media/cars/mm-395ffe/1.jpg",
-   "media/cars/mm-395ffe/2.jpg",
-   "media/cars/mm-395ffe/3.jpg",
-   "media/cars/mm-395ffe/4.jpg",
-   "media/cars/mm-395ffe/5.jpg"
   ]
  },
  {

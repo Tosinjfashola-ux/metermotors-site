@@ -293,6 +293,28 @@
   ]
  },
  {
+  "id": "MM-A58EA2",
+  "year": 2023,
+  "make": "Chevrolet",
+  "model": "Tahoe",
+  "trim": "LT",
+  "price": 51900,
+  "mileage": 30505,
+  "engine": "5.3L V8",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "10-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/513d73e1-be09-4b97-b158-39b5bb44de3c/0335388c-8411-4df2-a4f3-5ae7f847ac08.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/513d73e1-be09-4b97-b158-39b5bb44de3c/aba964db-50c0-4b9c-956d-169f825cb18c.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/513d73e1-be09-4b97-b158-39b5bb44de3c/d790046f-e907-484b-82e2-7e282cd91fba.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/513d73e1-be09-4b97-b158-39b5bb44de3c/ecd480c7-af9a-4e3f-bc1a-b09e7bd09312.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/513d73e1-be09-4b97-b158-39b5bb44de3c/3794db5c-53e8-4c2d-b5f5-29de7b32d66e.jpg"
+  ]
+ },
+ {
   "id": "MM-4E748E",
   "year": 2022,
   "make": "Lexus",
@@ -311,6 +333,27 @@
    "https://platform.cstatic-images.com/in/v2/p2p/dbf8e342-88c1-4759-8ae2-707f5783ac31/0bebebfb-cd73-43ef-b819-1651b73f7a74.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/dbf8e342-88c1-4759-8ae2-707f5783ac31/e1a0b4ce-2f3b-49b5-9b27-e64ae80206ca.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/dbf8e342-88c1-4759-8ae2-707f5783ac31/1ad22303-094d-4660-846f-5c3ba473f8a2.jpg"
+  ]
+ },
+ {
+  "id": "MM-655431",
+  "year": 2025,
+  "make": "Hyundai",
+  "model": "Santa Fe",
+  "trim": "Calligraphy",
+  "price": 35700,
+  "mileage": 18000,
+  "engine": "2.5L turbo 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/86453aad-04f6-4b33-8a3d-1dac5623ad15/c612540b-ba8e-4e95-8fe8-b153482512be.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/86453aad-04f6-4b33-8a3d-1dac5623ad15/ad5a48c3-2001-4a10-8ad6-386d5a52e5c3.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/86453aad-04f6-4b33-8a3d-1dac5623ad15/dade4c48-571e-43b3-a6c7-3ad9ec795781.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/86453aad-04f6-4b33-8a3d-1dac5623ad15/93e1b043-042f-4f36-9388-7d6d053cc820.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/86453aad-04f6-4b33-8a3d-1dac5623ad15/bbe9deb9-f9f0-40a4-bb9d-c359548e60fe.jpg"
   ]
  },
  {
@@ -336,6 +379,28 @@
   ]
  },
  {
+  "id": "MM-E4943E",
+  "year": 2023,
+  "make": "GMC",
+  "model": "Yukon",
+  "trim": "SLT",
+  "price": 54999,
+  "mileage": 27932,
+  "engine": "5.3L V8",
+  "drivetrain": "Four-wheel drive",
+  "transmission": "10-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/7715b592-d2d1-4333-aab6-c73e849920d1/66b0462d-6921-49dd-86f8-66600319087a.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/7715b592-d2d1-4333-aab6-c73e849920d1/deb5908c-788a-40cf-bc10-5efad6a61b2a.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/7715b592-d2d1-4333-aab6-c73e849920d1/69f98e01-e5d2-44ef-b45e-6d797aeb306d.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/7715b592-d2d1-4333-aab6-c73e849920d1/1aa735f3-a691-4539-89c9-e150e178a2ee.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/7715b592-d2d1-4333-aab6-c73e849920d1/5d668d26-bb27-4d2d-a0e8-dd815e2071c2.jpeg"
+  ]
+ },
+ {
   "id": "MM-60B0BC",
   "year": 2023,
   "make": "Lexus",
@@ -355,6 +420,28 @@
    "https://platform.cstatic-images.com/in/v2/p2p/4dc908da-c3d0-4bec-8c56-707168a2bd91/c488484b-43a0-4762-8a10-660240da4551.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/4dc908da-c3d0-4bec-8c56-707168a2bd91/4607795d-4f96-4175-94fc-dc453f9e2178.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/4dc908da-c3d0-4bec-8c56-707168a2bd91/7033d87c-612a-42ad-bb84-992a63fda0b5.jpeg"
+  ]
+ },
+ {
+  "id": "MM-3ED97E",
+  "year": 2022,
+  "make": "Acura",
+  "model": "TLX",
+  "trim": "Technology",
+  "price": 30000,
+  "mileage": 18500,
+  "engine": "2.0L turbo 4-cylinder",
+  "drivetrain": "Front-wheel drive",
+  "transmission": "10-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/856a3b03-eb3c-45d0-99c2-9d12af8f4bba/362e8e63-dd0a-4a72-adcf-3e00b3cf1a73.JPG",
+   "https://platform.cstatic-images.com/in/v2/p2p/856a3b03-eb3c-45d0-99c2-9d12af8f4bba/26e00d35-534f-45fc-9fa7-1bb01033597e.JPG",
+   "https://platform.cstatic-images.com/in/v2/p2p/856a3b03-eb3c-45d0-99c2-9d12af8f4bba/194879d2-91b9-40d1-8e4d-1dbd17ea689a.JPG",
+   "https://platform.cstatic-images.com/in/v2/p2p/856a3b03-eb3c-45d0-99c2-9d12af8f4bba/10808fab-71ce-4e62-8225-b65e7cedd527.JPG",
+   "https://platform.cstatic-images.com/in/v2/p2p/856a3b03-eb3c-45d0-99c2-9d12af8f4bba/53ee79d8-2c4a-49b0-848d-369fee3a3831.JPG"
   ]
  },
  {

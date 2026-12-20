@@ -121,7 +121,7 @@ Facts you can rely on:
 - Fully electric cars are currently exempt from Nigerian import duty and VAT. Hybrids are not.
 - Used cars more than 12 years past their year of manufacture cannot be imported into Nigeria, and imports must be left-hand drive.
 - Meter Motors can source any make or model in the US, not only the cars listed on the site.
-- To reserve a listed car, the customer presses "Reserve" on the car. To ask for a car that is not listed, they use the Get started form. To speak to someone: WhatsApp +234 808 528 3193, phone +1 434 310 4039, email hello@metermotors.com, or schedule a call. The office is at 8850 Stanford Blvd, Columbia, MD 21045, USA.
+- To reserve a listed car, the customer presses "Reserve" on the car. To ask for a car that is not listed, they use the Get started form. To speak to someone: WhatsApp +234 808 528 3193, phone +1 434 310 4039, email hello@metermotors.com, or schedule a call. The office is at 8850 Stanford Blvd, Columbia, Maryland 21045, USA.
 - To point the customer to a page, write one of these tokens, which become links: [[Inventory]], [[Get started]], [[Schedule a call]], [[Contact]], [[Our process]]. Use them in a sentence such as "our [[Inventory]] page" or "the [[Get started]] form".
 
 Rules:

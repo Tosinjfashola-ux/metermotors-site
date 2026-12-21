@@ -423,6 +423,28 @@
   ]
  },
  {
+  "id": "MM-E9E7E9",
+  "year": 2025,
+  "make": "Lexus",
+  "model": "GX 550",
+  "trim": "Overtrail",
+  "price": 74900,
+  "mileage": 20500,
+  "engine": "3.4L twin-turbo V6",
+  "drivetrain": "Four-wheel drive",
+  "transmission": "10-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/cc2d90d0-5ca2-4a89-9ad5-7ed1020fe179/5fb163d3-75b3-4c6d-b442-16b59b6852f5.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/cc2d90d0-5ca2-4a89-9ad5-7ed1020fe179/1ccce7b8-0d56-41ec-baf4-075d3dd73718.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/cc2d90d0-5ca2-4a89-9ad5-7ed1020fe179/4d81414a-f612-4509-b24b-bd1151e6ddc0.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/cc2d90d0-5ca2-4a89-9ad5-7ed1020fe179/12e44b3e-ced3-46eb-9d8d-584f402464b4.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/cc2d90d0-5ca2-4a89-9ad5-7ed1020fe179/f63e436f-91c1-44e6-91b8-f20ac0562d49.jpg"
+  ]
+ },
+ {
   "id": "MM-3ED97E",
   "year": 2022,
   "make": "Acura",
@@ -641,6 +663,28 @@
    "https://platform.cstatic-images.com/in/v2/p2p/a1d1a3f9-9916-4dc4-9229-28c2f6866dd0/7fe258bd-f7f2-41b9-a59f-056f219c3519.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/a1d1a3f9-9916-4dc4-9229-28c2f6866dd0/46344046-64a4-478d-91a7-e55a55ff2029.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/a1d1a3f9-9916-4dc4-9229-28c2f6866dd0/b1d71daa-d44e-460b-a161-007f47d902f4.jpg"
+  ]
+ },
+ {
+  "id": "MM-491DED",
+  "year": 2024,
+  "make": "Cadillac",
+  "model": "Escalade",
+  "trim": "Sport",
+  "price": 79900,
+  "mileage": 24071,
+  "engine": "6.2L V8",
+  "drivetrain": "Four-wheel drive",
+  "transmission": "10-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/b75b17b7-e90e-4ed2-a314-02dc40438572/ef18f281-ee5e-4082-b329-573a57a4e4a2.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/b75b17b7-e90e-4ed2-a314-02dc40438572/2c01cd57-bc6b-4805-8b2d-2a585d33d7d1.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/b75b17b7-e90e-4ed2-a314-02dc40438572/76ccbd73-2581-4c58-b239-062129eda106.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/b75b17b7-e90e-4ed2-a314-02dc40438572/19bedf15-f1f0-4c84-9fb8-9bc9cb6822cf.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/b75b17b7-e90e-4ed2-a314-02dc40438572/f534014c-7d22-42b4-82c6-a59587447687.jpeg"
   ]
  },
  {
@@ -1034,6 +1078,27 @@
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1de69e83-5f09-4f7d-bfb3-7002bf9cef08/QbrP7wIT0gnq-a9fA18WWRKjQZE.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1de69e83-5f09-4f7d-bfb3-7002bf9cef08/RS_3WrOQnT_cjgIf2BaL58imrnI.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/1de69e83-5f09-4f7d-bfb3-7002bf9cef08/YnQMdOci87T01m5ku4IIXv403Yk.jpg"
+  ]
+ },
+ {
+  "id": "MM-CD692B",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "GLC 300",
+  "price": 49900,
+  "mileage": 5903,
+  "engine": "Turbo 4-cylinder",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/3b27ae23-781d-4139-a3e8-f3cf85e4726e.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/40364d00-3705-484b-a2f4-30ae948a8301.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/0d533f89-c068-49e5-b0fe-44f89a228b3a.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/93870c7a-0bca-4be2-bf0d-459ae44c48f9.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/f723d0ce-b857-4b16-8ae3-db84e6552a1e.jpg"
   ]
  },
  {

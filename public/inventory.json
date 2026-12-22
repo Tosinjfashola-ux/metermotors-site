@@ -189,7 +189,7 @@
   "make": "Lamborghini",
   "model": "Urus",
   "trim": "SE",
-  "price": 268995,
+  "price": 265995,
   "mileage": 6619,
   "engine": "4.0L twin-turbo V8 plug-in hybrid",
   "drivetrain": "All-wheel drive",
@@ -228,25 +228,25 @@
   ]
  },
  {
-  "id": "MM-6496D7",
-  "year": 2027,
+  "id": "MM-F65441",
+  "year": 2026,
   "make": "Mercedes-Benz",
-  "model": "AMG GLE 53",
-  "trim": "4MATIC+ Coup\u00e9",
-  "price": 102233,
-  "mileage": 0,
-  "engine": "3.0L turbo 6-cylinder mild hybrid",
-  "drivetrain": "All-wheel drive",
+  "model": "G-Class",
+  "trim": "AMG G 63",
+  "price": 214906,
+  "mileage": 21732,
+  "engine": "4.0L twin-turbo V8",
+  "drivetrain": "Four-wheel drive",
   "transmission": "9-speed automatic",
   "fuel": "Petrol",
-  "exterior": "Black",
+  "exterior": "White",
   "status": "available",
   "photos": [
-   "media/cars/mm-6496d7/1.jpg",
-   "https://platform.cstatic-images.com/in/v2/31e7086b-649c-425a-b055-259ae5743624/1b845cd2-e896-477a-a8a7-2b8c3f7c36bb/dPUj1cdCxXBQIvfenoKmRat_cEA.jpg",
-   "https://platform.cstatic-images.com/in/v2/31e7086b-649c-425a-b055-259ae5743624/1b845cd2-e896-477a-a8a7-2b8c3f7c36bb/CDUKZ5bDqm_hKohSGyqyTScPIQ8.jpg",
-   "media/cars/mm-6496d7/4.jpg",
-   "media/cars/mm-6496d7/5.jpg"
+   "https://platform.cstatic-images.com/in/v2/10df4d9f-2430-5149-ab1f-b108ecb1dc78/17e57947-499c-4a3f-a78e-567b8e81ccaa/LaizC9ryTQJcfFs1Tc03yzb9RA0.jpg",
+   "https://platform.cstatic-images.com/in/v2/10df4d9f-2430-5149-ab1f-b108ecb1dc78/17e57947-499c-4a3f-a78e-567b8e81ccaa/jARmeaiQQQ_68IszqHnWTCZlg40.jpg",
+   "https://platform.cstatic-images.com/in/v2/10df4d9f-2430-5149-ab1f-b108ecb1dc78/17e57947-499c-4a3f-a78e-567b8e81ccaa/1uhw2lVPRE22RStKr1v7vzaIbGo.jpg",
+   "https://platform.cstatic-images.com/in/v2/10df4d9f-2430-5149-ab1f-b108ecb1dc78/17e57947-499c-4a3f-a78e-567b8e81ccaa/hYmsStV8-FlHbOuCsBH-yDbQVgo.jpg",
+   "https://platform.cstatic-images.com/in/v2/10df4d9f-2430-5149-ab1f-b108ecb1dc78/17e57947-499c-4a3f-a78e-567b8e81ccaa/XCCZoZ5JXpNENtNeL2jOTPGa4Ps.jpg"
   ]
  },
  {
@@ -644,28 +644,6 @@
   ]
  },
  {
-  "id": "MM-1932CD",
-  "year": 2023,
-  "make": "Land Rover",
-  "model": "Range Rover",
-  "trim": "P400 SE",
-  "price": 64900,
-  "mileage": 57818,
-  "engine": "3.0L turbo 6-cylinder mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/a1d1a3f9-9916-4dc4-9229-28c2f6866dd0/a7437f99-e972-4384-8fa8-91ac96cb8319.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/a1d1a3f9-9916-4dc4-9229-28c2f6866dd0/36ff9acf-2f59-4dc3-a04e-276e42364ae9.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/a1d1a3f9-9916-4dc4-9229-28c2f6866dd0/7fe258bd-f7f2-41b9-a59f-056f219c3519.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/a1d1a3f9-9916-4dc4-9229-28c2f6866dd0/46344046-64a4-478d-91a7-e55a55ff2029.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/a1d1a3f9-9916-4dc4-9229-28c2f6866dd0/b1d71daa-d44e-460b-a161-007f47d902f4.jpg"
-  ]
- },
- {
   "id": "MM-491DED",
   "year": 2024,
   "make": "Cadillac",
@@ -970,28 +948,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/f7094078-4820-46c4-aac7-e1d9e5c2fe2e/8fdd22d0-a3e8-447a-a6b0-2a5bebda464a.JPG",
    "https://platform.cstatic-images.com/in/v2/p2p/f7094078-4820-46c4-aac7-e1d9e5c2fe2e/0d40af0e-f5e1-498e-800e-681aa5e14b9c.JPG",
    "https://platform.cstatic-images.com/in/v2/p2p/f7094078-4820-46c4-aac7-e1d9e5c2fe2e/a26c963e-2eaf-4e93-b223-7ac6730b2fea.JPG"
-  ]
- },
- {
-  "id": "MM-D81D4A",
-  "year": 2021,
-  "make": "Toyota",
-  "model": "4Runner",
-  "trim": "SR5 Premium",
-  "price": 38500,
-  "mileage": 50630,
-  "engine": "4.0L V6",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "5-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Silver",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/4f2d53fe-444a-4fdf-9b1d-1762ebb22c74/6d8ef3b2-f3bf-4683-9d32-a649aba9b1ed.JPG",
-   "https://platform.cstatic-images.com/in/v2/p2p/4f2d53fe-444a-4fdf-9b1d-1762ebb22c74/e30ec6f8-7a96-4e3f-b056-7026f670daed.JPG",
-   "https://platform.cstatic-images.com/in/v2/p2p/4f2d53fe-444a-4fdf-9b1d-1762ebb22c74/2de2cc76-dba6-43ea-9b02-b2881baaa1ad.JPG",
-   "https://platform.cstatic-images.com/in/v2/p2p/4f2d53fe-444a-4fdf-9b1d-1762ebb22c74/df9a33e5-5c1d-4a00-a58a-5d3adfca104b.JPG",
-   "https://platform.cstatic-images.com/in/v2/p2p/4f2d53fe-444a-4fdf-9b1d-1762ebb22c74/da730ce7-2c66-474d-8381-0578f644a37a.JPG"
   ]
  },
  {

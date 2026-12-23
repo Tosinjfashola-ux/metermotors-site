@@ -490,6 +490,20 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 
 /* gallery + viewer */
 .gal{columns:3 300px;column-gap:16px}
+.cs-intro{max-width:64ch;margin-bottom:clamp(32px,4vw,48px)}.cs-intro .lede{margin-top:0}.cs-intro .muted{margin-top:14px}
+.ss{position:relative;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:var(--deep);outline-offset:4px}
+.ss-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s ease;pointer-events:none}
+.ss-slide.on{opacity:1}
+.ss-slide img{width:100%;height:100%;object-fit:cover;display:block}
+@media(prefers-reduced-motion:no-preference){.ss-slide.on img{animation:ssZoom 7s ease-out both}@keyframes ssZoom{from{transform:scale(1.045)}to{transform:scale(1)}}}
+.ss-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;display:grid;place-items:center;background:rgba(11,30,64,.55);color:#fff;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .2s}
+.ss-nav:hover{background:rgba(11,30,64,.8)}.ss-nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ss-nav.prev{left:clamp(10px,1.5vw,20px)}.ss-nav.next{right:clamp(10px,1.5vw,20px)}
+.ss-dots{position:absolute;left:0;right:0;bottom:clamp(8px,1.5vw,18px);display:flex;justify-content:center;gap:6px}
+.ss-dots button{width:34px;height:24px;padding:10px 0;border:0;background:rgba(255,255,255,.55);background-clip:content-box;cursor:pointer;border-radius:2px}
+.ss-dots button[aria-selected=true]{background-color:var(--yellow)}
+.cs-fine{margin-top:14px;font-size:12px;color:var(--mute)}
+@media(max-width:600px){.ss-nav{width:40px;height:40px}}
 .gitem{position:relative;break-inside:avoid;margin:0 0 16px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--soft);transform:translateZ(0)}
 .gitem button{display:block;width:100%;padding:0;border:0;cursor:zoom-in;background:none}
 .gitem img{display:block;width:100%;height:auto;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
@@ -613,6 +627,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
    <a href="#our-process">Our process</a>
    <a href="#showroom">Showroom</a>
    <a href="#inventory" data-inv-link hidden>Inventory</a>
+   <a href="#coming-soon">Coming soon</a>
    <a href="#contact">Contact</a>
    <a class="btn n" href="#get-started">Get started</a>
   </nav>
@@ -724,6 +739,30 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
  <div class="band soft"><div class="wrap">
   <div class="head"><div><h2>Six styles and the models that define them</h2></div></div>
   <div class="rows" id="rows"></div>
+ </div></div>
+</section>
+
+<!-- COMING SOON -->
+<section data-view="coming-soon">
+ <div class="band pagehead"><div class="wrap">
+  <h1>Our first showroom is on the way</h1>
+ </div></div>
+ <div class="band"><div class="wrap">
+  <div class="cs-intro">
+   <p class="lede">We’re opening a Meter Motors showroom you can walk into. Come and see the cars in person, sit in them and talk through your options with our team face to face. We’ll still take care of everything from purchase to your door, just as we do today.</p>
+   <p class="muted">Opening date and location to be announced.</p>
+   <div class="actions"><a class="btn n arrow" href="#get-started">Start your request</a><a class="btn o" href="#contact">Contact us</a></div>
+  </div>
+  <div class="ss" id="csShow" aria-roledescription="carousel" aria-label="First look at the Meter Motors showroom" tabindex="0">
+    <figure class="ss-slide on" aria-hidden="false"><img src="/media/coming-soon/exterior-1920.jpg" srcset="/media/coming-soon/exterior-960.jpg 960w, /media/coming-soon/exterior-1920.jpg 1920w" sizes="(max-width: 1760px) 90vw, 1600px" width="1920" height="1080" alt="Meter Motors showroom exterior with the car park and sign tower" decoding="async"></figure>
+    <figure class="ss-slide" aria-hidden="true"><img src="/media/coming-soon/front-1920.jpg" srcset="/media/coming-soon/front-960.jpg 960w, /media/coming-soon/front-1920.jpg 1920w" sizes="(max-width: 1760px) 90vw, 1600px" width="1920" height="1080" alt="Front of the Meter Motors showroom with display cars outside the glass" loading="lazy" decoding="async"></figure>
+    <figure class="ss-slide" aria-hidden="true"><img src="/media/coming-soon/entrance-1920.jpg" srcset="/media/coming-soon/entrance-960.jpg 960w, /media/coming-soon/entrance-1920.jpg 1920w" sizes="(max-width: 1760px) 90vw, 1600px" width="1920" height="1080" alt="Meter Motors showroom entrance with the brand mark on the corner" loading="lazy" decoding="async"></figure>
+    <figure class="ss-slide" aria-hidden="true"><img src="/media/coming-soon/interior-1920.jpg" srcset="/media/coming-soon/interior-960.jpg 960w, /media/coming-soon/interior-1920.jpg 1920w" sizes="(max-width: 1760px) 90vw, 1600px" width="1920" height="1080" alt="Inside the Meter Motors showroom, with cars on display and the reception desk" loading="lazy" decoding="async"></figure>
+    <button type="button" class="ss-nav prev" aria-label="Previous picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" class="ss-nav next" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div class="ss-dots" role="tablist" aria-label="Pictures"></div>
+  </div>
+  <p class="cs-fine">Artist’s impressions. 3D car models: “Car Concept” by Eric Chadwick, © Darmstadt Graphics Group, CC BY 4.0; “Ferrari 458 Italia” by vicent091036.</p>
  </div></div>
 </section>
 
@@ -967,7 +1006,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
    <p style="margin-top:12px;max-width:36ch">Purchase to door, from the USA to Nigeria.</p>
   </div>
   <div><h4>Company</h4><ul><li><a href="#home">Home</a></li><li><a href="#our-process">Our process</a></li><li><a href="#contact">Contact</a></li></ul></div>
-  <div><h4>Explore</h4><ul><li><a href="#showroom">Showroom</a></li><li data-inv-link hidden><a href="#inventory">Inventory</a></li><li><a href="#faq">FAQ</a></li><li><a href="#schedule-a-call">Schedule a call</a></li><li><a href="#get-started">Get started</a></li></ul></div>
+  <div><h4>Explore</h4><ul><li><a href="#showroom">Showroom</a></li><li data-inv-link hidden><a href="#inventory">Inventory</a></li><li><a href="#coming-soon">Coming soon</a></li><li><a href="#faq">FAQ</a></li><li><a href="#schedule-a-call">Schedule a call</a></li><li><a href="#get-started">Get started</a></li></ul></div>
   <div><h4>Get in touch</h4><ul id="footContact"></ul></div>
  </div>
  <div class="legalrow"><span>© <span id="yr">2026</span> Meter Motors LLC. All rights reserved.</span><span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a></span></div>
@@ -1602,6 +1641,31 @@ document.addEventListener('click', e => {
   if (m.fuel) { const r = form.querySelector(`input[name=fuel][value="${m.fuel}"]`); if (r) r.checked = true; }
 });
 
+/* coming soon slideshow */
+(() => {
+  const root = document.getElementById('csShow'); if (!root) return;
+  const slides = [...root.querySelectorAll('.ss-slide')], dots = root.querySelector('.ss-dots');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i = 0, timer = null;
+  dots.innerHTML = slides.map((_, k) => `<button type="button" role="tab" aria-label="Picture ${k + 1} of ${slides.length}" aria-selected="${k === 0}"></button>`).join('');
+  const go = k => {
+    i = (k + slides.length) % slides.length;
+    slides.forEach((s, n) => { s.classList.toggle('on', n === i); s.setAttribute('aria-hidden', String(n !== i)); });
+    [...dots.children].forEach((d, n) => d.setAttribute('aria-selected', String(n === i)));
+  };
+  const stop = () => { clearInterval(timer); timer = null; };
+  const play = () => { stop(); if (still) return; timer = setInterval(() => { if (!document.hidden && root.offsetParent) go(i + 1); }, 5500); };
+  root.querySelector('.prev').addEventListener('click', () => { go(i - 1); play(); });
+  root.querySelector('.next').addEventListener('click', () => { go(i + 1); play(); });
+  dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { go([...dots.children].indexOf(b)); play(); } });
+  root.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { go(i - 1); play(); } else if (e.key === 'ArrowRight') { go(i + 1); play(); } });
+  root.addEventListener('mouseenter', stop); root.addEventListener('mouseleave', play);
+  let x0 = null;
+  root.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive: true});
+  root.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); play(); } });
+  play();
+})();
+
 /* form */
 const form = $('#req');
 try { const d = JSON.parse(localStorage.getItem('mm-draft') || '{}'); for (const [k,v] of Object.entries(d)) { const el = form.elements[k]; if (el && el.type !== 'radio' && typeof v === 'string') el.value = v; } } catch (e) {}
@@ -1676,7 +1740,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
   const logEl = box.querySelector('.cb-log'), chipsEl = box.querySelector('.cb-chips'), form = box.querySelector('.cb-form'), input = box.querySelector('#cbIn');
   const priceOf = c => sitePrice(c);
   const byId = id => cars.find(c => c.id === id);
-  const PAGES = {'Get started': 'get-started', 'Inventory': 'inventory', 'Schedule a call': 'schedule-a-call', 'Contact': 'contact', 'Our process': 'our-process', 'How it works': 'our-process', 'FAQ': 'faq'};
+  const PAGES = {'Get started': 'get-started', 'Inventory': 'inventory', 'Schedule a call': 'schedule-a-call', 'Contact': 'contact', 'Our process': 'our-process', 'How it works': 'our-process', 'FAQ': 'faq', 'Coming soon': 'coming-soon'};
   const fmt = t => esc(t).replace(/\[\[([^\]]+)\]\]/g, (m, k) => PAGES[k] ? `<a href="#${PAGES[k]}">${esc(k)}</a>` : esc(k))
     .replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\n/g, '<br>');
   const card = c => `<div class="cb-car"><img src="${esc(thumb(c.photos[0]))}" alt="" loading="lazy" decoding="async"><div><b>${esc(fullName(c))}</b><span>${onReq(c) ? 'Request price' : `${usd(priceOf(c))} + est. ${usd(shipOf(c))} shipping`}${c.mileage ? ' · ' + Number(c.mileage).toLocaleString('en-US') + ' mi' : ' · New'}</span>${c.status === 'sold' ? '<span>Sold</span>' : `<span class="cb-acts"><button type="button" data-cb-photos="${esc(c.id)}">Photos</button><button type="button" data-cb-reserve="${esc(c.id)}">Reserve</button></span>`}</div></div>`;

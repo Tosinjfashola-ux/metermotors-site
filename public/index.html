@@ -490,8 +490,9 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 
 /* gallery + viewer */
 .gal{columns:3 300px;column-gap:16px}
-.cs-intro{max-width:64ch;margin-bottom:clamp(32px,4vw,48px)}.cs-intro .lede{margin-top:0}.cs-intro .muted{margin-top:14px}
-.ss{position:relative;aspect-ratio:16/9;border-radius:4px;overflow:hidden;background:var(--deep);outline-offset:4px}
+.cs-layout{display:grid;gap:clamp(28px,4vw,56px);align-items:center}@media(min-width:1000px){.cs-layout{grid-template-columns:minmax(280px,1fr) minmax(0,2fr)}}
+.cs-intro{max-width:64ch}.cs-intro .lede{margin-top:0}.cs-intro .muted{margin-top:14px}
+.ss{position:relative;aspect-ratio:16/9;width:100%;max-width:calc((100vh - 170px) * 16 / 9);max-width:calc((100svh - 170px) * 16 / 9);margin-inline:auto;border-radius:4px;overflow:hidden;background:var(--deep);outline-offset:4px}
 .ss-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s ease;pointer-events:none}
 .ss-slide.on{opacity:1}
 .ss-slide img{width:100%;height:100%;object-fit:cover;display:block}
@@ -502,7 +503,6 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .ss-dots{position:absolute;left:0;right:0;bottom:clamp(8px,1.5vw,18px);display:flex;justify-content:center;gap:6px}
 .ss-dots button{width:34px;height:24px;padding:10px 0;border:0;background:rgba(255,255,255,.55);background-clip:content-box;cursor:pointer;border-radius:2px}
 .ss-dots button[aria-selected=true]{background-color:var(--yellow)}
-.cs-fine{margin-top:14px;font-size:12px;color:var(--mute)}
 @media(max-width:600px){.ss-nav{width:40px;height:40px}}
 .gitem{position:relative;break-inside:avoid;margin:0 0 16px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--soft);transform:translateZ(0)}
 .gitem button{display:block;width:100%;padding:0;border:0;cursor:zoom-in;background:none}
@@ -748,6 +748,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
   <h1>Our first showroom is on the way</h1>
  </div></div>
  <div class="band"><div class="wrap">
+  <div class="cs-layout">
   <div class="cs-intro">
    <p class="lede">We’re opening a Meter Motors showroom you can walk into. Come and see the cars in person, sit in them and talk through your options with our team face to face. We’ll still take care of everything from purchase to your door, just as we do today.</p>
    <p class="muted">Opening date and location to be announced.</p>
@@ -762,7 +763,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
     <button type="button" class="ss-nav next" aria-label="Next picture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     <div class="ss-dots" role="tablist" aria-label="Pictures"></div>
   </div>
-  <p class="cs-fine">Artist’s impressions. 3D car models: “Car Concept” by Eric Chadwick, © Darmstadt Graphics Group, CC BY 4.0; “Ferrari 458 Italia” by vicent091036.</p>
+  </div>
  </div></div>
 </section>
 
@@ -944,6 +945,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
   <h3>Using this website</h3><p>This website is operated by Meter Motors LLC and provides general information about our services. Submitting the form is a request for us to contact you; it is not an order or a contract.</p>
   <h3>Prices, timings and rules</h3><p>Delivery times, costs, duties and import rules vary by vehicle and may change. Anything shown here is for guidance only. The terms of your purchase are agreed with you in writing before we buy.</p>
   <h3>Brands and images</h3><p>Vehicle makes, models and logos are shown only to describe what customers can ask us to source. Photographs show example vehicles and are for illustration only. Meter Motors is an independent importer and is not affiliated with any manufacturer.</p>
+  <h3>Image credits</h3><p>The showroom pictures on our Coming soon page include 3D car models: “Car Concept” by Eric Chadwick, © Darmstadt Graphics Group, licensed under CC BY 4.0, and “Ferrari 458 Italia” by vicent091036.</p>
  </div></div>
 </section>
 <dialog class="rsv" id="rsv" aria-labelledby="rsvTitle">

@@ -143,7 +143,7 @@
   "model": "AMG GLE 53",
   "trim": "4MATIC+ Coup\u00e9",
   "price": 112618,
-  "mileage": 0,
+  "mileage": 21,
   "engine": "3.0L turbo 6-cylinder mild hybrid",
   "drivetrain": "All-wheel drive",
   "transmission": "9-speed automatic",
@@ -221,6 +221,28 @@
    "https://platform.cstatic-images.com/in/v2/3787bc2c-e68f-4597-89f2-63b4123c397d/84ef9654-07c7-4d3b-bee8-cb2272e44a19/oV39am1NRUZGW8-cJAs1sjXLAPU.jpg",
    "https://platform.cstatic-images.com/in/v2/3787bc2c-e68f-4597-89f2-63b4123c397d/84ef9654-07c7-4d3b-bee8-cb2272e44a19/kfVNg6KkQDgmCIto0RtMW2fyE-g.jpg",
    "https://platform.cstatic-images.com/in/v2/3787bc2c-e68f-4597-89f2-63b4123c397d/84ef9654-07c7-4d3b-bee8-cb2272e44a19/muwpkcUa-AxhhkoVKdDlbRty3zE.jpg"
+  ]
+ },
+ {
+  "id": "MM-0BD076",
+  "year": 2023,
+  "make": "Toyota",
+  "model": "RAV4",
+  "trim": "Limited",
+  "price": 27195,
+  "mileage": 34647,
+  "engine": "2.5L 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "transmission": "8-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Grey",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/2902f305-120a-4d5c-8d83-82b082cada62/ZkYL_P2AFHOWdmfp0GIRytFohJ4.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/2902f305-120a-4d5c-8d83-82b082cada62/fEW-hhuSf9arGHzWhaWYOptHw_Q.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/2902f305-120a-4d5c-8d83-82b082cada62/L7YeXV0LCSesviwGNyH9MngGJw8.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/2902f305-120a-4d5c-8d83-82b082cada62/4VS2ODCQRNqWB4g-6iSRlWHMMvc.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/2902f305-120a-4d5c-8d83-82b082cada62/ylkWyCtxjzI886PcJ1fWSFbg9PM.jpg"
   ]
  },
  {
@@ -332,6 +354,28 @@
   ]
  },
  {
+  "id": "MM-7B762D",
+  "year": 2022,
+  "make": "Toyota",
+  "model": "Camry",
+  "trim": "SE",
+  "price": 24400,
+  "mileage": 18000,
+  "engine": "2.5L 4-cylinder",
+  "drivetrain": "Front-wheel drive",
+  "transmission": "8-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/cb0d7fe4-43b6-47f8-a079-cebc7e845a53/e51dca43-2bc5-4258-9e6b-0a088cf5a9d2.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/cb0d7fe4-43b6-47f8-a079-cebc7e845a53/e7ce314a-db0c-4531-b9c0-f16214c090b4.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/cb0d7fe4-43b6-47f8-a079-cebc7e845a53/5468b496-423e-4791-ac47-c9732f69ce48.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/cb0d7fe4-43b6-47f8-a079-cebc7e845a53/8ecc21bf-1982-42a5-9f1e-f5d18b55f625.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/cb0d7fe4-43b6-47f8-a079-cebc7e845a53/399adb7b-754f-4971-b615-370cf33d1406.jpg"
+  ]
+ },
+ {
   "id": "MM-FC2BF1",
   "year": 2022,
   "make": "Toyota",
@@ -403,8 +447,8 @@
   "make": "Acura",
   "model": "TLX",
   "trim": "Technology",
-  "price": 30000,
-  "mileage": 18500,
+  "price": 29300,
+  "mileage": 18700,
   "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "Front-wheel drive",
   "transmission": "10-speed automatic",
@@ -439,6 +483,28 @@
    "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/9dfa2269-e291-4e2b-a3a3-b4bc68c5f178/NfJy74lG28OcspBLsLfRU6S2qr0.jpg",
    "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/9dfa2269-e291-4e2b-a3a3-b4bc68c5f178/BOecauDD9ZoC4vQFoScvoOExnvU.jpg",
    "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/9dfa2269-e291-4e2b-a3a3-b4bc68c5f178/PhRtD8__VzfCNQT7sp5ZPY1s2OE.jpg"
+  ]
+ },
+ {
+  "id": "MM-969FF5",
+  "year": 2022,
+  "make": "Toyota",
+  "model": "Sienna",
+  "trim": "Limited Hybrid",
+  "price": 44500,
+  "mileage": 21500,
+  "engine": "2.5L 4-cylinder hybrid",
+  "drivetrain": "Front-wheel drive",
+  "transmission": "e-CVT automatic",
+  "fuel": "Hybrid",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/aed6c50f-cd63-4f50-b89f-be5ed64610cd/7cae7a26-8dca-4498-9a1c-b64be0577b84.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/aed6c50f-cd63-4f50-b89f-be5ed64610cd/cfb5d3de-6c48-4342-90bf-0d80ae63f37b.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/aed6c50f-cd63-4f50-b89f-be5ed64610cd/67c625c4-60d4-46a8-98aa-0910af974b61.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/aed6c50f-cd63-4f50-b89f-be5ed64610cd/6b9038d1-fd83-4554-b24a-ffcd66f4bb94.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/aed6c50f-cd63-4f50-b89f-be5ed64610cd/28782414-9167-4af4-9ae1-a9fae29b5681.jpeg"
   ]
  },
  {
@@ -553,6 +619,28 @@
   ]
  },
  {
+  "id": "MM-0F17F7",
+  "year": 2024,
+  "make": "Honda",
+  "model": "Passport",
+  "trim": "Black Edition",
+  "price": 30999,
+  "mileage": 36000,
+  "engine": "3.5L V6",
+  "drivetrain": "All-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Grey",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/5f0b8fa2-ae1d-4e75-839b-d3dbfda9367c/12d229b1-2358-4be0-9f0b-5bc05d59b1f3.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/5f0b8fa2-ae1d-4e75-839b-d3dbfda9367c/35d1f201-af29-4d73-9381-702e8b371f02.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/5f0b8fa2-ae1d-4e75-839b-d3dbfda9367c/5c479492-8c66-4f26-a000-cdaa3e0b49dd.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/5f0b8fa2-ae1d-4e75-839b-d3dbfda9367c/af19cd99-63f6-42b4-bb1e-badb0574c44e.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/5f0b8fa2-ae1d-4e75-839b-d3dbfda9367c/c459e3e2-8f84-4c9d-bacb-9703dd66213b.jpg"
+  ]
+ },
+ {
   "id": "MM-D1B7B1",
   "year": 2025,
   "make": "BMW",
@@ -594,28 +682,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/63be6f9b-0f88-4d63-af5c-7baedb9c8f0e/35fabd52-9f16-4de7-a18d-9b08d7b06cab.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/63be6f9b-0f88-4d63-af5c-7baedb9c8f0e/d0420659-4579-4323-acec-aa02128e4620.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/63be6f9b-0f88-4d63-af5c-7baedb9c8f0e/d3483f0f-9308-46e9-b10e-1b9692e8bfdc.jpg"
-  ]
- },
- {
-  "id": "MM-C7BB74",
-  "year": 2022,
-  "make": "BMW",
-  "model": "X7",
-  "trim": "xDrive40i",
-  "price": 42999,
-  "mileage": 36300,
-  "engine": "3.0L turbo 6-cylinder",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Grey",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/38c64264-f197-46e7-94f4-f861a119a2c7/e807ca64-05c4-4c45-8c48-a9cf0ad37f2e.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/38c64264-f197-46e7-94f4-f861a119a2c7/17477d62-5741-45eb-8c68-71d13bf7fd49.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/38c64264-f197-46e7-94f4-f861a119a2c7/47019ed5-3b7d-468b-b404-e9e4b17deeb9.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/38c64264-f197-46e7-94f4-f861a119a2c7/236b5719-0091-453f-b0cf-32b77b133628.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/38c64264-f197-46e7-94f4-f861a119a2c7/21e5dc37-24ce-4e28-aa94-6b7b97b3cb46.jpeg"
   ]
  },
  {
@@ -682,6 +748,27 @@
    "https://platform.cstatic-images.com/in/v2/p2p/b75b17b7-e90e-4ed2-a314-02dc40438572/76ccbd73-2581-4c58-b239-062129eda106.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/b75b17b7-e90e-4ed2-a314-02dc40438572/19bedf15-f1f0-4c84-9fb8-9bc9cb6822cf.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/b75b17b7-e90e-4ed2-a314-02dc40438572/f534014c-7d22-42b4-82c6-a59587447687.jpeg"
+  ]
+ },
+ {
+  "id": "MM-484D6E",
+  "year": 2025,
+  "make": "BMW",
+  "model": "X5",
+  "trim": "xDrive40i",
+  "price": 59900,
+  "mileage": 19006,
+  "engine": "3.0L 6-cylinder",
+  "drivetrain": "All-wheel drive",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/f7f4776f-0244-40d2-b26b-8926d0f2d398/a54c6817-3e52-416a-b9cc-d08a559f9edc.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/f7f4776f-0244-40d2-b26b-8926d0f2d398/1d0cdcfe-c8a6-42d1-80e1-9ce1481004e7.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/f7f4776f-0244-40d2-b26b-8926d0f2d398/cc96bfcd-1cd3-4950-8ed2-47d68da9b917.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/f7f4776f-0244-40d2-b26b-8926d0f2d398/3b861094-97fa-4a20-828a-6310c6768b99.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/f7f4776f-0244-40d2-b26b-8926d0f2d398/da9085d2-c194-4609-af93-90920f00554f.jpg"
   ]
  },
  {
@@ -794,6 +881,27 @@
   ]
  },
  {
+  "id": "MM-F81024",
+  "year": 2025,
+  "make": "Hyundai",
+  "model": "Santa Fe",
+  "trim": "Calligraphy Hybrid",
+  "price": 38800,
+  "mileage": 21000,
+  "engine": "1.6L turbo hybrid",
+  "drivetrain": "All-wheel drive",
+  "fuel": "Hybrid",
+  "exterior": "Green",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/a3bb0d59-6fda-489c-86c9-bc42df7615ba/1408d428-61f5-42a4-92f0-fffa93886b00.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/a3bb0d59-6fda-489c-86c9-bc42df7615ba/68bb2186-d265-4142-bb5f-c745f9a27e3b.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/a3bb0d59-6fda-489c-86c9-bc42df7615ba/6764a24d-0190-4fbb-abf0-0fd4f011ce3e.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/a3bb0d59-6fda-489c-86c9-bc42df7615ba/ca9a670a-0b4a-4c34-ab89-78d2c0d49fae.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/a3bb0d59-6fda-489c-86c9-bc42df7615ba/5fc4613a-db4f-4a1f-8ac6-7562015953a9.jpg"
+  ]
+ },
+ {
   "id": "MM-FEE010",
   "year": 2021,
   "make": "Toyota",
@@ -901,6 +1009,28 @@
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/90a41e79-a3e1-43ef-aaf2-73cc34c13419/KldJjkhWqkK6TgHPq5NxR4h9BwA.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/90a41e79-a3e1-43ef-aaf2-73cc34c13419/GwEZnqrVjehSGrkkzBkF29_knTE.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/90a41e79-a3e1-43ef-aaf2-73cc34c13419/SrCG2AcIueDvelgpUFhXCvQN4j0.jpg"
+  ]
+ },
+ {
+  "id": "MM-7E3C1D",
+  "year": 2021,
+  "make": "Toyota",
+  "model": "Sienna",
+  "trim": "LE Hybrid",
+  "price": 25995,
+  "mileage": 53320,
+  "engine": "2.5L 4-cylinder hybrid",
+  "drivetrain": "Front-wheel drive",
+  "transmission": "CVT automatic",
+  "fuel": "Hybrid",
+  "exterior": "Grey",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/67d9be3e-6537-4cec-a383-0c0bf938fb4e/RLq4_nc57gRwiZiOrIAvGjfBX6M.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/67d9be3e-6537-4cec-a383-0c0bf938fb4e/WIfTsSVgEKb_Jvpe1E5hvij0Z5Q.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/67d9be3e-6537-4cec-a383-0c0bf938fb4e/d2Uzv21eY_n7impYSWq7x3TArfg.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/67d9be3e-6537-4cec-a383-0c0bf938fb4e/gEO54Dy7mtJnbsaoTdxqz8ac-jw.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/67d9be3e-6537-4cec-a383-0c0bf938fb4e/PQaK84HtUR82B0k3nPkgsS3bUCU.jpg"
   ]
  },
  {
@@ -1037,6 +1167,27 @@
   ]
  },
  {
+  "id": "MM-D1A418",
+  "year": 2019,
+  "make": "Toyota",
+  "model": "Corolla",
+  "trim": "LE",
+  "price": 14195,
+  "mileage": 57104,
+  "engine": "1.8L 4-cylinder",
+  "drivetrain": "Front-wheel drive",
+  "fuel": "Petrol",
+  "exterior": "Silver",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/df4fde8a-551a-4f4a-aa4c-a0de004954d2/u49Mu091dpbqzt3BcCs_eMpqzU0.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/df4fde8a-551a-4f4a-aa4c-a0de004954d2/8VtIMDAh8NWG8_KeaKVu4FyBZI0.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/df4fde8a-551a-4f4a-aa4c-a0de004954d2/8ZPewT2kqocxzx9UBvroRHuiPfA.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/df4fde8a-551a-4f4a-aa4c-a0de004954d2/ctV5DOdgg0kCIaK7Q81C2CPJ8QQ.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/df4fde8a-551a-4f4a-aa4c-a0de004954d2/SctShuy9529er5Hl_bSDMkpzeb8.jpg"
+  ]
+ },
+ {
   "id": "MM-960ECD",
   "year": 2019,
   "make": "Lexus",
@@ -1166,6 +1317,28 @@
   ]
  },
  {
+  "id": "MM-0CE1A7",
+  "year": 2019,
+  "make": "Honda",
+  "model": "Pilot",
+  "trim": "EX-L",
+  "price": 19995,
+  "mileage": 58724,
+  "engine": "3.5L V6",
+  "drivetrain": "All-wheel drive",
+  "transmission": "6-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Blue",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/c09f8427-90f1-41a0-b986-04bd5082c1ff/NjnRfdaWOrtJvOerogRcmYLxbQQ.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/c09f8427-90f1-41a0-b986-04bd5082c1ff/VjhCIoljABt6erKrWxIZtE2NLXg.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/c09f8427-90f1-41a0-b986-04bd5082c1ff/Q1BpKBke2QFQrwKs_FZCSdHOnUA.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/c09f8427-90f1-41a0-b986-04bd5082c1ff/6vTUopVDrAIVAfcxwDaK57RdFgM.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/c09f8427-90f1-41a0-b986-04bd5082c1ff/S9XODz5Xyko0EhvTvBAiNxVYPho.jpg"
+  ]
+ },
+ {
   "id": "MM-F93D27",
   "year": 2026,
   "make": "Mercedes-Benz",
@@ -1215,7 +1388,7 @@
   "make": "Mercedes-Benz",
   "model": "E-Class",
   "trim": "E 350 4MATIC",
-  "price": 66636,
+  "price": 66060,
   "mileage": 3491,
   "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "All-wheel drive",
@@ -1293,6 +1466,27 @@
    "https://platform.cstatic-images.com/in/v2/p2p/ea002c84-8a72-4716-872a-10c109dbbbf5/aa409d25-917b-4ac5-94a8-3e0e64c625b1.JPEG",
    "https://platform.cstatic-images.com/in/v2/p2p/ea002c84-8a72-4716-872a-10c109dbbbf5/f353ab70-5320-4e6b-866f-6dcd7830bcf1.JPG",
    "https://platform.cstatic-images.com/in/v2/p2p/ea002c84-8a72-4716-872a-10c109dbbbf5/58945fe7-2400-47c4-bbd3-5e2c7b591853.JPEG"
+  ]
+ },
+ {
+  "id": "MM-4BEAD9",
+  "year": 2024,
+  "make": "Hyundai",
+  "model": "Santa Fe",
+  "trim": "Calligraphy",
+  "price": 31900,
+  "mileage": 33511,
+  "engine": "2.5L turbo",
+  "drivetrain": "All-wheel drive",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/fd37476b-b125-4b72-bb93-b0e828dc9ee6/04673c8b-e36d-4603-8d58-20e3d5a69463.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/fd37476b-b125-4b72-bb93-b0e828dc9ee6/ba902840-2186-447f-a735-3a73933a6a42.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/fd37476b-b125-4b72-bb93-b0e828dc9ee6/12d56077-b3a0-4c19-b843-ea7c6bfcf72a.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/fd37476b-b125-4b72-bb93-b0e828dc9ee6/ba01828d-ad8b-4dc6-9117-8bef6fad9a9a.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/fd37476b-b125-4b72-bb93-b0e828dc9ee6/37744c14-efeb-48ca-9a06-97de93f045eb.jpeg"
   ]
  },
  {
@@ -1411,7 +1605,7 @@
   "make": "Mercedes-Benz",
   "model": "C-Class",
   "trim": "C 300",
-  "price": 51380,
+  "price": 51116,
   "mileage": 2384,
   "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "Rear-wheel drive",
@@ -1428,12 +1622,34 @@
   ]
  },
  {
+  "id": "MM-193DFF",
+  "year": 2024,
+  "make": "Toyota",
+  "model": "Prius Prime",
+  "trim": "XSE Premium Plug-in Hybrid",
+  "price": 28195,
+  "mileage": 26334,
+  "engine": "2.0L 4-cylinder plug-in hybrid",
+  "drivetrain": "Front-wheel drive",
+  "transmission": "e-CVT automatic",
+  "fuel": "Plug-in hybrid",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/2ef02a63-5fe6-4d09-97f0-400ba7c2eece/VlFb1Pje_dWWnSNuU0nYFdjKbOc.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/2ef02a63-5fe6-4d09-97f0-400ba7c2eece/iRBnLdEC9Z1cb3KR7ri3Oe9v3mM.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/2ef02a63-5fe6-4d09-97f0-400ba7c2eece/DPmXbP_yYZdgUClg4gQautm_jAg.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/2ef02a63-5fe6-4d09-97f0-400ba7c2eece/a_Ix-0vDlPInYx4Hhgg80NcmMcI.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/2ef02a63-5fe6-4d09-97f0-400ba7c2eece/pt3GcGokX39ly0cpTE4DFLUqpVM.jpg"
+  ]
+ },
+ {
   "id": "MM-D7E9B8",
   "year": 2026,
   "make": "Mercedes-Benz",
   "model": "C-Class",
   "trim": "C 300",
-  "price": 51377,
+  "price": 51166,
   "mileage": 4790,
   "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "Rear-wheel drive",
@@ -1499,7 +1715,7 @@
   "make": "Land Rover",
   "model": "Range Rover Velar",
   "trim": "P250 S R-Dynamic",
-  "price": 31667,
+  "price": 31567,
   "mileage": 26831,
   "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "All-wheel drive",
@@ -1558,6 +1774,27 @@
    "media/cars/mm-a8d40a/3.jpg",
    "media/cars/mm-a8d40a/4.jpg",
    "media/cars/mm-a8d40a/5.jpg"
+  ]
+ },
+ {
+  "id": "MM-14F3A1",
+  "year": 2024,
+  "make": "BMW",
+  "model": "X5",
+  "trim": "xDrive40i",
+  "price": 49000,
+  "mileage": 41300,
+  "engine": "3.0L 6-cylinder",
+  "drivetrain": "All-wheel drive",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/273aa850-1000-4777-b28b-32ab98516ec4/a7c3eebd-f4a3-41de-a3c6-a05c5562680d.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/273aa850-1000-4777-b28b-32ab98516ec4/f2045958-59ad-473e-98e8-43fbdc03eb32.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/273aa850-1000-4777-b28b-32ab98516ec4/e223402c-6022-4a80-a30b-b21cb3351729.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/273aa850-1000-4777-b28b-32ab98516ec4/ec189d0f-e6a4-488c-b684-31459676f3e0.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/273aa850-1000-4777-b28b-32ab98516ec4/f6ca3427-fd89-43f6-96bd-ab74decdbe4e.jpg"
   ]
  },
  {

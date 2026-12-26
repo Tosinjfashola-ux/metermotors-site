@@ -398,6 +398,28 @@
   ]
  },
  {
+  "id": "MM-70013B",
+  "year": 2026,
+  "make": "Toyota",
+  "model": "Camry",
+  "trim": "LE Hybrid",
+  "price": 25971,
+  "mileage": 10793,
+  "engine": "2.5L 4-cylinder hybrid",
+  "drivetrain": "Front-wheel drive",
+  "transmission": "e-CVT automatic",
+  "fuel": "Hybrid",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/489a0f3f-e1bd-4007-948b-a456dad6178e/5e0dbd86-b70b-4fbd-bb81-317ea21736a5/ulFNOHzVMXD7-F3qvGqWN7437oE.jpg",
+   "https://platform.cstatic-images.com/in/v2/489a0f3f-e1bd-4007-948b-a456dad6178e/5e0dbd86-b70b-4fbd-bb81-317ea21736a5/m8gucBAzEm53biguc-xM3O8FMvY.jpg",
+   "https://platform.cstatic-images.com/in/v2/489a0f3f-e1bd-4007-948b-a456dad6178e/5e0dbd86-b70b-4fbd-bb81-317ea21736a5/X4wOpm2saHSadEwY1Q9d75GOdVM.jpg",
+   "https://platform.cstatic-images.com/in/v2/489a0f3f-e1bd-4007-948b-a456dad6178e/5e0dbd86-b70b-4fbd-bb81-317ea21736a5/n4Sml5Uv6GcP_ui0C1Qm4k10C8M.jpg",
+   "https://platform.cstatic-images.com/in/v2/489a0f3f-e1bd-4007-948b-a456dad6178e/5e0dbd86-b70b-4fbd-bb81-317ea21736a5/ogaj1RwDa6jjCu1Vww_wszl1d6g.jpg"
+  ]
+ },
+ {
   "id": "MM-60B0BC",
   "year": 2023,
   "make": "Lexus",
@@ -597,6 +619,28 @@
   ]
  },
  {
+  "id": "MM-EB9C2B",
+  "year": 2021,
+  "make": "Toyota",
+  "model": "Highlander",
+  "trim": "LE",
+  "price": 30750,
+  "mileage": 35392,
+  "engine": "3.5L V6",
+  "drivetrain": "All-wheel drive",
+  "transmission": "8-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Silver",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/87ae68bc-5bdc-4e18-8d91-67c8bbe88dd6/299e5234-d548-4413-b5e9-6d5779ffcb3d.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/87ae68bc-5bdc-4e18-8d91-67c8bbe88dd6/833c57ae-be0b-4697-973a-6280f4b6ed16.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/87ae68bc-5bdc-4e18-8d91-67c8bbe88dd6/9e9b88b6-3ecd-4eaf-8b11-a12f6af8d8a2.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/87ae68bc-5bdc-4e18-8d91-67c8bbe88dd6/1f545fb4-6070-4352-b6a7-860a4f6a3a5a.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/87ae68bc-5bdc-4e18-8d91-67c8bbe88dd6/d58fa1ce-973a-4c2b-91c2-714506093cd1.jpg"
+  ]
+ },
+ {
   "id": "MM-33BFCF",
   "year": 2025,
   "make": "Toyota",
@@ -777,7 +821,7 @@
   "make": "Toyota",
   "model": "Camry",
   "trim": "LE",
-  "price": 27220,
+  "price": 26220,
   "mileage": 22612,
   "engine": "2.5L 4-cylinder hybrid",
   "drivetrain": "Front-wheel drive",
@@ -990,6 +1034,28 @@
   ]
  },
  {
+  "id": "MM-8DF817",
+  "year": 2026,
+  "make": "Honda",
+  "model": "HR-V",
+  "trim": "EX-L",
+  "price": 28495,
+  "mileage": 18721,
+  "engine": "2.0L 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "transmission": "CVT automatic",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/0d376b39-0787-4d1c-9fe7-c05775e69133/168853d1-ec09-4c13-9081-898791ec57a8.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/0d376b39-0787-4d1c-9fe7-c05775e69133/320bda0c-0e67-48e4-b005-253b55a71d5a.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/0d376b39-0787-4d1c-9fe7-c05775e69133/67ff9033-483f-46fe-a16a-f0ff84f71d52.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/0d376b39-0787-4d1c-9fe7-c05775e69133/fb6a10d4-a8d2-4f61-a1fb-0c288af8d555.jpeg",
+   "https://platform.cstatic-images.com/in/v2/p2p/0d376b39-0787-4d1c-9fe7-c05775e69133/247b8115-17e1-453f-81ee-b6926389defa.jpeg"
+  ]
+ },
+ {
   "id": "MM-4E5525",
   "year": 2026,
   "make": "Mercedes-Benz",
@@ -1009,6 +1075,27 @@
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/90a41e79-a3e1-43ef-aaf2-73cc34c13419/KldJjkhWqkK6TgHPq5NxR4h9BwA.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/90a41e79-a3e1-43ef-aaf2-73cc34c13419/GwEZnqrVjehSGrkkzBkF29_knTE.jpg",
    "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/90a41e79-a3e1-43ef-aaf2-73cc34c13419/SrCG2AcIueDvelgpUFhXCvQN4j0.jpg"
+  ]
+ },
+ {
+  "id": "MM-3D3895",
+  "year": 2025,
+  "make": "Kia",
+  "model": "Sorento",
+  "trim": "EX Hybrid",
+  "price": 33199,
+  "mileage": 25391,
+  "engine": "1.6L turbo 4-cylinder hybrid",
+  "drivetrain": "Front-wheel drive",
+  "fuel": "Hybrid",
+  "exterior": "Grey",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/403106a3-7f12-492d-9fbb-c65c735b668f/0eaff17d-8247-4015-bc7f-32ccd5537224.JPG",
+   "https://platform.cstatic-images.com/in/v2/p2p/403106a3-7f12-492d-9fbb-c65c735b668f/e809f973-8c01-487e-a30c-126f8423c0f2.JPG",
+   "https://platform.cstatic-images.com/in/v2/p2p/403106a3-7f12-492d-9fbb-c65c735b668f/64b150a8-d16f-40fd-b0f6-03f7180f5534.JPG",
+   "https://platform.cstatic-images.com/in/v2/p2p/403106a3-7f12-492d-9fbb-c65c735b668f/e40a2bd7-20fd-4f3d-9855-531ffff7d910.JPG",
+   "https://platform.cstatic-images.com/in/v2/p2p/403106a3-7f12-492d-9fbb-c65c735b668f/506deeb6-97c2-4eee-a425-ee0e7224e181.JPG"
   ]
  },
  {
@@ -1231,6 +1318,28 @@
   ]
  },
  {
+  "id": "MM-8171AD",
+  "year": 2026,
+  "make": "Nissan",
+  "model": "Rogue",
+  "trim": "SV",
+  "price": 26900,
+  "mileage": 511,
+  "engine": "1.5L turbo 3-cylinder",
+  "drivetrain": "Front-wheel drive",
+  "transmission": "CVT automatic",
+  "fuel": "Petrol",
+  "exterior": "Blue",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/p2p/f03f3ab2-b6e9-42db-8eda-3a8ce3c38c8a/4ced4642-2576-4a78-9cdd-e289026591fd.png",
+   "https://platform.cstatic-images.com/in/v2/p2p/f03f3ab2-b6e9-42db-8eda-3a8ce3c38c8a/0ce1834e-b840-498a-8485-5d31c61a2951.png",
+   "https://platform.cstatic-images.com/in/v2/p2p/f03f3ab2-b6e9-42db-8eda-3a8ce3c38c8a/6c88bcf6-bb9a-4adc-aa3f-df9b4fc5d8c9.png",
+   "https://platform.cstatic-images.com/in/v2/p2p/f03f3ab2-b6e9-42db-8eda-3a8ce3c38c8a/ff3d0522-9728-480b-8d82-ef73bc25ba68.png",
+   "https://platform.cstatic-images.com/in/v2/p2p/f03f3ab2-b6e9-42db-8eda-3a8ce3c38c8a/e639ef96-1f6f-4d05-ada2-61f68074ebf5.png"
+  ]
+ },
+ {
   "id": "MM-8B380A",
   "year": 2026,
   "make": "Mercedes-Benz",
@@ -1291,29 +1400,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/0d533f89-c068-49e5-b0fe-44f89a228b3a.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/93870c7a-0bca-4be2-bf0d-459ae44c48f9.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/f723d0ce-b857-4b16-8ae3-db84e6552a1e.jpg"
-  ]
- },
- {
-  "id": "MM-1BC249",
-  "year": 2024,
-  "make": "Lexus",
-  "model": "TX 500h",
-  "trim": "F SPORT Luxury",
-  "price": 59995,
-  "mileage": 31000,
-  "engine": "2.4L turbo 4-cylinder hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "6-speed automatic",
-  "fuel": "Hybrid",
-  "exterior": "Black",
-  "interior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/71348d39-d6f7-4100-b316-f777bc71ebde/cc1498c0-2aa8-4094-83a9-0dbd46dd9717.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/71348d39-d6f7-4100-b316-f777bc71ebde/7e243c1f-1390-4019-84c4-a587df704fa1.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/71348d39-d6f7-4100-b316-f777bc71ebde/75c4e485-0a72-488a-80c3-36aac600b629.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/71348d39-d6f7-4100-b316-f777bc71ebde/429132df-57cf-4f89-a673-6112c4446f6a.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/71348d39-d6f7-4100-b316-f777bc71ebde/9854d90a-592c-41a6-a40c-c735a03cf878.jpeg"
   ]
  },
  {
@@ -1751,29 +1837,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/e0df1c30-d66c-4860-9047-c0bd60e50c29/0dd85897-d3dd-445e-8927-4aada855eea6.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/e0df1c30-d66c-4860-9047-c0bd60e50c29/2fd66fa7-7c40-4e09-9dc0-ee8fab47d856.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/e0df1c30-d66c-4860-9047-c0bd60e50c29/0174a930-b884-445b-93b0-600404400170.jpeg"
-  ]
- },
- {
-  "id": "MM-A8D40A",
-  "year": 2023,
-  "make": "Toyota",
-  "model": "4Runner",
-  "trim": "SR5",
-  "price": 31499,
-  "mileage": 34377,
-  "engine": "4.0L V6",
-  "drivetrain": "Rear-wheel drive",
-  "transmission": "5-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "interior": "Black and grey cloth",
-  "status": "available",
-  "photos": [
-   "media/cars/mm-a8d40a/1.jpg",
-   "media/cars/mm-a8d40a/2.jpg",
-   "media/cars/mm-a8d40a/3.jpg",
-   "media/cars/mm-a8d40a/4.jpg",
-   "media/cars/mm-a8d40a/5.jpg"
   ]
  },
  {

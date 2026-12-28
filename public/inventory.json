@@ -625,7 +625,7 @@
   "model": "CR-V",
   "trim": "Sport-L Hybrid",
   "price": 34700,
-  "mileage": 29227,
+  "mileage": 29387,
   "engine": "2.0L 4-cylinder hybrid",
   "drivetrain": "Front-wheel drive",
   "transmission": "e-CVT automatic",
@@ -821,7 +821,7 @@
   "make": "BMW",
   "model": "X5",
   "trim": "xDrive40i",
-  "price": 59900,
+  "price": 56900,
   "mileage": 19006,
   "engine": "3.0L 6-cylinder",
   "drivetrain": "All-wheel drive",
@@ -1161,28 +1161,6 @@
    "https://platform.cstatic-images.com/in/v2/p2p/718dadcc-6ef2-4010-83d2-fc64b9cb538f/7408eec3-4274-464a-8ca2-46d037b0dea5.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/718dadcc-6ef2-4010-83d2-fc64b9cb538f/13aec6ab-380c-4f61-8a58-05b3766243ee.jpeg",
    "https://platform.cstatic-images.com/in/v2/p2p/718dadcc-6ef2-4010-83d2-fc64b9cb538f/7979e91a-516e-4b27-acfb-c451faf229d3.jpeg"
-  ]
- },
- {
-  "id": "MM-BC01E4",
-  "year": 2026,
-  "make": "Mercedes-Benz",
-  "model": "GLE 350",
-  "trim": "4MATIC",
-  "price": 63821,
-  "mileage": 3031,
-  "engine": "2.0L turbo 4-cylinder",
-  "drivetrain": "All-wheel drive",
-  "transmission": "9-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "White",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/315e4bf6-4e9e-44ee-98d0-079bbd90f047/sYB2ZBOJ1k95vea8JUETRTZBfKY.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/315e4bf6-4e9e-44ee-98d0-079bbd90f047/o7OCBLau0RZG7b1p31klaZmXmvY.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/315e4bf6-4e9e-44ee-98d0-079bbd90f047/6zACzsjs_P89eF50dyLKIcj4EjQ.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/315e4bf6-4e9e-44ee-98d0-079bbd90f047/201f8Oh3Sl1JbOsH19keaJ8rHns.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/315e4bf6-4e9e-44ee-98d0-079bbd90f047/8iDVbWAjE81y5RUC-0FCYMnUK5g.jpg"
   ]
  },
  {

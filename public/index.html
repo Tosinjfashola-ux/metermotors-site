@@ -12,9 +12,12 @@
 <meta property="og:url" content="https://metermotors.com">
 <meta name="theme-color" content="#182744">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -10 117 121'%3E%3Crect x='-12' y='-10' width='117' height='121' rx='22' fill='%23182744'/%3E%3Cg fill='%23ffc72c'%3E%3Crect x='0' y='0' width='10' height='34.4'/%3E%3Crect x='41.67' y='0' width='10' height='34.4'/%3E%3Crect x='83.33' y='0' width='10' height='34.4'/%3E%3Cpolygon points='59,45.6 69.2,45.6 43.2,100.9 33,100.9'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&family=Outfit:wght@400&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/inter-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin-opsz-normal.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin-ext-opsz-normal.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:Outfit;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/outfit-latin-400-normal.woff2) format('woff2')}
+</style>
 <style>
 /* VOICE: assured, quiet luxury; a car importer you trust with a big purchase.
    IDEA: the Meter gauge reading "purchase to door": five steps on a fine-line dial.
@@ -344,7 +347,7 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .dark .meta{color:#9fb0cc}
 .dark .lede a{color:#fff}
 .dark .draft{border-color:rgba(255,255,255,.25);color:#b9c4d9}
-.legal h3:first-child{margin-top:0}
+.legal h3:first-child{margin-top:0} .legal p+p,.legal ul+p,.legal p+ul{margin-top:10px} .legal code{font-size:.92em;background:var(--card);padding:1px 5px;border-radius:4px} .legal .btn{margin-top:4px} .fbiz{margin-top:14px;font-size:13px;line-height:1.55;opacity:.8}
 .pagehead + .band{padding-top:clamp(24px,3vw,40px)}
 .ticker{display:flex;align-items:center;gap:40px;padding:22px max(var(--gut),calc((100% - var(--maxw)) / 2));border-bottom:1px solid var(--line)}
 .ticker .eyebrow{margin:0;flex:none;color:var(--mute)}
@@ -596,11 +599,11 @@ header.ondark .menu{border-color:rgba(255,255,255,.3)}
 .cb-form input{flex:1;min-height:42px;padding:0 12px;border:1px solid var(--line);border-radius:21px;background:var(--bg);color:var(--ink);font:15px Inter,system-ui,sans-serif}
 .cb-form input:focus{outline:2px solid var(--blue-ink);outline-offset:0}
 .cb-form button{min-height:42px;padding:0 16px;border:0;border-radius:21px;background:var(--navy);color:#fff;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
-.cb-note{margin:0;padding:2px 14px 10px;font-size:11px;color:var(--mute)}
+.cb-note{margin:0;padding:2px 14px 10px;font-size:11px;color:var(--mute)} .cb-fine{display:block;font-size:11px;line-height:1.4;color:var(--mute)}
 .cb-lead{display:grid;gap:6px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .cb-lead input{min-height:38px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:14px Inter,system-ui,sans-serif}
 .cb-lead button{min-height:38px;border:0;border-radius:8px;background:var(--yellow);color:#0b1e40;font:600 13px Inter,system-ui,sans-serif;cursor:pointer}
-.cb .vh,.cb .hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap} .cb .vh,.cb .hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:560px){
  .cb-launch{width:52px;padding:0;justify-content:center;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}.cb-launch span{display:none}.cb-launch .cb-dot{left:32px}
  .cb{right:0;left:0;bottom:0;width:100%;height:min(86dvh,calc(100dvh - 48px));border-radius:16px 16px 0 0;border-width:1px 0 0}
@@ -665,7 +668,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
    <figure class="sh sh-c"><img src="media/gallery/amg-e-side.jpg" alt="Grey Mercedes-AMG E-Class saloon in a car park" loading="lazy"><figcaption>Mercedes-AMG E-Class</figcaption></figure>
    <div class="sh sh-d">
     <div class="sd-top" id="sdStock" hidden>
-     <div class="sd-head"><span class="eyebrow">In stock now</span><a class="sd-all" href="#inventory">See all <span id="sdCount"></span> cars</a></div>
+     <div class="sd-head"><span class="eyebrow">Available now</span><a class="sd-all" href="#inventory">See all <span id="sdCount"></span> cars</a></div>
      <div class="sd-cars" id="sdCars"></div>
     </div>
     <div class="sd-bot">
@@ -715,7 +718,7 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
   <div class="fuel">
    <div><b>Petrol</b><p>The widest choice of models and years across every make.</p></div>
    <div><b>Hybrid</b><p>Lower running costs, with the range of a petrol engine.</p></div>
-   <div><b>Electric</b><p>Fully electric vehicles are currently exempt from Nigerian import duty and VAT.</p></div>
+   <div><b>Electric</b><p>Fully electric vehicles can qualify for exemption from Nigerian import duty and VAT. Conditions apply, and we confirm what applies to your car.</p></div>
   </div>
  </div></div>
  <div class="band soft" id="questions"><div class="wrap">
@@ -923,15 +926,43 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
 <section data-view="privacy">
  <div class="band pagehead"><div class="wrap">
   <h1>Privacy policy</h1>
-  <span class="draft">Draft: subject to legal review</span>
+  <span class="draft">Last updated 28 December 2026</span>
  </div></div>
  <div class="band"><div class="wrap narrow legal">
-  <h3>Who we are</h3><p>Meter Motors LLC (“Meter Motors”, “we”) helps customers buy vehicles in the United States and delivers them to Nigeria. This policy explains how we handle personal data shared with us through this website.</p>
-  <h3>What we collect</h3><ul><li>Details you provide in our form: your name, phone or WhatsApp number, email address, state, and the vehicle, budget and timing you describe.</li><li>Messages you send us by phone, WhatsApp or email.</li></ul>
-  <h3>Why we use it</h3><ul><li>To respond to your request and discuss options and terms.</li><li>To source, buy, ship, clear and deliver your vehicle if you decide to proceed.</li><li>To meet our legal, customs and record-keeping obligations.</li></ul>
-  <h3>Who we share it with</h3><p>Only the partners needed to complete your purchase, such as sellers, auction houses, and shipping and clearing agents, and only the details they need. We never sell your data.</p>
-  <h3>How long we keep it</h3><p>Requests that do not proceed are deleted after 12 months. Records of completed purchases are kept for as long as the law requires.</p>
-  <h3>Your rights</h3><p>Under the Nigeria Data Protection Act 2023, you may ask to see, correct or delete your data, or object to how we use it. Contact us using the details on our <a href="#contact">contact page</a>.</p>
+  <h3>Who we are</h3><p>Meter Motors LLC (“Meter Motors”, “we”) helps customers buy vehicles abroad, mainly in the United States, and delivers them to Nigeria. We are responsible for the personal data described in this policy.</p>
+  <p>Meter Motors LLC, 8850 Stanford Blvd, Suite 2900 - V79, Columbia, Maryland 21045, USA. Email <a href="mailto:hello@metermotors.com">hello@metermotors.com</a>, phone <a href="tel:+14343104039">+1 434 310 4039</a>, WhatsApp <a href="https://wa.me/2348085283193" rel="noopener">+234 808 528 3193</a>.</p>
+  <h3>What we collect</h3><ul>
+   <li>When you send a request, book a call or reserve a car: your name and phone or WhatsApp number and, if you give them, your email address, state or city, and the vehicle, budget, timing and notes you describe.</li>
+   <li>When you use the chat on this website: the messages you type. If you ask our team to message you from the chat, your name, number and the recent conversation.</li>
+   <li>When you contact us by phone, WhatsApp, email or Instagram: your messages and contact details.</li>
+   <li>If you buy a vehicle through us: what we need to buy, ship, clear and deliver it, such as your delivery address, payment records and any documents customs requires.</li>
+   <li>Technical data: our hosting provider processes your IP address, browser type and the pages you request, to deliver the website and keep it secure.</li>
+  </ul>
+  <p>We don’t use analytics, advertising or social media tracking on this website. Please don’t send card details, bank logins or ID numbers through the forms or the chat.</p>
+  <h3>Why we use it</h3><ul>
+   <li>To answer your request and talk through options, costs and terms. We rely on your consent, which you give when you send a form, and on steps you ask us to take before an agreement.</li>
+   <li>To buy, ship, clear and deliver your vehicle, as set out in our written agreement with you.</li>
+   <li>To keep records and meet customs, tax and other legal obligations.</li>
+   <li>To keep the website secure and working well, which is in our legitimate interests.</li>
+  </ul>
+  <p>We don’t make automated decisions about you, and we won’t send you marketing messages unless you agree to receive them.</p>
+  <h3>Who we share it with</h3><ul>
+   <li>Providers that run our website and communications: Cloudflare (hosting, security, delivering form requests to us, and the chat, which uses Cloudflare’s AI service), Google (our email inbox) and WhatsApp when you message us there.</li>
+   <li>If you go ahead with a purchase: sellers, auction houses and inspection, shipping, clearing and delivery partners, and banks, each with only the details they need.</li>
+   <li>Authorities such as Nigeria Customs, where the law requires.</li>
+  </ul>
+  <p>Photos on our Inventory page load from a third-party image service, which receives your IP address when the pictures load. We never sell your personal data or share it for advertising.</p>
+  <h3>International transfers</h3><p>We are based in the United States, and our providers may process data in the United States and other countries. When your data leaves Nigeria, we rely on the safeguards the Nigeria Data Protection Act 2023 recognises, such as our providers’ data protection terms, or on the transfer being needed for the purchase you ask us to carry out.</p>
+  <h3>How long we keep it</h3><ul>
+   <li>Requests and chats that don’t lead to a purchase: deleted within 12 months.</li>
+   <li>Purchase records: for as long as tax, customs and accounting laws require.</li>
+   <li>Technical logs: kept by our hosting provider for a short period.</li>
+  </ul>
+  <h3>Keeping it safe</h3><p>This website uses an encrypted connection, and only our team can see your requests. We will never ask for your bank PIN or card details. Only pay into the bank account we confirm to you in writing, and call us if anything looks different.</p>
+  <h3>Your rights</h3><p>Under the Nigeria Data Protection Act 2023, you can ask to see the data we hold about you, correct it, delete it, receive a copy, restrict how we use it or object to it. Where we rely on your consent, you can withdraw it at any time. Email <a href="mailto:hello@metermotors.com">hello@metermotors.com</a> and we will reply within one month. If you are unhappy with our reply, you can complain to the Nigeria Data Protection Commission. If you live elsewhere, you may have similar rights under your local law, and you can use the same email.</p>
+  <h3>Children</h3><p>Our services are for adults. We don’t knowingly collect data from anyone under 18.</p>
+  <h3>Cookies and your device</h3><p>See our <a href="#cookies">cookie policy</a> for what this website stores on your device and how to clear it.</p>
+  <h3>Changes</h3><p>We will update this page if our practices change, and the date at the top will show when.</p>
  </div></div>
 </section>
 
@@ -939,13 +970,41 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
 <section data-view="terms">
  <div class="band pagehead"><div class="wrap">
   <h1>Website terms</h1>
-  <span class="draft">Draft: subject to legal review</span>
+  <span class="draft">Last updated 28 December 2026</span>
  </div></div>
  <div class="band"><div class="wrap narrow legal">
-  <h3>Using this website</h3><p>This website is operated by Meter Motors LLC and provides general information about our services. Submitting the form is a request for us to contact you; it is not an order or a contract.</p>
-  <h3>Prices, timings and rules</h3><p>Delivery times, costs, duties and import rules vary by vehicle and may change. Anything shown here is for guidance only. The terms of your purchase are agreed with you in writing before we buy.</p>
-  <h3>Brands and images</h3><p>Vehicle makes, models and logos are shown only to describe what customers can ask us to source. Photographs show example vehicles and are for illustration only. Meter Motors is an independent importer and is not affiliated with any manufacturer.</p>
+  <h3>About us</h3><p>This website is operated by Meter Motors LLC, 8850 Stanford Blvd, Suite 2900 - V79, Columbia, Maryland 21045, USA (<a href="mailto:hello@metermotors.com">hello@metermotors.com</a>). Meter Motors is an independent vehicle importer and is not affiliated with, or endorsed by, any vehicle manufacturer.</p>
+  <h3>Using this website</h3><p>This website gives general information about our services. You must be 18 or over to send us a request. Please give accurate details, and don’t misuse the website, for example by trying to disrupt it or copying its content in bulk.</p>
+  <h3>Requests, reservations and purchases</h3><p>Sending a form, booking a call or pressing Reserve is a request for us to contact you. It is not an order or a contract, and it doesn’t commit you or us. A purchase only goes ahead under a written agreement signed by you and us, and the terms of that agreement apply to it. No payment is due until we ask for it in writing. Only pay into the bank account we confirm to you in writing.</p>
+  <h3>Vehicles and prices</h3><p>Cars shown on our Inventory page are advertised for sale by their current owners in the United States and can sell at any time. Their details and photos come from those listings; we check each car before you pay, but we can’t guarantee the listing information. Prices are shown in US dollars, can change and are confirmed with you in writing before purchase. Shipping, Nigerian customs duty, levies, exchange rates and timings vary by vehicle and are confirmed with you separately.</p>
+  <h3>Import rules and duties</h3><p>Nigerian import rules, duties and exemptions are set by the government and can change at short notice. We tell you what we understand applies to your car, but the final duty is assessed by Nigeria Customs.</p>
+  <h3>The chat</h3><p>The chat on this website gives automated answers. They can be incomplete or wrong, and they are not an offer, a quote or professional advice. Our team confirms prices, availability and terms with you directly.</p>
+  <h3>Content, brands and images</h3><p>The design and text of this website belong to Meter Motors. Vehicle makes, models and logos belong to their owners and are shown only to describe the cars customers can ask us to source. Some photographs show example vehicles and are for illustration only. If you believe anything on this website uses your work or rights without permission, email <a href="mailto:hello@metermotors.com">hello@metermotors.com</a> and we will review it promptly and remove it where appropriate.</p>
   <h3>Image credits</h3><p>The showroom pictures on our Coming soon page include 3D car models: “Car Concept” by Eric Chadwick, © Darmstadt Graphics Group, licensed under CC BY 4.0, and “Ferrari 458 Italia” by vicent091036.</p>
+  <h3>Links to other services</h3><p>Links to WhatsApp, Instagram, Google Maps and other services take you to websites we don’t control, which have their own terms and privacy policies.</p>
+  <h3>Our responsibility</h3><p>As far as the law allows, we are not responsible for losses caused by relying on general information on this website. Nothing in these terms limits rights you have under consumer protection law, including Nigeria’s Federal Competition and Consumer Protection Act 2018.</p>
+  <h3>Governing law</h3><p>These website terms are governed by the laws of the State of Maryland, USA, without taking away any protection the law where you live gives you. Your purchase agreement sets out the law that applies to your purchase.</p>
+  <h3>Changes</h3><p>We may update these terms, and the date at the top will show when.</p>
+ </div></div>
+</section>
+
+<!-- COOKIES -->
+<section data-view="cookies">
+ <div class="band pagehead"><div class="wrap">
+  <h1>Cookie policy</h1>
+  <span class="draft">Last updated 28 December 2026</span>
+ </div></div>
+ <div class="band"><div class="wrap narrow legal">
+  <h3>Cookies</h3><p>This website doesn’t set cookies, and we don’t use analytics, advertising or social media tracking, so there is nothing to accept or decline. Our hosting provider, Cloudflare, may set strictly necessary security cookies, such as <code>__cf_bm</code> or <code>cf_clearance</code>, when it needs to protect the website from bots or abuse. These aren’t used to track you.</p>
+  <h3>Details saved on your device</h3><p>To save you typing them again, your browser keeps some details on this device. They stay on your device and only reach us when you send a form.</p>
+  <ul>
+   <li><code>mm-draft</code>: your unfinished Get started form, removed once you send it.</li>
+   <li><code>mm_contact</code>: the name, number, email and city you last entered, used to fill in the next form for you.</li>
+   <li><code>mm_chat_log</code> and <code>mm_chat_ai</code>: your current chat conversation, deleted when you close the browser tab.</li>
+  </ul>
+  <p><button class="btn o" type="button" id="clearSaved">Clear details saved on this device</button> <span class="meta" id="clearMsg" role="status"></span></p>
+  <h3>Other services</h3><p>Our fonts, videos and most images are served from this website. Photos on the Inventory page load from a third-party image service. Links to WhatsApp, Instagram and Google Maps take you to those services, which have their own cookie policies.</p>
+  <h3>Changes</h3><p>If we ever add cookies or tracking that need your consent, we will update this page and ask you first.</p>
  </div></div>
 </section>
 <dialog class="rsv" id="rsv" aria-labelledby="rsvTitle">
@@ -1006,12 +1065,13 @@ footer{padding-bottom:96px} /* keeps the chat button clear of the footer's last 
   <div>
    <a class="brand" href="#home" aria-label="Meter Motors home"><svg class="lockup" viewBox="0 -8.30 1389.93 121.00" aria-hidden="true"><use href="#lockup"/></svg></a>
    <p style="margin-top:12px;max-width:36ch">Purchase to door, from the USA to Nigeria.</p>
+   <p class="fbiz">Meter Motors LLC<br>8850 Stanford Blvd, Suite 2900 - V79<br>Columbia, Maryland 21045, USA</p>
   </div>
   <div><h4>Company</h4><ul><li><a href="#home">Home</a></li><li><a href="#our-process">Our process</a></li><li><a href="#contact">Contact</a></li></ul></div>
   <div><h4>Explore</h4><ul><li><a href="#showroom">Showroom</a></li><li data-inv-link hidden><a href="#inventory">Inventory</a></li><li><a href="#coming-soon">Coming soon</a></li><li><a href="#faq">FAQ</a></li><li><a href="#schedule-a-call">Schedule a call</a></li><li><a href="#get-started">Get started</a></li></ul></div>
   <div><h4>Get in touch</h4><ul id="footContact"></ul></div>
  </div>
- <div class="legalrow"><span>© <span id="yr">2026</span> Meter Motors LLC. All rights reserved.</span><span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a></span></div>
+ <div class="legalrow"><span>© <span id="yr">2026</span> Meter Motors LLC. All rights reserved.</span><span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a> · <a href="#cookies">Cookies</a></span></div>
 </footer>
 
 
@@ -1105,8 +1165,8 @@ const FAQ = [
   ['Do you handle customs clearance?','Yes. Clearance is part of our purchase-to-door service.'],
   ['Can you deliver to my home?','Yes. We deliver your car to your door in Nigeria.'],
   ['How much will it cost?','That depends on the car, shipping, and Nigerian duties and levies. We take you through the full costs and terms before you commit.'],
-  ['Are there cars that can’t be imported?','Yes. Used vehicles more than 12 years past their year of manufacture cannot be imported, and all imports must be left-hand drive. We keep your search within these rules.'],
-  ['Are electric cars cheaper to import?','Fully electric vehicles are currently exempt from import duty and VAT. Hybrids remain subject to both.'],
+  ['Are there cars that can’t be imported?','Yes. Under Nigerian import rules, used vehicles more than 12 years past their year of manufacture cannot be imported, and all imports must be left-hand drive. We keep your search within these rules.'],
+  ['Are electric cars cheaper to import?','Often, yes. Fully electric vehicles can qualify for exemption from Nigerian import duty and VAT, but an exemption certificate is needed and vehicles valued at $100,000 or more don’t qualify. Hybrids pay both. We confirm what applies to your car before you buy.'],
   ['Still planning your next car?','We’re always happy to discuss options and terms, even if you are only exploring.']
 ];
 const STATES = ['Abia','Adamawa','Akwa Ibom','Anambra','Bauchi','Bayelsa','Benue','Borno','Cross River','Delta','Ebonyi','Edo','Ekiti','Enugu','FCT Abuja','Gombe','Imo','Jigawa','Kaduna','Kano','Katsina','Kebbi','Kogi','Kwara','Lagos','Nasarawa','Niger','Ogun','Ondo','Osun','Oyo','Plateau','Rivers','Sokoto','Taraba','Yobe','Zamfara'];
@@ -1179,7 +1239,7 @@ $('#contactCards').innerHTML = contactItems.map(([ic, k, v, h, d, go]) => {
   const inner = `<span class="ic">${IC[ic]}</span><span class="k">${esc(k)}</span><span class="v">${esc(v)}</span>${go ? `<span class="go">${esc(go)}</span>` : ''}`;
   return h ? `<a class="ccard" href="${esc(h)}"${h.startsWith('http') ? ' rel="noopener"' : ''}>${inner}</a>` : `<div class="ccard">${inner}</div>`;
 }).join('') + (direct ? '' : '<div class="ccard"><span class="k">Phone, WhatsApp and email</span><span class="v">Coming soon</span><p class="d">In the meantime, send us your request through the online form.</p></div>');
-if (CONFIG.instagram) $('footer .wrap > div:first-child').insertAdjacentHTML('beforeend', `<a class="social" href="https://www.instagram.com/${esc(CONFIG.instagram)}/" rel="noopener" aria-label="Meter Motors on Instagram">${IC.ig}<span>@${esc(CONFIG.instagram)}</span></a>`);
+if (CONFIG.instagram) $('footer .wrap > div:first-child').insertAdjacentHTML('beforeend', `<a class="social" href="https://www.instagram.com/${esc(CONFIG.instagram)}/" rel="noopener">${IC.ig}<span><span class="vh">Instagram </span>@${esc(CONFIG.instagram)}</span></a>`);
 $('#footContact').innerHTML = contactItems.filter(i => i[0] !== 'ig').map(([, , v, h]) => `<li>${h ? `<a href="${esc(h)}">${esc(v)}</a>` : esc(v)}</li>`).join('') + (direct ? '' : '<li><a href="#get-started">Online form</a></li>');
 
 /* form options */
@@ -1668,6 +1728,12 @@ document.addEventListener('click', e => {
   play();
 })();
 
+/* cookie policy: clear details saved on this device */
+$('#clearSaved')?.addEventListener('click', () => {
+  try { ['mm-draft', 'mm_contact'].forEach(k => localStorage.removeItem(k)); ['mm_chat_log', 'mm_chat_ai'].forEach(k => sessionStorage.removeItem(k)); } catch (_) {}
+  $('#clearMsg').textContent = 'Done. Nothing from this website is saved on this device now.';
+});
+
 /* form */
 const form = $('#req');
 try { const d = JSON.parse(localStorage.getItem('mm-draft') || '{}'); for (const [k,v] of Object.entries(d)) { const el = form.elements[k]; if (el && el.type !== 'radio' && typeof v === 'string') el.value = v; } } catch (e) {}
@@ -1737,7 +1803,8 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
     + `<button type="button" class="cb-min" aria-label="Minimise chat" title="Minimise">${DOWN}</button></div>
     <div class="cb-log" role="log" aria-live="polite"></div>
     <div class="cb-chips" aria-label="Suggested questions"></div>
-    <form class="cb-form" autocomplete="off" novalidate><label class="vh" for="cbIn">Your message</label><input id="cbIn" maxlength="500" placeholder="Ask a question…" enterkeyhint="send"><button type="submit">Send</button></form>`;
+    <form class="cb-form" autocomplete="off" novalidate><label class="vh" for="cbIn">Your message</label><input id="cbIn" maxlength="500" placeholder="Ask a question…" enterkeyhint="send"><button type="submit">Send</button></form>
+    <p class="cb-note">Answers are automated and can be wrong; our team confirms prices and availability. <a href="#privacy">Privacy</a></p>`;
   document.body.append(box, launch);
   const logEl = box.querySelector('.cb-log'), chipsEl = box.querySelector('.cb-chips'), form = box.querySelector('.cb-form'), input = box.querySelector('#cbIn');
   const priceOf = c => sitePrice(c);
@@ -1746,7 +1813,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
   const fmt = t => esc(t).replace(/\[\[([^\]]+)\]\]/g, (m, k) => PAGES[k] ? `<a href="#${PAGES[k]}">${esc(k)}</a>` : esc(k))
     .replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\n/g, '<br>');
   const card = c => `<div class="cb-car"><img src="${esc(thumb(c.photos[0]))}" alt="" loading="lazy" decoding="async"><div><b>${esc(fullName(c))}</b><span>${onReq(c) ? 'Request price' : `${usd(priceOf(c))} + est. ${usd(shipOf(c))} shipping`}${c.mileage ? ' · ' + Number(c.mileage).toLocaleString('en-US') + ' mi' : ' · New'}</span>${c.status === 'sold' ? '<span>Sold</span>' : `<span class="cb-acts"><button type="button" data-cb-photos="${esc(c.id)}">Photos</button><button type="button" data-cb-reserve="${esc(c.id)}">Reserve</button></span>`}</div></div>`;
-  const leadForm = () => { let s = {}; try { s = JSON.parse(localStorage.getItem('mm_contact') || '{}'); } catch (_) {} return `<form class="cb-lead"><label class="vh" for="cbN">Your name</label><input id="cbN" name="n" placeholder="Your name" value="${esc(s.name || '')}" autocomplete="name"><label class="vh" for="cbP">WhatsApp or phone number</label><input id="cbP" name="p" placeholder="WhatsApp or phone number" inputmode="tel" value="${esc(s.phone || '')}" autocomplete="tel"><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Ask the team to message me</button></form>`; };
+  const leadForm = () => { let s = {}; try { s = JSON.parse(localStorage.getItem('mm_contact') || '{}'); } catch (_) {} return `<form class="cb-lead"><label class="vh" for="cbN">Your name</label><input id="cbN" name="n" placeholder="Your name" value="${esc(s.name || '')}" autocomplete="name"><label class="vh" for="cbP">WhatsApp or phone number</label><input id="cbP" name="p" placeholder="WhatsApp or phone number" inputmode="tel" value="${esc(s.phone || '')}" autocomplete="tel"><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">Ask the team to message me</button><small class="cb-fine">We’ll send your name, number and this chat to our team so they can contact you. See our <a href="#privacy">privacy policy</a>.</small></form>`; };
   const CHIPS = ['Show me SUVs', 'Cars under $40,000', 'How does it work?', 'What does it cost?', 'How long does it take?', 'Talk to a person'];
   function save() { log = log.slice(-40); ss.set(LOG, log); }
   function render() {
@@ -1824,7 +1891,7 @@ $('#editBtn').addEventListener('click', () => { form.hidden = false; $('#formInt
   function setOpen(open, focus) {
     box.hidden = !open; launch.classList.toggle('is-open', open);
     launch.setAttribute('aria-expanded', String(open));
-    launch.setAttribute('aria-label', open ? 'Minimise chat' : 'Chat with Meter Motors');
+    launch.setAttribute('aria-label', open ? 'Minimise chat' : 'Chat with us');
     launch.innerHTML = open ? `${DOWN}<span>Minimise</span>` : `${ICON}<span>Chat with us</span>`;
     if (open) { if (!log.length) greet(); else render(); if (focus && matchMedia('(pointer:fine)').matches) setTimeout(() => input.focus({preventScroll: true}), 30); }
     else if (focus) launch.focus({preventScroll: true});

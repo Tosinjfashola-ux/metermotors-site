@@ -597,6 +597,28 @@
   ]
  },
  {
+  "id": "MM-701677",
+  "year": 2025,
+  "make": "Mazda",
+  "model": "CX-5",
+  "trim": "2.5 S Preferred",
+  "price": 23695,
+  "mileage": 3291,
+  "engine": "2.5L 4-cylinder",
+  "drivetrain": "All-wheel drive",
+  "transmission": "6-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Red",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/c6d584b8-f00e-4a73-bf91-3d503b3ae995/kWxpgpJdrRYrGd0W9JkNEZff7AY.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/c6d584b8-f00e-4a73-bf91-3d503b3ae995/RgnfljxsgITYeRm0sKsoFJNpny8.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/c6d584b8-f00e-4a73-bf91-3d503b3ae995/GN4zgwrkDYGOMOlIysWEApJRUCc.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/c6d584b8-f00e-4a73-bf91-3d503b3ae995/fA4AEBDvh0-X5AmwTLtGFhoTM0c.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/c6d584b8-f00e-4a73-bf91-3d503b3ae995/P7VLYUY1--kQa2rUE0qbpRUcDl8.jpg"
+  ]
+ },
+ {
   "id": "MM-9B1435",
   "year": 2026,
   "make": "Mercedes-Benz",
@@ -925,24 +947,25 @@
   ]
  },
  {
-  "id": "MM-E00E8C",
-  "year": 2022,
-  "make": "Lexus",
-  "model": "GX 460",
-  "price": 40850,
-  "mileage": 41360,
-  "engine": "4.6L V8",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "6-speed automatic",
+  "id": "MM-B6AD1D",
+  "year": 2025,
+  "make": "Mazda",
+  "model": "CX-90",
+  "trim": "3.3 Turbo Preferred",
+  "price": 29995,
+  "mileage": 9493,
+  "engine": "3.3L turbo inline-6 mild hybrid",
+  "drivetrain": "All-wheel drive",
+  "transmission": "8-speed automatic",
   "fuel": "Petrol",
-  "exterior": "Gold",
+  "exterior": "Red",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/1ef6b7c2-1035-4255-aeb3-b1d8f46093b9/52076168-0cc9-458b-a736-e50b78431550.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1ef6b7c2-1035-4255-aeb3-b1d8f46093b9/e0a0b153-937b-4be3-bd31-1cb12cdcb16a.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1ef6b7c2-1035-4255-aeb3-b1d8f46093b9/24256024-bff2-49c3-8b73-0e25611026f9.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1ef6b7c2-1035-4255-aeb3-b1d8f46093b9/d1108059-3c20-49a4-aaaa-fe9f0c74ae36.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/1ef6b7c2-1035-4255-aeb3-b1d8f46093b9/9d47766a-6e96-4f96-af76-601155bbcad9.jpg"
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/8ed3a1c3-b510-4926-9d53-ca5bad341672/HIZwKYyX-3InP9x8f2V0sdq7Rsk.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/8ed3a1c3-b510-4926-9d53-ca5bad341672/3YrrESjUxYcWnRwUrQVWEyYhThE.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/8ed3a1c3-b510-4926-9d53-ca5bad341672/MCZfRiVbGf7GoWJ9YKG2U5I117U.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/8ed3a1c3-b510-4926-9d53-ca5bad341672/i4JSNzs2Om7DKzWyJexsHlLErQU.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/8ed3a1c3-b510-4926-9d53-ca5bad341672/vDgl5l1wUuw1OZz0b89p6wQ0x98.jpg"
   ]
  },
  {
@@ -1227,6 +1250,27 @@
    "https://platform.cstatic-images.com/in/v2/p2p/f7094078-4820-46c4-aac7-e1d9e5c2fe2e/8fdd22d0-a3e8-447a-a6b0-2a5bebda464a.JPG",
    "https://platform.cstatic-images.com/in/v2/p2p/f7094078-4820-46c4-aac7-e1d9e5c2fe2e/0d40af0e-f5e1-498e-800e-681aa5e14b9c.JPG",
    "https://platform.cstatic-images.com/in/v2/p2p/f7094078-4820-46c4-aac7-e1d9e5c2fe2e/a26c963e-2eaf-4e93-b223-7ac6730b2fea.JPG"
+  ]
+ },
+ {
+  "id": "MM-014AFA",
+  "year": 2025,
+  "make": "Kia",
+  "model": "K5",
+  "trim": "LXS",
+  "price": 18195,
+  "mileage": 48645,
+  "engine": "2.5L 4-cylinder",
+  "drivetrain": "Front-wheel drive",
+  "fuel": "Petrol",
+  "exterior": "White",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/3ecdab98-1d66-4ff0-b82d-9816bd0feec5/AiTDS44nWGbyO32wljFYYuKT85g.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/3ecdab98-1d66-4ff0-b82d-9816bd0feec5/ElvvpvOGstrtxPeNKs4NtRas0Us.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/3ecdab98-1d66-4ff0-b82d-9816bd0feec5/EIpaX2V2PGoakd3AB7db2xbUBRw.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/3ecdab98-1d66-4ff0-b82d-9816bd0feec5/bS0CHvqn393_dkdATEiK8BH8W_s.jpg",
+   "https://platform.cstatic-images.com/in/v2/3c7e2ae3-6f68-4d93-ba4a-6989f192a088/3ecdab98-1d66-4ff0-b82d-9816bd0feec5/2wKN1lR_KejB5z7XnjKgKqVqgkg.jpg"
   ]
  },
  {

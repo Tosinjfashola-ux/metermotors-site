@@ -376,25 +376,25 @@
   ]
  },
  {
-  "id": "MM-492745",
+  "id": "MM-52A1CB",
   "year": 2022,
-  "make": "Honda",
-  "model": "CR-V",
-  "trim": "EX",
-  "price": 22500,
-  "mileage": 32515,
-  "engine": "1.5L turbo 4-cylinder",
+  "make": "Toyota",
+  "model": "RAV4",
+  "trim": "XLE Premium",
+  "price": 32849,
+  "mileage": 30620,
+  "engine": "2.5L 4-cylinder",
   "drivetrain": "All-wheel drive",
-  "transmission": "CVT automatic",
+  "transmission": "8-speed automatic",
   "fuel": "Petrol",
   "exterior": "Red",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/445e5a4b-c126-4ee8-982b-0ca13fcf7964/2a9321e4-81de-4f61-a818-5817df7911d1",
-   "https://platform.cstatic-images.com/in/v2/p2p/445e5a4b-c126-4ee8-982b-0ca13fcf7964/62704114-2f86-4e84-aaa1-1fc68e94f830",
-   "https://platform.cstatic-images.com/in/v2/p2p/445e5a4b-c126-4ee8-982b-0ca13fcf7964/c3231d8a-b764-435d-910a-832426726664",
-   "https://platform.cstatic-images.com/in/v2/p2p/445e5a4b-c126-4ee8-982b-0ca13fcf7964/707e3232-9d91-4921-abb0-1996fd045df3",
-   "https://platform.cstatic-images.com/in/v2/p2p/445e5a4b-c126-4ee8-982b-0ca13fcf7964/8daae4dd-5665-422d-954a-9223f5640bac"
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/a38c5c95-8ebc-4489-a0ed-2cf7e76fc34b/XWBQzGpxEwmWEcNd0Bz0btw7xJk.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/a38c5c95-8ebc-4489-a0ed-2cf7e76fc34b/sRNbuScYA4-ET731NZAV0Ro5_DY.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/a38c5c95-8ebc-4489-a0ed-2cf7e76fc34b/-1jjf3oyZPihPxwz0i4eOJfMZ3c.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/a38c5c95-8ebc-4489-a0ed-2cf7e76fc34b/SomKYNnFienFUaDbqYlCIRQwuyc.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/a38c5c95-8ebc-4489-a0ed-2cf7e76fc34b/1A--l9Z5sY73FaTJf_bKh1kLbMk.jpg"
   ]
  },
  {
@@ -600,7 +600,7 @@
   "make": "Lexus",
   "model": "LX 600",
   "trim": "F SPORT Handling",
-  "price": 77595,
+  "price": 77095,
   "mileage": 47375,
   "engine": "3.4L twin-turbo V6",
   "drivetrain": "Four-wheel drive",
@@ -689,8 +689,8 @@
   "make": "Honda",
   "model": "CR-V",
   "trim": "Sport-L Hybrid",
-  "price": 34700,
-  "mileage": 29387,
+  "price": 34500,
+  "mileage": 29442,
   "engine": "2.0L 4-cylinder hybrid",
   "drivetrain": "Front-wheel drive",
   "transmission": "e-CVT automatic",
@@ -920,6 +920,28 @@
    "https://platform.cstatic-images.com/in/v2/p2p/f7f4776f-0244-40d2-b26b-8926d0f2d398/cc96bfcd-1cd3-4950-8ed2-47d68da9b917.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/f7f4776f-0244-40d2-b26b-8926d0f2d398/3b861094-97fa-4a20-828a-6310c6768b99.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/f7f4776f-0244-40d2-b26b-8926d0f2d398/da9085d2-c194-4609-af93-90920f00554f.jpg"
+  ]
+ },
+ {
+  "id": "MM-FECB52",
+  "year": 2024,
+  "make": "Acura",
+  "model": "MDX",
+  "trim": "Technology",
+  "price": 40994,
+  "mileage": 26160,
+  "engine": "3.5L V6",
+  "drivetrain": "All-wheel drive",
+  "transmission": "10-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Red",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/98883486-621e-4f6b-9f7d-93b4c47faea1/TN-qo_q7rOqgzV1aK6Q1E_QO_TA.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/98883486-621e-4f6b-9f7d-93b4c47faea1/7RsqoU70E-zCMvJtdypn79EXMgI.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/98883486-621e-4f6b-9f7d-93b4c47faea1/4ZBJjMykfIkAMQVFEjWZYL6OfkQ.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/98883486-621e-4f6b-9f7d-93b4c47faea1/OzxbF6P5PCxi4_xNupzaOK8ol8Y.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/98883486-621e-4f6b-9f7d-93b4c47faea1/XfauRat8r9FFv6Xf55VN9MPRRBs.jpg"
   ]
  },
  {
@@ -1684,24 +1706,25 @@
   ]
  },
  {
-  "id": "MM-4BEAD9",
+  "id": "MM-3D026B",
   "year": 2024,
-  "make": "Hyundai",
-  "model": "Santa Fe",
-  "trim": "Calligraphy",
-  "price": 31900,
-  "mileage": 33511,
-  "engine": "2.5L turbo",
+  "make": "Mazda",
+  "model": "CX-50",
+  "trim": "2.5 Turbo Premium Plus",
+  "price": 31894,
+  "mileage": 23032,
+  "engine": "2.5L turbo 4-cylinder",
   "drivetrain": "All-wheel drive",
+  "transmission": "6-speed automatic",
   "fuel": "Petrol",
-  "exterior": "Black",
+  "exterior": "White",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/fd37476b-b125-4b72-bb93-b0e828dc9ee6/04673c8b-e36d-4603-8d58-20e3d5a69463.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/fd37476b-b125-4b72-bb93-b0e828dc9ee6/ba902840-2186-447f-a735-3a73933a6a42.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/fd37476b-b125-4b72-bb93-b0e828dc9ee6/12d56077-b3a0-4c19-b843-ea7c6bfcf72a.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/fd37476b-b125-4b72-bb93-b0e828dc9ee6/ba01828d-ad8b-4dc6-9117-8bef6fad9a9a.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/fd37476b-b125-4b72-bb93-b0e828dc9ee6/37744c14-efeb-48ca-9a06-97de93f045eb.jpeg"
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/5a62bc16-261f-42f6-b2d8-bb84e14e69f3/VxMHBabwjE_4g-XnE0JhbBvqe9w.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/5a62bc16-261f-42f6-b2d8-bb84e14e69f3/RkmvGMCL4SJfvDXJK0F5DpuRUJ0.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/5a62bc16-261f-42f6-b2d8-bb84e14e69f3/weSil0DoITm_LK0BCAfUtE2onMA.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/5a62bc16-261f-42f6-b2d8-bb84e14e69f3/eWDV_lA7zfnlxdo0iM36C3H-3Ic.jpg",
+   "https://platform.cstatic-images.com/in/v2/60e16710-4abd-5d40-9d9d-7bb7493a9b6d/5a62bc16-261f-42f6-b2d8-bb84e14e69f3/ejm0uDEFhZAI49utSJNVgrXa9D4.jpg"
   ]
  },
  {
@@ -1733,7 +1756,7 @@
   "model": "Defender",
   "trim": "110 X-Dynamic HSE",
   "price": 43799,
-  "mileage": 68088,
+  "mileage": 68094,
   "engine": "3.0L turbo 6-cylinder mild hybrid",
   "drivetrain": "All-wheel drive",
   "transmission": "8-speed automatic",
@@ -1754,7 +1777,7 @@
   "make": "Land Rover",
   "model": "Defender 110",
   "trim": "P300",
-  "price": 44661,
+  "price": 44056,
   "mileage": 36540,
   "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "All-wheel drive",
@@ -1944,28 +1967,6 @@
    "media/cars/mm-71c8fd/3.jpg",
    "media/cars/mm-71c8fd/4.jpg",
    "media/cars/mm-71c8fd/5.jpg"
-  ]
- },
- {
-  "id": "MM-11F3F6",
-  "year": 2024,
-  "make": "Volvo",
-  "model": "XC60",
-  "trim": "B5 Core Dark Theme",
-  "price": 34500,
-  "mileage": 20000,
-  "engine": "2.0L turbo 4-cylinder mild hybrid",
-  "drivetrain": "All-wheel drive",
-  "transmission": "8-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/e0df1c30-d66c-4860-9047-c0bd60e50c29/e3d376c1-c21b-457f-8881-1dec4266e933.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/e0df1c30-d66c-4860-9047-c0bd60e50c29/4bfe900b-a7bd-44d5-96da-c585459f0266.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/e0df1c30-d66c-4860-9047-c0bd60e50c29/0dd85897-d3dd-445e-8927-4aada855eea6.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/e0df1c30-d66c-4860-9047-c0bd60e50c29/2fd66fa7-7c40-4e09-9dc0-ee8fab47d856.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/e0df1c30-d66c-4860-9047-c0bd60e50c29/0174a930-b884-445b-93b0-600404400170.jpeg"
   ]
  },
  {

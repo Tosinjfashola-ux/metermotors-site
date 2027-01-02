@@ -398,25 +398,25 @@
   ]
  },
  {
-  "id": "MM-7B762D",
-  "year": 2022,
-  "make": "Toyota",
-  "model": "Camry",
-  "trim": "SE",
-  "price": 24400,
-  "mileage": 18000,
-  "engine": "2.5L 4-cylinder",
+  "id": "MM-FAB3D8",
+  "year": 2025,
+  "make": "Nissan",
+  "model": "Altima",
+  "trim": "SV",
+  "price": 19000,
+  "mileage": 16685,
+  "engine": "2.5L",
   "drivetrain": "Front-wheel drive",
-  "transmission": "8-speed automatic",
+  "transmission": "CVT automatic",
   "fuel": "Petrol",
-  "exterior": "Black",
+  "exterior": "White",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/cb0d7fe4-43b6-47f8-a079-cebc7e845a53/e51dca43-2bc5-4258-9e6b-0a088cf5a9d2.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/cb0d7fe4-43b6-47f8-a079-cebc7e845a53/e7ce314a-db0c-4531-b9c0-f16214c090b4.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/cb0d7fe4-43b6-47f8-a079-cebc7e845a53/5468b496-423e-4791-ac47-c9732f69ce48.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/cb0d7fe4-43b6-47f8-a079-cebc7e845a53/8ecc21bf-1982-42a5-9f1e-f5d18b55f625.jpg",
-   "https://platform.cstatic-images.com/in/v2/p2p/cb0d7fe4-43b6-47f8-a079-cebc7e845a53/399adb7b-754f-4971-b615-370cf33d1406.jpg"
+   "https://platform.cstatic-images.com/in/v2/p2p/91d9d168-9867-43f4-a584-c3d90d87334a/6bcd2a19-9720-4c8e-96c6-65ae56190ffc.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/91d9d168-9867-43f4-a584-c3d90d87334a/83f63af7-d6f5-4000-aaa4-f064a2d5dfb8.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/91d9d168-9867-43f4-a584-c3d90d87334a/efceac0a-05be-43e6-a890-9b483428bfac.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/91d9d168-9867-43f4-a584-c3d90d87334a/2c6c804c-6c6c-40a8-80fa-d1c3370b0bce.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/91d9d168-9867-43f4-a584-c3d90d87334a/7ab88b99-a3ae-4d8a-b461-dc9551129183.jpg"
   ]
  },
  {
@@ -464,25 +464,25 @@
   ]
  },
  {
-  "id": "MM-60B0BC",
-  "year": 2023,
+  "id": "MM-908FE4",
+  "year": 2020,
   "make": "Lexus",
-  "model": "GX 460",
+  "model": "NX 300",
   "trim": "Premium",
-  "price": 57999,
-  "mileage": 18300,
-  "engine": "4.6L V8",
-  "drivetrain": "Four-wheel drive",
+  "price": 27800,
+  "mileage": 44461,
+  "engine": "2.0L 4-cylinder",
+  "drivetrain": "All-wheel drive",
   "transmission": "6-speed automatic",
   "fuel": "Petrol",
-  "exterior": "Grey",
+  "exterior": "White",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/4dc908da-c3d0-4bec-8c56-707168a2bd91/cfd8537e-83cd-4a0f-99b0-45f9e98a5bc4.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/4dc908da-c3d0-4bec-8c56-707168a2bd91/f55b5115-a632-4e1b-bc7c-45cf088e6277.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/4dc908da-c3d0-4bec-8c56-707168a2bd91/c488484b-43a0-4762-8a10-660240da4551.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/4dc908da-c3d0-4bec-8c56-707168a2bd91/4607795d-4f96-4175-94fc-dc453f9e2178.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/4dc908da-c3d0-4bec-8c56-707168a2bd91/7033d87c-612a-42ad-bb84-992a63fda0b5.jpeg"
+   "https://platform.cstatic-images.com/in/v2/p2p/58d319b8-81ce-4db9-9eaf-4b8208552be5/e3ea03a2-a4c3-4e27-bd5d-8f94192683f8.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/58d319b8-81ce-4db9-9eaf-4b8208552be5/b82c1b38-54eb-4c85-9e16-33ac32eaf5c0.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/58d319b8-81ce-4db9-9eaf-4b8208552be5/1b7a0030-0236-4614-977c-ba720577e3b0.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/58d319b8-81ce-4db9-9eaf-4b8208552be5/01bcab83-72f6-4326-b6b8-a86153a75957.jpg",
+   "https://platform.cstatic-images.com/in/v2/p2p/58d319b8-81ce-4db9-9eaf-4b8208552be5/7501bb6d-8a12-457c-9718-8eef5c1c71b6.jpg"
   ]
  },
  {
@@ -689,7 +689,7 @@
   "make": "Honda",
   "model": "CR-V",
   "trim": "Sport-L Hybrid",
-  "price": 34500,
+  "price": 34375,
   "mileage": 29442,
   "engine": "2.0L 4-cylinder hybrid",
   "drivetrain": "Front-wheel drive",
@@ -841,7 +841,7 @@
   "make": "Toyota",
   "model": "Prius",
   "trim": "XLE",
-  "price": 25500,
+  "price": 25300,
   "mileage": 35420,
   "engine": "2.0L 4-cylinder hybrid",
   "drivetrain": "Front-wheel drive",
@@ -1295,28 +1295,6 @@
   ]
  },
  {
-  "id": "MM-B327DC",
-  "year": 2019,
-  "make": "Lexus",
-  "model": "GX 460",
-  "trim": "Premium",
-  "price": 37900,
-  "mileage": 34500,
-  "engine": "4.6L V8",
-  "drivetrain": "Four-wheel drive",
-  "transmission": "6-speed automatic",
-  "fuel": "Petrol",
-  "exterior": "Black",
-  "status": "available",
-  "photos": [
-   "https://platform.cstatic-images.com/in/v2/p2p/2f5ff2b2-ab1f-42be-9ad9-92c14af3043f/8c335661-86b8-49b5-996c-1dad41b6fc44.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/2f5ff2b2-ab1f-42be-9ad9-92c14af3043f/472af782-36cf-48d6-bd91-cfc6b999e8b6.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/2f5ff2b2-ab1f-42be-9ad9-92c14af3043f/bb5d0009-edf9-4de3-b9fe-17659077ea5a.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/2f5ff2b2-ab1f-42be-9ad9-92c14af3043f/fbe6d538-4fd2-4681-a47a-9f4868849cd1.jpeg",
-   "https://platform.cstatic-images.com/in/v2/p2p/2f5ff2b2-ab1f-42be-9ad9-92c14af3043f/6de4416d-35ec-4c51-bfb8-687422e17cc6.jpeg"
-  ]
- },
- {
   "id": "MM-82D020",
   "year": 2026,
   "make": "Mercedes-Benz",
@@ -1495,7 +1473,7 @@
   "year": 2026,
   "make": "Mercedes-Benz",
   "model": "GLC 300",
-  "price": 47166,
+  "price": 45170,
   "mileage": 4531,
   "engine": "Turbo 4-cylinder",
   "drivetrain": "Rear-wheel drive",
@@ -1551,6 +1529,27 @@
    "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/0d533f89-c068-49e5-b0fe-44f89a228b3a.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/93870c7a-0bca-4be2-bf0d-459ae44c48f9.jpg",
    "https://platform.cstatic-images.com/in/v2/p2p/a71a1b3a-1219-4170-927d-a4f16dd5e157/f723d0ce-b857-4b16-8ae3-db84e6552a1e.jpg"
+  ]
+ },
+ {
+  "id": "MM-AF6CC6",
+  "year": 2026,
+  "make": "Mercedes-Benz",
+  "model": "GLC 300",
+  "price": 49252,
+  "mileage": 2114,
+  "engine": "Turbo 4-cylinder",
+  "drivetrain": "Rear-wheel drive",
+  "transmission": "9-speed automatic",
+  "fuel": "Petrol",
+  "exterior": "Black",
+  "status": "available",
+  "photos": [
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/4c0bb9f8-4508-481a-bc09-afed06198c6a/c9g0xcWvpORA09vswAqvDWQRM7A.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/4c0bb9f8-4508-481a-bc09-afed06198c6a/Sh_MZypjTQphKq-umAoHiZm2zeQ.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/4c0bb9f8-4508-481a-bc09-afed06198c6a/iN5kaP1pVEgmEASuMc8IEHyZ1X0.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/4c0bb9f8-4508-481a-bc09-afed06198c6a/n8E6UHIPIZ5g-o6WwIl0mzGoeJI.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/4c0bb9f8-4508-481a-bc09-afed06198c6a/2VzYEjiBlxXdZBAtVf8kkxZ98ac.jpg"
   ]
  },
  {
@@ -1882,13 +1881,13 @@
   ]
  },
  {
-  "id": "MM-D7E9B8",
+  "id": "MM-7F080B",
   "year": 2026,
   "make": "Mercedes-Benz",
   "model": "C-Class",
   "trim": "C 300",
-  "price": 51166,
-  "mileage": 4790,
+  "price": 51138,
+  "mileage": 2649,
   "engine": "2.0L turbo 4-cylinder",
   "drivetrain": "Rear-wheel drive",
   "transmission": "9-speed automatic",
@@ -1896,11 +1895,11 @@
   "exterior": "Blue",
   "status": "available",
   "photos": [
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/b179b2ad-803c-4be2-94c4-5e0bf77f3acc/UYKCJZ4riMR2a2hGHn2mAPI4aqg.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/b179b2ad-803c-4be2-94c4-5e0bf77f3acc/iRl5WyRw3B-dWM0myGOEoAeY6e0.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/b179b2ad-803c-4be2-94c4-5e0bf77f3acc/dF4eJWCYyYQeJRWngPFK4rxMcIQ.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/b179b2ad-803c-4be2-94c4-5e0bf77f3acc/7UIM8V6EJltASLkVLFF6Oj1HoPY.jpg",
-   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/b179b2ad-803c-4be2-94c4-5e0bf77f3acc/BgJ6wR6M_FDKHkW0OQhdYaFrFAM.jpg"
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/ad7739c5-d9d5-4ba1-b865-ca5560d8b9f1/kNfCEQCAWLDLPXNj3F3mjiKinOc.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/ad7739c5-d9d5-4ba1-b865-ca5560d8b9f1/o5jaCcriPn1vetTT1t6oDJKvf-0.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/ad7739c5-d9d5-4ba1-b865-ca5560d8b9f1/9b5M40aMYFjO_OcGfg_JEw4jUbM.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/ad7739c5-d9d5-4ba1-b865-ca5560d8b9f1/TGyLTifP-u1r5wvu8Sz1PoQ20hg.jpg",
+   "https://platform.cstatic-images.com/in/v2/30c48e3a-2792-4759-b3bc-012f075beea3/ad7739c5-d9d5-4ba1-b865-ca5560d8b9f1/eWZeeLfQ5zonh3vYG6HxnGYCCTo.jpg"
   ]
  },
  {
